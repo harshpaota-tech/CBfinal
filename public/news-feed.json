@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-02T15:23:47.654Z",
+  "fetchedAt": "2026-12-02T22:17:54.783Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -45,10 +45,10 @@
   ],
   "stats": {
     "total": 62,
-    "india": 17,
-    "world": 45,
-    "withImages": 56,
-    "avgExcerptLength": 439,
+    "india": 16,
+    "world": 46,
+    "withImages": 55,
+    "avgExcerptLength": 418,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -85,17 +85,19 @@
         "tag": "INDIA",
         "accent": "#fbbf24",
         "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
-        "excerpt": "India’s carbon market must not turn marginal farmers into greenwashing suppliers Ideas for India",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
+        "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
+        "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
         "publishedAt": "2026-11-19T03:28:10.000Z",
-        "image": null,
+        "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
         "country": "India",
         "methodology": null,
         "registryId": null,
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
+          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -123,29 +125,6 @@
         "region": "india"
       },
       {
-        "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "CLIMATE",
-        "accent": "#34d399",
-        "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
-        "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
-        "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
-        "publishedAt": "2026-11-03T08:00:00.000Z",
-        "image": null,
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-india-india-s-carbon-market-needs-more-than-a--2026-10-21",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -165,54 +144,6 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1Q1LW9Zd1RmNXpHUkpRS3BlNUhlS2tnNjdJQm0yRGdGMXZpQVA1blAzU1l4UzBOMGxJbFRib0R2N3pDUVViNDFjREVxeExWQ3llZEZ1ODdaM3BDMEtWYl96b0pwYUlleWRJTGZfRHlFX0lKZ3BKbXNkbkV0MnNkdFUwal9hdUFsQVBVUXVSWTlpS0RjMTFfdWwtenowN0pKeFpoWE13UURGeVVaM1JSUlZ2VlA4TWp5Q1RLUWhnSDFVc090NzFPRGZhUQ?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-subscriberwrites-hosting-the-table-how-i-2026-10-07",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "SubscriberWrites: Hosting the Table: How India Can Turn BRICS Carbon Credits into Global South Power - ThePrint",
-        "excerpt": "--> Facebook X LinkedIn WhatsApp Email Copy Link Stay updated with ThePrint: Preferred Source Google Discover --> Thank you dear subscribers, we are overwhelmed with your response. Your Turn is a unique section from ThePrint featuring points of view from its subscribers. If you are a subscriber, have a point of view, please send it to us. If not, do subscribe here: https://theprint.in/subscribe/ T he BRICS summit in New Delhi is over. The leaders have gone home, the declarations have been released and the familiar language of cooperation, development…",
-        "url": "https://theprint.in/yourturn/subscriberwriteshosting-the-table-how-india-can-turn-brics-carbon-credits-into-global-south-power/3064160/",
-        "publishedAt": "2026-10-07T07:00:00.000Z",
-        "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/09/1002411058-1-e1791363207978.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWkVuamZGUl8wLThlZ0VWNHd6aTUtSEpSOHd6Yk5CMERvOEJBN2k3MkJtNDdIWnJWN0t3X0xXaUFPenFMV1ZaRHlIRGdsR2N1OE52U3gtQ2FRLTlYbFk5MGRCY0xxTjFCTEhJWnUyUTdPVEVYREtmeVpNMXUyR1FOTFNHMGNVTXFLc3VKcDl1X2lid3c1aEg2dVA1OG9uTVNhVjlIUGNydHY3amFfR0ZLeTNvUGd5dHI1YU53ZWZSN2s4eWE4UEEzN2JxN0k2MWh60gHWAUFVX3lxTFBnMTlkY3hkWFNSM3ZrdWVhSTI5WWtTdVZNX0RxZm9ITV9mUGxQSFBlc2dpM2lMMl9DeXRWeU1zV3NseVREd0IyU2NrRTRHb01yUzZfaFVlRmdJZ2h4Q09WMUZFMEdoUDRVRDk3REFjUm1NWVViZXBWaXFETnc5Wk9sNENuV3AzSi03R2ZaUExCUHBOdTh2QUJna3hacnJpQ01OOE5qYUlVUGFCMUR5cWhzYnNSLTBQSkxkOHg1NER5cWNiZXhfN0lrU0dpR1FZaDlIR0ZxRlE?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "Workshop: Modelling insights and design choices for a credible Indian carbon market - Institute for Energy Economics and Financial Analysis (IEEFA)",
-        "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Event…",
-        "url": "https://ieefa.org/events/workshop-modelling-insights-and-design-choices-credible-indian-carbon-market",
-        "publishedAt": "2026-09-25T11:13:53.000Z",
-        "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-09/DSC02738_optimized_1000.jpg?itok=gdtRUNGG",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -314,30 +245,6 @@
         "region": "india"
       },
       {
-        "id": "google-h2-a-new-era-of-green-mobility-a-milestone--2026-08-06",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd - Eurasia Review",
-        "excerpt": "India s hydrogen-powered train Namo Green Rail. Photo Credit: Kshitij08, Wikipedia Commons Green hydrogen is emerging as sustainable and resilience sources of energy for achieving the target of net-zero carbon emissions. India user a new phase of green energy transaction with the launch of its first hydrogen-powered train. The train, is also known as Namo Green Rail, was flagged off by Prime Minister Narendra Modi, running from Jind to Sonipat city in the northern state of Haryana. Indian Railways achieving significant milestone by adopting sustainable…",
-        "url": "https://www.eurasiareview.com/06082026-a-new-era-of-green-mobility-a-milestone-in-sustainable-railway-transportation-oped/",
-        "publishedAt": "2026-08-06T07:00:00.000Z",
-        "image": "https://www.eurasiareview.com/wp-content/uploads/2026/08/a-51.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -357,6 +264,30 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-the-road-ahead-for-india-s-carbon-credit-2026-07-14",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "The road ahead for India’s Carbon Credit Trading Scheme - Institute for Energy Economics and Financial Analysis (IEEFA)",
+        "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Report…",
+        "url": "https://ieefa.org/resources/road-ahead-indias-carbon-credit-trading-scheme",
+        "publishedAt": "2026-07-14T07:00:00.000Z",
+        "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-07/hero%20graphic%20%282%29.jpg?itok=ndbztcZ7",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vd210Z0lYcEl0RUVyU2FzZVM5WE9QVFJUNTgxMVFaTDNocFRmVmdLbnpUeFJfSWhVMEZDSUxpaG9SNjFyZ2xpNWFIVjEyT3FieHdzUjdoZmg4SEo4WnhjRlVpV2Q0c3J2UEk4Qmw4QzB3UW5pMThTNjJsQkpFNWM?oc=5",
+          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -409,6 +340,53 @@
         "region": "india"
       },
       {
+        "id": "google-india-cbam-trends-in-indian-industries-ey-2026-04-03",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "CBAM trends in Indian industries - EY",
+        "excerpt": "Insights AI CFO CEO EY Transformation Services AI Agentic AI AI Ready Data ey.ai The Reimagination Engine Physical AI Responsible AI Assurance Services Climate Change and Sustainability Services Financial Accounting and Advisory Services Forensic and Integrity Services Consulting Cybersecurity Digital Transformation People and Workforce Risk Consulting Services Supply Chain Management and Operations Technology Transformation Global Capability Centers Capability Center-as-a-Service (CaaS) EY GCC Exchange: Video Series EY GCC Leadership Dialogues The FS…",
+        "url": "https://www.ey.com/en_in/insights/climate-change-sustainability-services/how-indian-industries-are-adapting-to-cbam-and-carbon-pricing",
+        "publishedAt": "2026-04-03T07:24:04.000Z",
+        "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/climate-change-sustainability-services/images/2026/ey-carbon-stones.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTdQN21xMnpTcHh1dFRnQTcyMnk4UENWRnE5cEtyc1FUZmlEdUtjR0pDN0JMY3hlODdMTlY2S0x4OEFjN0RROVU0WnhPaS1kREx2OE9DRy1oRU1yeXJ2RjhscG9ZUjB3R2xsTW1zd3Rsa0RkdEhuZ3dJN2ZTcWt1a19LTHlTVkduV0tWOTFrTTF5cEdHRXVWVTg1UE9XSTRHZ3ZBWV9DUHo1Q2RSMWtnUmJGS1VtbUhVNG9TbnA1VHV4YVJraGNjcVBpcjZKSnM?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - www.pib.gov.in",
+        "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments www.pib.gov.in",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
+        "publishedAt": "2026-03-21T07:00:00.000Z",
+        "image": null,
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-h2-decarbonizing-india-s-development-journe-2026-02-25",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -457,6 +435,117 @@
       }
     ],
     "world": [
+      {
+        "id": "verra-verra-releases-updated-pavement-replacem-2026-12-02",
+        "source": "verra",
+        "sourceName": "Verra",
+        "type": "announcement",
+        "tag": "VERRA",
+        "accent": "#86efac",
+        "title": "Verra Releases Updated Pavement Replacement Methodology",
+        "excerpt": "Verra has released VM0039 Reclaimed Asphalt Pavement Treatments in Road Construction, v1.2 in the Verified Carbon Standard (VCS) Program . This constitutes a minor revision to VM0039 Foam Stabilized Base and Asphalt Mixtures in Pavement Application, v1.1 . VM0039 provides a framework for the quantification of greenhouse gas (GHG) emission reductions associated with the production and installation of reclaimed asphalt pavement (RAP) treatments as substitutes for hot mix asphalt (HMA) and warm mix asphalt (WMA) in road construction projects located in the…",
+        "url": "https://verra.org/verra-releases-updated-pavement-replacement-methodology/",
+        "publishedAt": "2026-12-02T21:03:59.000Z",
+        "image": "https://verra.org/wp-content/uploads/2026/12/charlygutmann-roller-1887796-scaled-e1796241992760.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Announcements",
+          "feed": "https://verra.org/feed/",
+          "imageSource": "publisher"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-lego-invests-over-1b-in-renewable-powere-2026-12-02",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Lego invests over $1B in renewable-powered factory in Portugal",
+        "excerpt": "The Danish toymaker said it plans to source 100% renewable energy for the new factory and expects 80% of its annual energy needs to be met through sustainable onsite infrastructure like solar panels.",
+        "url": "https://www.esgdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876167/",
+        "publishedAt": "2026-12-02T17:38:11.000Z",
+        "image": "https://imgproxy.divecdn.com/SAo0UXWRu4texXSZHiHve9Qoq-chRof8s3FxpWjje_s/g:nowe:0:0/c:5415:3059/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MjM4MTM0NTQuanBn.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-anthropic-doubles-down-on-calls-for-fede-2026-12-02",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "POLICY",
+        "accent": "#5eead4",
+        "title": "Anthropic doubles down on calls for federal regulation of AI",
+        "excerpt": "The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards.",
+        "url": "https://www.esgdive.com/news/anthropic-doubles-down-AI-legislation/876134/",
+        "publishedAt": "2026-12-02T16:29:00.000Z",
+        "image": "https://imgproxy.divecdn.com/VAe48NTN3seaX3QZ16KSJfU6lRGnLDwLVB5gGL12rfs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BbnRocm9waWMtQ0VPLURhcmlvLUFtb2RlaS5qcGc=.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-active-surfaces-raises-8-million-to-buil-2026-12-02",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Active Surfaces Raises $8 Million to Build Flexible, Ultralight Solar Modules",
+        "excerpt": "Solar technology developer Active Surfaces announced that it has raised $8 million in funding, with proceeds aimed at commercializing its lightweight, flexible solar modules for use on buildings and other surfaces unable to support conventional solar panels. Founded in 2022 as a spinout of the Massachusetts Institute of Technology (MIT), Woburn, Massachusetts-based Active Surfaces develops ultralight solar modules for applications including roofs, walls and parking decks. The company’s modules weigh 0.3 pounds per square foot, one-twentieth the weight…",
+        "url": "https://www.esgtoday.com/active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules/?utm_source=rss utm_medium=rss utm_campaign=active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules",
+        "publishedAt": "2026-12-02T16:26:31.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Active-Surfaces.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Energy Transition",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-eib-launches-free-physical-climate-risk--2026-12-02",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "EIB Launches Free Physical Climate Risk Assessment Solution for Investors",
+        "excerpt": "The European Investment Bank (EIB) Group announced the launch of ClimateSET, a new tool aimed at enabling investors to screen asset-based investments and explore future climate risks for locations worldwide, using data from Copernicus, the Earth observation component of the EU’s Space program. According to EIB, the launch of the new solution complements its recently announced plan to deliver at least €30 billion in climate adaptation financing by 2030, by helping the finance industry to integrate climate resilience into investment decisions. EIB…",
+        "url": "https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/?utm_source=rss utm_medium=rss utm_campaign=eib-launches-free-physical-climate-risk-assessment-solution-for-investors",
+        "publishedAt": "2026-12-02T15:36:16.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EIB-Climateset.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "ESG Tools, Services",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
       {
         "id": "esg-today-totalenergies-acquires-7-gw-solar-portfo-2026-12-02",
         "source": "esg-today",
@@ -700,50 +789,6 @@
         "region": "world"
       },
       {
-        "id": "esg-today-ikea-invests-in-mattress-recycling-platf-2026-12-01",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "IKEA Invests in Mattress Recycling Platform RetourMat",
-        "excerpt": "Ingka Group, the largest IKEA retailer accounting for more than 85% of the chain’s retail sales, announced a new investment by its investment arm, Ingka Investments, in mattress recycling company RetourMat, aimed at expanding its operations into Denmark and increasing its annual recycling capacity across Europe to nearly three million mattresses. Founded in 2009, Netherlands-based RetourMat is Europe’s largest mattress recycler, specializing in recovering materials from discarded mattresses for reuse. The company converts recovered foam into rebond foam…",
-        "url": "https://www.esgtoday.com/ikea-invests-in-mattress-recycling-platform-retourmat/?utm_source=rss utm_medium=rss utm_campaign=ikea-invests-in-mattress-recycling-platform-retourmat",
-        "publishedAt": "2026-12-01T11:03:27.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IKEA.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Companies",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-eu-reaches-deal-to-more-than-double-cbam-2026-12-01",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
-        "excerpt": "Lawmakers in the European Parliament and EU Member States announced that they have reached a provisional deal on a series of measures to strengthen the Carbon Border Adjustment Mechanism (CBAM), the EU’s carbon tax on imported goods, its key tool to ensure that EU carbon pricing results in actual emissions reductions, and not simply a reallocation of production to areas with looser environmental requirements. The new agreement will result in the expansion of CBAM to cover more than 400 new downstream products, primarily those in industrial supply…",
-        "url": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/?utm_source=rss utm_medium=rss utm_campaign=eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products",
-        "publishedAt": "2026-12-01T10:40:15.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-flags4.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Environment",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
         "id": "esg-dive-former-uber-worker-alleges-disability-bi-2026-11-30",
         "source": "esg-dive",
         "sourceName": "ESG Dive",
@@ -898,6 +943,30 @@
         "region": "world"
       },
       {
+        "id": "google-carbon-gold-standard-seeks-feedback-on-food-was-2026-11-25",
+        "source": "google-carbon",
+        "sourceName": "Carbon Markets",
+        "type": "esg",
+        "tag": "CARBON MARKET",
+        "accent": "#a78bfa",
+        "title": "Gold Standard seeks feedback on food waste carbon methodology - Quantum Commodity Intelligence",
+        "excerpt": "Search and filter all the latest news, prices and analysis for carbon offset markets from Quantum Commodity Intelligence.",
+        "url": "https://www.qcintel.com/carbon/article/gold-standard-seeks-feedback-on-food-waste-carbon-methodology-78254.html",
+        "publishedAt": "2026-11-25T15:58:11.000Z",
+        "image": "/i/qci_logo_sq_300x300.png",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZHJUS0hmdEtseXNENHN3c0xiVkFJc2xGSHdVR00zVzFMTjZZOWhJY0RWMjNQQy1IS2hIOVNhc3lndW5BeEFvR284MEV1bUdUaWFRYmlnRnFuTklPZUFRNFg3OEJoVDJ2RWZxUWlPdFlnbGdXSDF0cmt1RUpMQTFkSzBrWWtYN2toUF9VNkFzTjhsYnQ5aHlPSUo3ajVLRXFYaEpHM3JjYUoxdUZjZWRkdQ?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "world"
+      },
+      {
         "id": "carbon-brief-cb-live-carbon-brief-journalists-discuss-2026-11-24",
         "source": "carbon-brief",
         "sourceName": "Carbon Brief",
@@ -960,50 +1029,6 @@
         "meta": {
           "category": "Uncategorized",
           "feed": "https://www.carbonbrief.org/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-how-brooks-running-is-using-supplier-dat-2026-11-23",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "POLICY",
-        "accent": "#5eead4",
-        "title": "How Brooks Running is using supplier data to address human rights risks",
-        "excerpt": "The brand conducts an annual mock detention exercise with suppliers to improve visibility over a broader range of materials and downstream compliance.",
-        "url": "https://www.esgdive.com/news/how-brooks-running-is-using-supplier-data-to-address-human-rights-risks/875326/",
-        "publishedAt": "2026-11-23T17:11:00.000Z",
-        "image": "https://imgproxy.divecdn.com/hgSDgbfCfVPRovwWu1c2n5ip-mBINSqs9oPoPQBkLDQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TMjNfQVBSX1RyYWlsTG9va2Jvb2tfSG9vZFJpdmVyX0ltYWdlXzEuanBn.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-labor-dept-proposes-removing-esg-referen-2026-11-23",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Labor Dept. proposes removing ESG references from 401(k) rule",
-        "excerpt": "The proposed rule would also seek to place a heightened focus on fund managers shareholder engagement and proxy voting activities.",
-        "url": "https://www.esgdive.com/news/labor-dept-proposes-removing-esg-references-from-401k-rule/875492/",
-        "publishedAt": "2026-11-23T16:52:00.000Z",
-        "image": "https://imgproxy.divecdn.com/0LxSrce7OfvZ-m6rfFf19eoy2fO2raxKq91C5n__SkY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI4NTA1NzgzLmpwZw==.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
         },
         "region": "world"
       },
@@ -1258,25 +1283,25 @@
         "region": "world"
       },
       {
-        "id": "verra-verra-secures-first-icvcm-approval-for-t-2026-11-03",
-        "source": "verra",
-        "sourceName": "Verra",
-        "type": "announcement",
+        "id": "google-carbon-verra-wins-icvcm-approval-for-vcs-versio-2026-09-03",
+        "source": "google-carbon",
+        "sourceName": "Carbon Markets",
+        "type": "esg",
         "tag": "VERRA",
         "accent": "#86efac",
-        "title": "Verra Secures First ICVCM Approval for Transition Credits from Early Coal Retirement",
-        "excerpt": "WASHINGTON – Nov. 3, 2026 | Verra’s methodology for the early retirement of coal-fired power plants is the first energy transition methodology to receive approval from the Integrity Council for the Voluntary Carbon Market (ICVCM) as meeting the Core Carbon Principles (CCPs). This means that means transition credits issued under Verified Carbon Standard (VCS) Program methodology VM0052 Accelerated Retirement of Coal-fired Power Plants Using a Just Transition, v1.1 can now carry the CCP label: the highest benchmark for quality in the carbon markets. Verra…",
-        "url": "https://verra.org/verra-secures-first-icvcm-approval-for-transition-credits-from-early-coal-retirement/",
-        "publishedAt": "2026-11-03T12:00:00.000Z",
-        "image": "https://verra.org/wp-content/uploads/2026/11/pexels-pixabay-46801-scaled.jpg",
+        "title": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens - CarbonCredits.com",
+        "excerpt": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens CarbonCredits.com",
+        "url": "https://carboncredits.com/verra-vcs-version-5-icvcm-approval/",
+        "publishedAt": "2026-09-03T07:00:00.000Z",
+        "image": null,
         "country": null,
         "methodology": null,
         "registryId": null,
         "status": null,
         "meta": {
-          "category": "Announcements",
-          "feed": "https://verra.org/feed/",
-          "imageSource": "publisher"
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5"
         },
         "region": "world"
       },
@@ -1301,6 +1326,29 @@
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1YSHJIaUktMzFaMi1Vb3oyUjBxZDBkLUh5VkJXZWhQUGdBSU1ORHcxUUV1aFJKQVBZcEZkWXQtTkdoQ3MtbW05MXdlUFBmclZTUTJnbkhRQjZNcDhoenV0NGxDUC10ZVdFMTNsdW1xbmtTcWRTRWRneWJWT0tSeERQUHBUd2N3MHpiSVRLTTVZSkJGNHh5c05iOFpaQzJzTXh4dGVoMzljSFZvV3hwelRORE1JVkFOekJydlBn0gHOAUFVX3lxTE9USktnVWpFMndLa1ZEMmNfRTJVY3JyNHJxRGo1al9TbHRFOWl1MjhSREx5czFmcFdjdDVQckpmcWE4Yld2clZHQVU1VkNuVHNCNEZ6b1VQRzNfU0pDYzJKcWtONzVIa0ptU1puME50Sjc3OUY3b3BWNE1PZ3BMRnJwVmZjYld1ZThEdWpKY1h2WllOZG1UbGdGeV9DZHRHdmNvakxLWTg0RFo4TUdRYUplTWNFcXR4Nl9uUkJIakNjRWJDMnJaVmpiSDdtZVJn?oc=5",
           "imageSource": "publisher"
+        },
+        "region": "world"
+      },
+      {
+        "id": "google-h2-a-new-era-of-green-mobility-a-milestone--2026-08-06",
+        "source": "google-h2",
+        "sourceName": "Green Hydrogen",
+        "type": "esg",
+        "tag": "GREEN HYDROGEN",
+        "accent": "#5eead4",
+        "title": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd - Eurasia Review",
+        "excerpt": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd Eurasia Review",
+        "url": "https://www.eurasiareview.com/06082026-a-new-era-of-green-mobility-a-milestone-in-sustainable-railway-transportation-oped/",
+        "publishedAt": "2026-08-06T07:00:00.000Z",
+        "image": null,
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5"
         },
         "region": "world"
       },
@@ -1352,17 +1400,17 @@
         "region": "world"
       },
       {
-        "id": "google-carbon-beyond-price-rethinking-carbon-credit-va-2024-11-27",
+        "id": "google-carbon-renewable-energy-carbon-credits-losing-s-2024-08-07",
         "source": "google-carbon",
         "sourceName": "Carbon Markets",
         "type": "esg",
         "tag": "CARBON MARKET",
         "accent": "#a78bfa",
-        "title": "Beyond price: rethinking carbon credit value in the voluntary market - Lockton",
-        "excerpt": "Back Back Prices in voluntary carbon credit markets have declined broadly, but there is growing evidence of price differentiation based on quality attributes. This suggests the market is maturing in how it values carbon credits beyond traditional pricing. Voluntary carbon markets allow carbon emitters to offset their unavoidable emissions by purchasing carbon credits. These are generated by projects removing or reducing greenhouse gas (GHG) emissions from the atmosphere. The voluntary carbon credit market trades certified and transferrable instruments…",
-        "url": "https://global.lockton.com/news-insights/beyond-price-rethinking-carbon-credit-value-in-the-voluntary-market",
-        "publishedAt": "2024-11-27T08:00:00.000Z",
-        "image": "https://d2vppzocvtms05.cloudfront.net/media/0B4364C5-217D-4EFD-B9C36F1977EF6D20/CEAE51AE-8D32-420E-9AE3CF9B2779C87D/webimage-2BC26D0B-8591-4912-AD0175D1031B7F2F.png",
+        "title": "Renewable-Energy Carbon Credits Losing Steam - MSCI",
+        "excerpt": "Looking for a custom solution? Get in touch Stay current with our award-winning research. Find standardized, validated signals to sharpen your investment process. Transparent, responsive and representative indexes designed to reflect the U.S. equity market, from broad market coverage to distinct size segments. Separating sector, size, leverage and location shows what investors actually own. Search Get in touch Research & Insights / Blog posts Research & Insights Renewable-Energy Carbon Credits Losing Steam Blog post 8 min read Tristan Loffler , Guy…",
+        "url": "https://www.msci.com/research-and-insights/blog-post/renewable-energy-carbon-credits-losing-steam",
+        "publishedAt": "2024-08-07T07:00:00.000Z",
+        "image": "https://www.msci.com/_next/static/media/apple-touch-icon.18hr60y47ceyt.png",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1370,31 +1418,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUl4R2taazBndXh6OERQbm1mNzZ2NVB3UW5FRXlKT3ZJZGJ2TTRocXBkSXIzV2xJM19zR2NDWk54cnhQM1Q1d1ZHRThpelVsWm4yMFNhdzMxX05HSVNzaVNhOWx3cWZmRUZoYU9FTEEzRUt3WTBGLWJZbnVKcHJ0bXU0V0FBQjdUbzBnMlQ5WkU4WVpKYS1uM29BZ0l0eWVsT1RMYUdiZ0lreldf?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "world"
-      },
-      {
-        "id": "google-carbon-glossary-carbon-brief-s-guide-to-the-ter-2023-09-24",
-        "source": "google-carbon",
-        "sourceName": "Carbon Markets",
-        "type": "esg",
-        "tag": "CARBON MARKET",
-        "accent": "#a78bfa",
-        "title": "Glossary: Carbon Brief’s guide to the terminology of carbon offsets - Carbon Brief",
-        "excerpt": "The world’s top polluters are increasingly relying on “carbon offsets” to make claims about slashing their climate impact and reaching net-zero. Put simply, carbon-offsetting involves an entity that emits greenhouse gases into the atmosphere paying for another entity to pollute less. For example, an airline in a developed country that wants to claim it is reducing its emissions can pay for a patch of rainforest to be protected in the Amazon. This – in theory – “cancels out” some of the airline’s pollution. As Carbon Brief has detailed in a newly…",
-        "url": "https://interactive.carbonbrief.org/carbon-offsets-2023/glossary.html",
-        "publishedAt": "2023-09-24T07:00:00.000Z",
-        "image": "https://interactive.carbonbrief.org/carbon-offsets-2023/images/social/glossary-social.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RYllZZXlWXzB3WGNCcFZjRUo2cmp4bERzaUhxMVJUYWZ0TEtVUy1UU3JZdDk2N19OQWtxME12VWdDQVNNU01xc1lwbzBDelNkV0RwdlJzem9QQkV3QXh5Tkt3azk3bUNEZnRoaE5jMHlLeTFfdTN0Vg?oc=5",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWI5djJSVFhjMkpFN3FQcTkxWFh3WVAwNm5UN1d1eFFkVmFGN2ZJWUNsZ3FwYkFRUFNQQXpEazg3OG54OWZUQndYdVlPUDJDaDRhUTZfTnNRODA2aWV6bzZ6dW9vWW1BRm04ei02RnlzcVk2d21HQ3NjZWxXczZTN1ZKRS1KT1ZDTmZ1T1NpVUd5X2lwcFhBb3pkOXNvUQ?oc=5",
           "imageSource": "publisher"
         },
         "region": "world"
@@ -1446,34 +1470,121 @@
           "imageSource": "publisher"
         },
         "region": "world"
-      },
-      {
-        "id": "google-carbon-the-4-best-carbon-offset-programs-for-20-2022-06-29",
-        "source": "google-carbon",
-        "sourceName": "Carbon Markets",
-        "type": "esg",
-        "tag": "CARBON MARKET",
-        "accent": "#a78bfa",
-        "title": "The 4 Best Carbon Offset Programs for 2024 - CarbonCredits.com",
-        "excerpt": "The world of carbon offsets and carbon offset programs can be quite complex and intimidating. So, if you’re looking for the best carbon offset programs for 2024 but don’t know your options, this article will guide you through. You’ll learn the important concepts, which carbon offset program should you choose, and why investing in this space matters. First things first. We need to define what does it mean by a carbon offset. And so carbon offsetting means financially supporting a project that can reduce emissions. Carbon offsets are produced by companies…",
-        "url": "https://carboncredits.com/the-4-best-carbon-offset-programs-for-2023/",
-        "publishedAt": "2022-06-29T07:00:00.000Z",
-        "image": "https://carboncredits.com/wp-content/uploads/2022/06/4-best-carbon-offset-programs-for-2023.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40UnhkS3p0eEZ4UHYzUVpjRzFlXzhkcW1RUmhoeEcxRzU3WjNxN2pjdGRKZHo2OEZKTkVUcHVsRXhKdFdxeF9xV0VvZ3R2SFh6dUM3ODNSVmVhZ3h5VnlHazZrU2Z1d0IxS3JocXR1WE1mWWRYdzh1TQ?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "world"
       }
     ]
   },
   "articles": [
+    {
+      "id": "verra-verra-releases-updated-pavement-replacem-2026-12-02",
+      "source": "verra",
+      "sourceName": "Verra",
+      "type": "announcement",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "Verra Releases Updated Pavement Replacement Methodology",
+      "excerpt": "Verra has released VM0039 Reclaimed Asphalt Pavement Treatments in Road Construction, v1.2 in the Verified Carbon Standard (VCS) Program . This constitutes a minor revision to VM0039 Foam Stabilized Base and Asphalt Mixtures in Pavement Application, v1.1 . VM0039 provides a framework for the quantification of greenhouse gas (GHG) emission reductions associated with the production and installation of reclaimed asphalt pavement (RAP) treatments as substitutes for hot mix asphalt (HMA) and warm mix asphalt (WMA) in road construction projects located in the…",
+      "url": "https://verra.org/verra-releases-updated-pavement-replacement-methodology/",
+      "publishedAt": "2026-12-02T21:03:59.000Z",
+      "image": "https://verra.org/wp-content/uploads/2026/12/charlygutmann-roller-1887796-scaled-e1796241992760.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Announcements",
+        "feed": "https://verra.org/feed/",
+        "imageSource": "publisher"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-lego-invests-over-1b-in-renewable-powere-2026-12-02",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Lego invests over $1B in renewable-powered factory in Portugal",
+      "excerpt": "The Danish toymaker said it plans to source 100% renewable energy for the new factory and expects 80% of its annual energy needs to be met through sustainable onsite infrastructure like solar panels.",
+      "url": "https://www.esgdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876167/",
+      "publishedAt": "2026-12-02T17:38:11.000Z",
+      "image": "https://imgproxy.divecdn.com/SAo0UXWRu4texXSZHiHve9Qoq-chRof8s3FxpWjje_s/g:nowe:0:0/c:5415:3059/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MjM4MTM0NTQuanBn.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-anthropic-doubles-down-on-calls-for-fede-2026-12-02",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "POLICY",
+      "accent": "#5eead4",
+      "title": "Anthropic doubles down on calls for federal regulation of AI",
+      "excerpt": "The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards.",
+      "url": "https://www.esgdive.com/news/anthropic-doubles-down-AI-legislation/876134/",
+      "publishedAt": "2026-12-02T16:29:00.000Z",
+      "image": "https://imgproxy.divecdn.com/VAe48NTN3seaX3QZ16KSJfU6lRGnLDwLVB5gGL12rfs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BbnRocm9waWMtQ0VPLURhcmlvLUFtb2RlaS5qcGc=.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-active-surfaces-raises-8-million-to-buil-2026-12-02",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Active Surfaces Raises $8 Million to Build Flexible, Ultralight Solar Modules",
+      "excerpt": "Solar technology developer Active Surfaces announced that it has raised $8 million in funding, with proceeds aimed at commercializing its lightweight, flexible solar modules for use on buildings and other surfaces unable to support conventional solar panels. Founded in 2022 as a spinout of the Massachusetts Institute of Technology (MIT), Woburn, Massachusetts-based Active Surfaces develops ultralight solar modules for applications including roofs, walls and parking decks. The company’s modules weigh 0.3 pounds per square foot, one-twentieth the weight…",
+      "url": "https://www.esgtoday.com/active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules/?utm_source=rss utm_medium=rss utm_campaign=active-surfaces-raises-8-million-to-build-flexible-ultralight-solar-modules",
+      "publishedAt": "2026-12-02T16:26:31.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Active-Surfaces.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Energy Transition",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-eib-launches-free-physical-climate-risk--2026-12-02",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "EIB Launches Free Physical Climate Risk Assessment Solution for Investors",
+      "excerpt": "The European Investment Bank (EIB) Group announced the launch of ClimateSET, a new tool aimed at enabling investors to screen asset-based investments and explore future climate risks for locations worldwide, using data from Copernicus, the Earth observation component of the EU’s Space program. According to EIB, the launch of the new solution complements its recently announced plan to deliver at least €30 billion in climate adaptation financing by 2030, by helping the finance industry to integrate climate resilience into investment decisions. EIB…",
+      "url": "https://www.esgtoday.com/eib-launches-free-physical-climate-risk-assessment-solution-for-investors/?utm_source=rss utm_medium=rss utm_campaign=eib-launches-free-physical-climate-risk-assessment-solution-for-investors",
+      "publishedAt": "2026-12-02T15:36:16.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EIB-Climateset.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "ESG Tools, Services",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
     {
       "id": "esg-today-totalenergies-acquires-7-gw-solar-portfo-2026-12-02",
       "source": "esg-today",
@@ -1717,50 +1828,6 @@
       "region": "world"
     },
     {
-      "id": "esg-today-ikea-invests-in-mattress-recycling-platf-2026-12-01",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "IKEA Invests in Mattress Recycling Platform RetourMat",
-      "excerpt": "Ingka Group, the largest IKEA retailer accounting for more than 85% of the chain’s retail sales, announced a new investment by its investment arm, Ingka Investments, in mattress recycling company RetourMat, aimed at expanding its operations into Denmark and increasing its annual recycling capacity across Europe to nearly three million mattresses. Founded in 2009, Netherlands-based RetourMat is Europe’s largest mattress recycler, specializing in recovering materials from discarded mattresses for reuse. The company converts recovered foam into rebond foam…",
-      "url": "https://www.esgtoday.com/ikea-invests-in-mattress-recycling-platform-retourmat/?utm_source=rss utm_medium=rss utm_campaign=ikea-invests-in-mattress-recycling-platform-retourmat",
-      "publishedAt": "2026-12-01T11:03:27.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IKEA.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Companies",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-eu-reaches-deal-to-more-than-double-cbam-2026-12-01",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
-      "excerpt": "Lawmakers in the European Parliament and EU Member States announced that they have reached a provisional deal on a series of measures to strengthen the Carbon Border Adjustment Mechanism (CBAM), the EU’s carbon tax on imported goods, its key tool to ensure that EU carbon pricing results in actual emissions reductions, and not simply a reallocation of production to areas with looser environmental requirements. The new agreement will result in the expansion of CBAM to cover more than 400 new downstream products, primarily those in industrial supply…",
-      "url": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/?utm_source=rss utm_medium=rss utm_campaign=eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products",
-      "publishedAt": "2026-12-01T10:40:15.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-flags4.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Environment",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
       "id": "esg-dive-former-uber-worker-alleges-disability-bi-2026-11-30",
       "source": "esg-dive",
       "sourceName": "ESG Dive",
@@ -1915,6 +1982,30 @@
       "region": "world"
     },
     {
+      "id": "google-carbon-gold-standard-seeks-feedback-on-food-was-2026-11-25",
+      "source": "google-carbon",
+      "sourceName": "Carbon Markets",
+      "type": "esg",
+      "tag": "CARBON MARKET",
+      "accent": "#a78bfa",
+      "title": "Gold Standard seeks feedback on food waste carbon methodology - Quantum Commodity Intelligence",
+      "excerpt": "Search and filter all the latest news, prices and analysis for carbon offset markets from Quantum Commodity Intelligence.",
+      "url": "https://www.qcintel.com/carbon/article/gold-standard-seeks-feedback-on-food-waste-carbon-methodology-78254.html",
+      "publishedAt": "2026-11-25T15:58:11.000Z",
+      "image": "/i/qci_logo_sq_300x300.png",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZHJUS0hmdEtseXNENHN3c0xiVkFJc2xGSHdVR00zVzFMTjZZOWhJY0RWMjNQQy1IS2hIOVNhc3lndW5BeEFvR284MEV1bUdUaWFRYmlnRnFuTklPZUFRNFg3OEJoVDJ2RWZxUWlPdFlnbGdXSDF0cmt1RUpMQTFkSzBrWWtYN2toUF9VNkFzTjhsYnQ5aHlPSUo3ajVLRXFYaEpHM3JjYUoxdUZjZWRkdQ?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "world"
+    },
+    {
       "id": "esg-dive-peta-pepsico-shareholders-call-out-anima-2026-11-24",
       "source": "esg-dive",
       "sourceName": "ESG Dive",
@@ -1999,50 +2090,6 @@
       "meta": {
         "category": "Uncategorized",
         "feed": "https://www.carbonbrief.org/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-how-brooks-running-is-using-supplier-dat-2026-11-23",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "POLICY",
-      "accent": "#5eead4",
-      "title": "How Brooks Running is using supplier data to address human rights risks",
-      "excerpt": "The brand conducts an annual mock detention exercise with suppliers to improve visibility over a broader range of materials and downstream compliance.",
-      "url": "https://www.esgdive.com/news/how-brooks-running-is-using-supplier-data-to-address-human-rights-risks/875326/",
-      "publishedAt": "2026-11-23T17:11:00.000Z",
-      "image": "https://imgproxy.divecdn.com/hgSDgbfCfVPRovwWu1c2n5ip-mBINSqs9oPoPQBkLDQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TMjNfQVBSX1RyYWlsTG9va2Jvb2tfSG9vZFJpdmVyX0ltYWdlXzEuanBn.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-labor-dept-proposes-removing-esg-referen-2026-11-23",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Labor Dept. proposes removing ESG references from 401(k) rule",
-      "excerpt": "The proposed rule would also seek to place a heightened focus on fund managers shareholder engagement and proxy voting activities.",
-      "url": "https://www.esgdive.com/news/labor-dept-proposes-removing-esg-references-from-401k-rule/875492/",
-      "publishedAt": "2026-11-23T16:52:00.000Z",
-      "image": "https://imgproxy.divecdn.com/0LxSrce7OfvZ-m6rfFf19eoy2fO2raxKq91C5n__SkY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjI4NTA1NzgzLmpwZw==.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
       },
       "region": "world"
     },
@@ -2144,17 +2191,19 @@
       "tag": "INDIA",
       "accent": "#fbbf24",
       "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
-      "excerpt": "India’s carbon market must not turn marginal farmers into greenwashing suppliers Ideas for India",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
+      "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
+      "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
       "publishedAt": "2026-11-19T03:28:10.000Z",
-      "image": null,
+      "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
       "country": "India",
       "methodology": null,
       "registryId": null,
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
+        "imageSource": "publisher"
       },
       "region": "india"
     },
@@ -2342,52 +2391,6 @@
       "region": "india"
     },
     {
-      "id": "verra-verra-secures-first-icvcm-approval-for-t-2026-11-03",
-      "source": "verra",
-      "sourceName": "Verra",
-      "type": "announcement",
-      "tag": "VERRA",
-      "accent": "#86efac",
-      "title": "Verra Secures First ICVCM Approval for Transition Credits from Early Coal Retirement",
-      "excerpt": "WASHINGTON – Nov. 3, 2026 | Verra’s methodology for the early retirement of coal-fired power plants is the first energy transition methodology to receive approval from the Integrity Council for the Voluntary Carbon Market (ICVCM) as meeting the Core Carbon Principles (CCPs). This means that means transition credits issued under Verified Carbon Standard (VCS) Program methodology VM0052 Accelerated Retirement of Coal-fired Power Plants Using a Just Transition, v1.1 can now carry the CCP label: the highest benchmark for quality in the carbon markets. Verra…",
-      "url": "https://verra.org/verra-secures-first-icvcm-approval-for-transition-credits-from-early-coal-retirement/",
-      "publishedAt": "2026-11-03T12:00:00.000Z",
-      "image": "https://verra.org/wp-content/uploads/2026/11/pexels-pixabay-46801-scaled.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Announcements",
-        "feed": "https://verra.org/feed/",
-        "imageSource": "publisher"
-      },
-      "region": "world"
-    },
-    {
-      "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "CLIMATE",
-      "accent": "#34d399",
-      "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
-      "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
-      "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
-      "publishedAt": "2026-11-03T08:00:00.000Z",
-      "image": null,
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-india-india-s-carbon-market-needs-more-than-a--2026-10-21",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2407,54 +2410,6 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1Q1LW9Zd1RmNXpHUkpRS3BlNUhlS2tnNjdJQm0yRGdGMXZpQVA1blAzU1l4UzBOMGxJbFRib0R2N3pDUVViNDFjREVxeExWQ3llZEZ1ODdaM3BDMEtWYl96b0pwYUlleWRJTGZfRHlFX0lKZ3BKbXNkbkV0MnNkdFUwal9hdUFsQVBVUXVSWTlpS0RjMTFfdWwtenowN0pKeFpoWE13UURGeVVaM1JSUlZ2VlA4TWp5Q1RLUWhnSDFVc090NzFPRGZhUQ?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-subscriberwrites-hosting-the-table-how-i-2026-10-07",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "SubscriberWrites: Hosting the Table: How India Can Turn BRICS Carbon Credits into Global South Power - ThePrint",
-      "excerpt": "--> Facebook X LinkedIn WhatsApp Email Copy Link Stay updated with ThePrint: Preferred Source Google Discover --> Thank you dear subscribers, we are overwhelmed with your response. Your Turn is a unique section from ThePrint featuring points of view from its subscribers. If you are a subscriber, have a point of view, please send it to us. If not, do subscribe here: https://theprint.in/subscribe/ T he BRICS summit in New Delhi is over. The leaders have gone home, the declarations have been released and the familiar language of cooperation, development…",
-      "url": "https://theprint.in/yourturn/subscriberwriteshosting-the-table-how-india-can-turn-brics-carbon-credits-into-global-south-power/3064160/",
-      "publishedAt": "2026-10-07T07:00:00.000Z",
-      "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/09/1002411058-1-e1791363207978.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWkVuamZGUl8wLThlZ0VWNHd6aTUtSEpSOHd6Yk5CMERvOEJBN2k3MkJtNDdIWnJWN0t3X0xXaUFPenFMV1ZaRHlIRGdsR2N1OE52U3gtQ2FRLTlYbFk5MGRCY0xxTjFCTEhJWnUyUTdPVEVYREtmeVpNMXUyR1FOTFNHMGNVTXFLc3VKcDl1X2lid3c1aEg2dVA1OG9uTVNhVjlIUGNydHY3amFfR0ZLeTNvUGd5dHI1YU53ZWZSN2s4eWE4UEEzN2JxN0k2MWh60gHWAUFVX3lxTFBnMTlkY3hkWFNSM3ZrdWVhSTI5WWtTdVZNX0RxZm9ITV9mUGxQSFBlc2dpM2lMMl9DeXRWeU1zV3NseVREd0IyU2NrRTRHb01yUzZfaFVlRmdJZ2h4Q09WMUZFMEdoUDRVRDk3REFjUm1NWVViZXBWaXFETnc5Wk9sNENuV3AzSi03R2ZaUExCUHBOdTh2QUJna3hacnJpQ01OOE5qYUlVUGFCMUR5cWhzYnNSLTBQSkxkOHg1NER5cWNiZXhfN0lrU0dpR1FZaDlIR0ZxRlE?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "Workshop: Modelling insights and design choices for a credible Indian carbon market - Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Event…",
-      "url": "https://ieefa.org/events/workshop-modelling-insights-and-design-choices-credible-indian-carbon-market",
-      "publishedAt": "2026-09-25T11:13:53.000Z",
-      "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-09/DSC02738_optimized_1000.jpg?itok=gdtRUNGG",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2532,6 +2487,29 @@
       "region": "india"
     },
     {
+      "id": "google-carbon-verra-wins-icvcm-approval-for-vcs-versio-2026-09-03",
+      "source": "google-carbon",
+      "sourceName": "Carbon Markets",
+      "type": "esg",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens - CarbonCredits.com",
+      "excerpt": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens CarbonCredits.com",
+      "url": "https://carboncredits.com/verra-vcs-version-5-icvcm-approval/",
+      "publishedAt": "2026-09-03T07:00:00.000Z",
+      "image": null,
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5"
+      },
+      "region": "world"
+    },
+    {
       "id": "google-carbon-verra-and-gold-standard-unveil-new-digit-2026-08-25",
       "source": "google-carbon",
       "sourceName": "Carbon Markets",
@@ -2587,10 +2565,10 @@
       "tag": "GREEN HYDROGEN",
       "accent": "#5eead4",
       "title": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd - Eurasia Review",
-      "excerpt": "India s hydrogen-powered train Namo Green Rail. Photo Credit: Kshitij08, Wikipedia Commons Green hydrogen is emerging as sustainable and resilience sources of energy for achieving the target of net-zero carbon emissions. India user a new phase of green energy transaction with the launch of its first hydrogen-powered train. The train, is also known as Namo Green Rail, was flagged off by Prime Minister Narendra Modi, running from Jind to Sonipat city in the northern state of Haryana. Indian Railways achieving significant milestone by adopting sustainable…",
+      "excerpt": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd Eurasia Review",
       "url": "https://www.eurasiareview.com/06082026-a-new-era-of-green-mobility-a-milestone-in-sustainable-railway-transportation-oped/",
       "publishedAt": "2026-08-06T07:00:00.000Z",
-      "image": "https://www.eurasiareview.com/wp-content/uploads/2026/08/a-51.jpg",
+      "image": null,
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2598,10 +2576,9 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5",
-        "imageSource": "publisher"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5"
       },
-      "region": "india"
+      "region": "world"
     },
     {
       "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
@@ -2623,6 +2600,30 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-india-the-road-ahead-for-india-s-carbon-credit-2026-07-14",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "The road ahead for India’s Carbon Credit Trading Scheme - Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Report…",
+      "url": "https://ieefa.org/resources/road-ahead-indias-carbon-credit-trading-scheme",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-07/hero%20graphic%20%282%29.jpg?itok=ndbztcZ7",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vd210Z0lYcEl0RUVyU2FzZVM5WE9QVFJUNTgxMVFaTDNocFRmVmdLbnpUeFJfSWhVMEZDSUxpaG9SNjFyZ2xpNWFIVjEyT3FieHdzUjdoZmg4SEo4WnhjRlVpV2Q0c3J2UEk4Qmw4QzB3UW5pMThTNjJsQkpFNWM?oc=5",
+        "imageSource": "publisher"
       },
       "region": "india"
     },
@@ -2699,6 +2700,53 @@
       "region": "world"
     },
     {
+      "id": "google-india-cbam-trends-in-indian-industries-ey-2026-04-03",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "CBAM trends in Indian industries - EY",
+      "excerpt": "Insights AI CFO CEO EY Transformation Services AI Agentic AI AI Ready Data ey.ai The Reimagination Engine Physical AI Responsible AI Assurance Services Climate Change and Sustainability Services Financial Accounting and Advisory Services Forensic and Integrity Services Consulting Cybersecurity Digital Transformation People and Workforce Risk Consulting Services Supply Chain Management and Operations Technology Transformation Global Capability Centers Capability Center-as-a-Service (CaaS) EY GCC Exchange: Video Series EY GCC Leadership Dialogues The FS…",
+      "url": "https://www.ey.com/en_in/insights/climate-change-sustainability-services/how-indian-industries-are-adapting-to-cbam-and-carbon-pricing",
+      "publishedAt": "2026-04-03T07:24:04.000Z",
+      "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/climate-change-sustainability-services/images/2026/ey-carbon-stones.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTdQN21xMnpTcHh1dFRnQTcyMnk4UENWRnE5cEtyc1FUZmlEdUtjR0pDN0JMY3hlODdMTlY2S0x4OEFjN0RROVU0WnhPaS1kREx2OE9DRy1oRU1yeXJ2RjhscG9ZUjB3R2xsTW1zd3Rsa0RkdEhuZ3dJN2ZTcWt1a19LTHlTVkduV0tWOTFrTTF5cEdHRXVWVTg1UE9XSTRHZ3ZBWV9DUHo1Q2RSMWtnUmJGS1VtbUhVNG9TbnA1VHV4YVJraGNjcVBpcjZKSnM?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - www.pib.gov.in",
+      "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments www.pib.gov.in",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
+      "publishedAt": "2026-03-21T07:00:00.000Z",
+      "image": null,
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-h2-decarbonizing-india-s-development-journe-2026-02-25",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2769,17 +2817,17 @@
       "region": "world"
     },
     {
-      "id": "google-carbon-beyond-price-rethinking-carbon-credit-va-2024-11-27",
+      "id": "google-carbon-renewable-energy-carbon-credits-losing-s-2024-08-07",
       "source": "google-carbon",
       "sourceName": "Carbon Markets",
       "type": "esg",
       "tag": "CARBON MARKET",
       "accent": "#a78bfa",
-      "title": "Beyond price: rethinking carbon credit value in the voluntary market - Lockton",
-      "excerpt": "Back Back Prices in voluntary carbon credit markets have declined broadly, but there is growing evidence of price differentiation based on quality attributes. This suggests the market is maturing in how it values carbon credits beyond traditional pricing. Voluntary carbon markets allow carbon emitters to offset their unavoidable emissions by purchasing carbon credits. These are generated by projects removing or reducing greenhouse gas (GHG) emissions from the atmosphere. The voluntary carbon credit market trades certified and transferrable instruments…",
-      "url": "https://global.lockton.com/news-insights/beyond-price-rethinking-carbon-credit-value-in-the-voluntary-market",
-      "publishedAt": "2024-11-27T08:00:00.000Z",
-      "image": "https://d2vppzocvtms05.cloudfront.net/media/0B4364C5-217D-4EFD-B9C36F1977EF6D20/CEAE51AE-8D32-420E-9AE3CF9B2779C87D/webimage-2BC26D0B-8591-4912-AD0175D1031B7F2F.png",
+      "title": "Renewable-Energy Carbon Credits Losing Steam - MSCI",
+      "excerpt": "Looking for a custom solution? Get in touch Stay current with our award-winning research. Find standardized, validated signals to sharpen your investment process. Transparent, responsive and representative indexes designed to reflect the U.S. equity market, from broad market coverage to distinct size segments. Separating sector, size, leverage and location shows what investors actually own. Search Get in touch Research & Insights / Blog posts Research & Insights Renewable-Energy Carbon Credits Losing Steam Blog post 8 min read Tristan Loffler , Guy…",
+      "url": "https://www.msci.com/research-and-insights/blog-post/renewable-energy-carbon-credits-losing-steam",
+      "publishedAt": "2024-08-07T07:00:00.000Z",
+      "image": "https://www.msci.com/_next/static/media/apple-touch-icon.18hr60y47ceyt.png",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2787,31 +2835,7 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUl4R2taazBndXh6OERQbm1mNzZ2NVB3UW5FRXlKT3ZJZGJ2TTRocXBkSXIzV2xJM19zR2NDWk54cnhQM1Q1d1ZHRThpelVsWm4yMFNhdzMxX05HSVNzaVNhOWx3cWZmRUZoYU9FTEEzRUt3WTBGLWJZbnVKcHJ0bXU0V0FBQjdUbzBnMlQ5WkU4WVpKYS1uM29BZ0l0eWVsT1RMYUdiZ0lreldf?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "world"
-    },
-    {
-      "id": "google-carbon-glossary-carbon-brief-s-guide-to-the-ter-2023-09-24",
-      "source": "google-carbon",
-      "sourceName": "Carbon Markets",
-      "type": "esg",
-      "tag": "CARBON MARKET",
-      "accent": "#a78bfa",
-      "title": "Glossary: Carbon Brief’s guide to the terminology of carbon offsets - Carbon Brief",
-      "excerpt": "The world’s top polluters are increasingly relying on “carbon offsets” to make claims about slashing their climate impact and reaching net-zero. Put simply, carbon-offsetting involves an entity that emits greenhouse gases into the atmosphere paying for another entity to pollute less. For example, an airline in a developed country that wants to claim it is reducing its emissions can pay for a patch of rainforest to be protected in the Amazon. This – in theory – “cancels out” some of the airline’s pollution. As Carbon Brief has detailed in a newly…",
-      "url": "https://interactive.carbonbrief.org/carbon-offsets-2023/glossary.html",
-      "publishedAt": "2023-09-24T07:00:00.000Z",
-      "image": "https://interactive.carbonbrief.org/carbon-offsets-2023/images/social/glossary-social.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RYllZZXlWXzB3WGNCcFZjRUo2cmp4bERzaUhxMVJUYWZ0TEtVUy1UU3JZdDk2N19OQWtxME12VWdDQVNNU01xc1lwbzBDelNkV0RwdlJzem9QQkV3QXh5Tkt3azk3bUNEZnRoaE5jMHlLeTFfdTN0Vg?oc=5",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWI5djJSVFhjMkpFN3FQcTkxWFh3WVAwNm5UN1d1eFFkVmFGN2ZJWUNsZ3FwYkFRUFNQQXpEazg3OG54OWZUQndYdVlPUDJDaDRhUTZfTnNRODA2aWV6bzZ6dW9vWW1BRm04ei02RnlzcVk2d21HQ3NjZWxXczZTN1ZKRS1KT1ZDTmZ1T1NpVUd5X2lwcFhBb3pkOXNvUQ?oc=5",
         "imageSource": "publisher"
       },
       "region": "world"
@@ -2860,30 +2884,6 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "world"
-    },
-    {
-      "id": "google-carbon-the-4-best-carbon-offset-programs-for-20-2022-06-29",
-      "source": "google-carbon",
-      "sourceName": "Carbon Markets",
-      "type": "esg",
-      "tag": "CARBON MARKET",
-      "accent": "#a78bfa",
-      "title": "The 4 Best Carbon Offset Programs for 2024 - CarbonCredits.com",
-      "excerpt": "The world of carbon offsets and carbon offset programs can be quite complex and intimidating. So, if you’re looking for the best carbon offset programs for 2024 but don’t know your options, this article will guide you through. You’ll learn the important concepts, which carbon offset program should you choose, and why investing in this space matters. First things first. We need to define what does it mean by a carbon offset. And so carbon offsetting means financially supporting a project that can reduce emissions. Carbon offsets are produced by companies…",
-      "url": "https://carboncredits.com/the-4-best-carbon-offset-programs-for-2023/",
-      "publishedAt": "2022-06-29T07:00:00.000Z",
-      "image": "https://carboncredits.com/wp-content/uploads/2022/06/4-best-carbon-offset-programs-for-2023.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40UnhkS3p0eEZ4UHYzUVpjRzFlXzhkcW1RUmhoeEcxRzU3WjNxN2pjdGRKZHo2OEZKTkVUcHVsRXhKdFdxeF9xV0VvZ3R2SFh6dUM3ODNSVmVhZ3h5VnlHazZrU2Z1d0IxS3JocXR1WE1mWWRYdzh1TQ?oc=5",
         "imageSource": "publisher"
       },
       "region": "world"
