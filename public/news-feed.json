@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-08T11:33:06.782Z",
+  "fetchedAt": "2026-12-08T19:24:40.282Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -45,16 +45,38 @@
   ],
   "stats": {
     "total": 62,
-    "india": 16,
-    "world": 46,
+    "india": 17,
+    "world": 45,
     "withImages": 57,
-    "avgExcerptLength": 448,
+    "avgExcerptLength": 449,
     "verra": 10,
     "registry": 0,
     "esg": 52
   },
   "sections": {
     "india": [
+      {
+        "id": "esg-today-aiib-signs-1-25-billion-finance-deals-to-2026-12-08",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
+        "excerpt": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements totaling $1.25 billion with seven Indian financial institutions, aimed at supporting investments in renewable energy, battery energy storage systems, sustainable transportation, and other climate mitigation activities, including innovative technologies. The transactions come as India’s transition to a low-carbon economy requires substantial investment in clean energy and sustainable infrastructure. According to AIIB, the program…",
+        "url": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss utm_medium=rss utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
+        "publishedAt": "2026-12-08T15:46:12.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/AIIB-india.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Sustainable Finance",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "india"
+      },
       {
         "id": "google-india-india-s-carbon-market-must-not-turn-marg-2026-11-19",
         "source": "google-india",
@@ -438,6 +460,183 @@
     ],
     "world": [
       {
+        "id": "esg-today-warner-music-group-appoints-madeleine-sm-2026-12-08",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG",
+        "excerpt": "Global music entertainment company Warner Music Group (WMG) announced the appointment of Madeleine Smith as VP of Global ESG, the top ESG position at the company. Smith takes on the new position after 4 years at Warner Music Group, most recently serving as Senior Director, ESG. Prior to joining the company, she served as Project Director at circular economy-focused firm Closed Loop Partners, and also worked in supply chain and sustainability-focused roles at apparel, footwear and equipment company VF Corporation. In her new role leading WMG’s global ESG…",
+        "url": "https://www.esgtoday.com/warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg/?utm_source=rss utm_medium=rss utm_campaign=warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg",
+        "publishedAt": "2026-12-08T18:06:30.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Warner-Smith.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Companies",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-hsbc-launches-saf-program-to-decarbonize-2026-12-08",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "CARBON MARKET",
+        "accent": "#a78bfa",
+        "title": "HSBC launches SAF program to decarbonize business travel",
+        "excerpt": "The London-based bank is partnering with British Airways, Cathay Pacific and Shell Aviation to back sustainable aviation fuel and offset emissions associated with its business flights.",
+        "url": "https://www.esgdive.com/news/hsbc-launches-saf-program-to-decarbonize-business-travel/876709/",
+        "publishedAt": "2026-12-08T17:30:01.000Z",
+        "image": "https://imgproxy.divecdn.com/O96mOtRDEWW4WYWhM9ueeIYZvF8RG3ZTvXhst6J7Kto/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MzI1ODM0MTQuanBn.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-sec-investment-advisers-don-t-need-to-vo-2026-12-08",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "SEC: Investment advisers don’t need to vote every proxy",
+        "excerpt": "The agency is emphasizing alternative arrangements advisers can make with their clients, including abstaining from votes or adopting pass-through voting policies.",
+        "url": "https://www.esgdive.com/news/sec-guidance-investment-advisers-dont-need-to-vote-every-proxy/876690/",
+        "publishedAt": "2026-12-08T16:32:00.000Z",
+        "image": "https://imgproxy.divecdn.com/L8855Y2BXPvAqNwFru0_s3noFPvBDpjnwEgZ6h09m8c/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjEyMDAyMTg4LmpwZw==.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-nvidia-discloses-material-weaknesses-del-2026-12-08",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Nvidia discloses material weaknesses, delays 10-Q",
+        "excerpt": "The embattled AI chip maker notified the Securities and Exchange Commission of its inability to file its 10-Q on time in a filing late Friday.",
+        "url": "https://www.esgdive.com/news/nvidia-discloses-material-weaknesses-delays-10-q/876688/",
+        "publishedAt": "2026-12-08T16:20:00.000Z",
+        "image": "https://imgproxy.divecdn.com/ikKfm4CsBCKJTPcR6jxysUon_j9dzd3f01SJObL8B_o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS92b3lhZ2VyLWV4dGVyaW9yLXNpZ24tMl8xODI5YWMzYy04NWFjLTQ5MjktOGM2Ny01OTk0YzE1YzcwYzktcHJ2LmpwZw==.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-canada-to-miss-2030-climate-target-reset-2026-12-08",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Canada to Miss 2030 Climate Target, Resets 2050 Net Zero Strategy",
+        "excerpt": "Canadian Prime Minister Mark Carney announced the launch of Canada’s new “Net-Zero Action Agenda,” its new 2050 net zero strategy, while acknowledging that the country will not hit the 2030 emissions reduction goal set by the former government under Prime Minister Justin Trudeau. In a speech announcing the new strategy, Carney said that it will shift Canada’s emissions reduction approach from “bans and regulations” to investments and incentives, with progress towards the 2050 goal also relying heavily on the development of new technologies over the…",
+        "url": "https://www.esgtoday.com/canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy/?utm_source=rss utm_medium=rss utm_campaign=canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy",
+        "publishedAt": "2026-12-08T15:24:33.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Canada-Carney4.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Environment",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "carbon-brief-explainer-how-climate-change-is-affectin-2026-12-08",
+        "source": "carbon-brief",
+        "sourceName": "Carbon Brief",
+        "type": "esg",
+        "tag": "CLIMATE",
+        "accent": "#34d399",
+        "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+        "excerpt": "Share Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called the “global carbon cycle”. For thousands of years, this cycle was in balance. However, the advent of the industrial revolution turned the cycle on its head. The extraction and burning of coal, fossil gas and oil – in combination with the large-scale clearing of forests for agriculture – have released billions of tonnes of long-held carbon. Almost half of the carbon emitted by human activity stays in the atmosphere, causing global…",
+        "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+        "publishedAt": "2026-12-08T13:41:41.000Z",
+        "image": "https://interactive.carbonbrief.org/carbon-sinks-explainer/images/carbon-sinks-preview-card_1.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Uncategorized",
+          "feed": "https://www.carbonbrief.org/feed/",
+          "imageSource": "publisher"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-hsbc-to-apply-internal-carbon-price-on-b-2026-12-08",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "HSBC to Apply Internal Carbon Price on Business Flights to Support SAF Purchases",
+        "excerpt": "HSBC, British Airways, Cathay Pacific and Shell Aviation announced the launch of a new two-year program aimed at addressing HSBC’s business travel emissions through sustainable aviation fuel (SAF) purchases. The new program, scheduled to launch in January 2027, aims to fund SAF purchases corresponding to approximately 20% of HSBC’s annual business flight emissions in 2027 and 2028, based on 2024 flight volumes. The program spans the UK, Asia and global markets, extending support to some regions where SAF adoption is still at an early stage. Tom Byrne,…",
+        "url": "https://www.esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases/?utm_source=rss utm_medium=rss utm_campaign=hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases",
+        "publishedAt": "2026-12-08T13:32:35.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/HSBC3.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Companies",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-eu-lawmakers-back-major-reforms-to-emiss-2026-12-08",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "EU Lawmakers Back Major Reforms to Emissions Trading System to Ease Pressure on Industry",
+        "excerpt": "Lawmakers in the European Parliament’s Environment Committee (ENVI) adopted a position in a 45-31 vote, with 2 abstentions, to back a series of reforms to the EU Emissions Trading System (ETS), designed to relieve pressure on industry by slowing the trajectory of emissions reductions mandated by the carbon pricing system. While the ENVI Committee’s position backs many of the changes to the ETS proposed earlier this year by the European Commission, it pushes for a faster pace of emissions reduction than the Commission’s proposal, and also includes…",
+        "url": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/?utm_source=rss utm_medium=rss utm_campaign=eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry",
+        "publishedAt": "2026-12-08T12:34:35.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EUparliament.jpeg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Environment",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
         "id": "esg-today-chaincraft-raises-170-million-to-replace-2026-12-08",
         "source": "esg-today",
         "sourceName": "ESG Today",
@@ -659,72 +858,6 @@
         "region": "world"
       },
       {
-        "id": "esg-today-impact-fund-denmark-launches-program-to--2026-12-07",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Impact Fund Denmark Launches Program to Open Developing Markets Opportunities to Wider Investor Base",
-        "excerpt": "Danish development finance institution Impact Fund Denmark announced the launch of Impact Investor Partnership, a new four-year, DKK 150 million ($21.7 million) investment initiative in collaboration with the Danish Ministry of Foreign Affairs, aimed at mobilizing more than DKK 500 million ($72.2 million) in private capital for growth and developing markets. Impact Fund Denmark operates as Denmark’s development finance institution. The fund acts as an impact investor contributing to green, just and inclusive societies as well as supporting the…",
-        "url": "https://www.esgtoday.com/impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base/?utm_source=rss utm_medium=rss utm_campaign=impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base",
-        "publishedAt": "2026-12-07T11:55:56.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Impact-Fund-Denmark-Andreasen.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Investors",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-eu-commission-launches-5-2-billion-in-fu-2026-12-07",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "EU Commission Launches €5.2 Billion in Funding for Clean Tech, Industrial Decarbonization Projects",
-        "excerpt": "The European Commission announced the launch of a series of new calls for proposals under its Innovation Fund, with plans to reinvest up to €5.2 billion (USD$5.6 billion) in revenues from its Emissions Trading System (ETS) in projects advancing the clean transition and supporting the EU’s 2030 and 2050 climate goals. The new funding opportunities include more than €4.8 billion to scale up net zero technologies, hydrogen production and solutions to reduce emissions from industrial process heat, and adds for the first time a call for projects enabling…",
-        "url": "https://www.esgtoday.com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/?utm_source=rss utm_medium=rss utm_campaign=eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects",
-        "publishedAt": "2026-12-07T11:20:48.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/EU-flags3-3.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Energy Transition",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-esg-today-week-in-review-2026-12-06",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "ESG Today: Week in Review",
-        "excerpt": "This week in ESG news: EIB launches free climate risk assessment solution for investors; EFRAG reconsiders easier CSRD sustainability reporting rules for non-EU companies; $10.5 trillion investor alliance retains net zero portfolio commitment; EU expands CBAM carbon import tax to more than 400 new products; Switzerland moves to cut number of companies under sustainability reporting requirements in half; CDP sees 18% jump in companies awarded top sustainability reporting scores; sustainable investments funded by €85 billion EU green bond program…",
-        "url": "https://www.esgtoday.com/esg-today-week-in-review-286/?utm_source=rss utm_medium=rss utm_campaign=esg-today-week-in-review-286",
-        "publishedAt": "2026-12-06T08:15:00.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "ESG News",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
         "id": "esg-dive-mars-inks-california-solar-deal-to-cut-s-2026-12-04",
         "source": "esg-dive",
         "sourceName": "ESG Dive",
@@ -809,50 +942,6 @@
         "meta": {
           "category": "Uncategorized",
           "feed": "https://www.carbonbrief.org/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-eu-commission-greenlights-2-1-billion-st-2026-12-04",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production",
-        "excerpt": "The European Commission announced that it has approved a €2.1 billion state aid program by Germany, Luxemburg and Austria, aimed at supporting the production of synthetic aviation fuel (eSAF) in the European Economic Area (EEA). Fuel accounts for the vast majority of the aviation sector’s emissions. Generally produced from feedstocks such as waste oils and agricultural residues, sustainable aviation fuel (SAF) is seen as one of the key tools to help decarbonize the aviation industry in the near- to medium-term. According to a recent report by the…",
-        "url": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/?utm_source=rss utm_medium=rss utm_campaign=eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
-        "publishedAt": "2026-12-04T13:11:00.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Airplane.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Energy Transition",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-dnca-finance-appoints-andrea-sekularac-a-2026-12-04",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "DNCA Finance Appoints Andrea Sekularac as Head of Responsible Investment",
-        "excerpt": "Natixis Investment Managers affiliate asset management company DNCA Finance announced the appointment of Andrea Sekularac as Head of Responsible Investment. Sekularac joins DNCA Finance after more than ten years at Rothschild & Co Asset Management, most recently serving as an ESG Specialist, after holding roles on the firm’s product management team and investment solutions team. DNCA Finance noted her comprehensive expertise in sustainable finance issues, spanning investment management, product offering, regulation and client relations. François Collet,…",
-        "url": "https://www.esgtoday.com/dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment/?utm_source=rss utm_medium=rss utm_campaign=dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment",
-        "publishedAt": "2026-12-04T10:27:15.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DNCA-Sekularac.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Executive Moves",
-          "feed": "https://www.esgtoday.com/feed/"
         },
         "region": "world"
       },
@@ -947,72 +1036,6 @@
         "region": "world"
       },
       {
-        "id": "esg-dive-lego-invests-over-1b-in-renewable-powere-2026-12-02",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Lego invests over $1B in renewable-powered factory in Portugal",
-        "excerpt": "The Danish toymaker said it plans to source 100% renewable energy for the new factory and expects 80% of its annual energy needs to be met through sustainable onsite infrastructure like solar panels.",
-        "url": "https://www.esgdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876167/",
-        "publishedAt": "2026-12-02T17:38:11.000Z",
-        "image": "https://imgproxy.divecdn.com/SAo0UXWRu4texXSZHiHve9Qoq-chRof8s3FxpWjje_s/g:nowe:0:0/c:5415:3059/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MjM4MTM0NTQuanBn.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-anthropic-doubles-down-on-calls-for-fede-2026-12-02",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "POLICY",
-        "accent": "#5eead4",
-        "title": "Anthropic doubles down on calls for federal regulation of AI",
-        "excerpt": "The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards.",
-        "url": "https://www.esgdive.com/news/anthropic-doubles-down-AI-legislation/876134/",
-        "publishedAt": "2026-12-02T16:29:00.000Z",
-        "image": "https://imgproxy.divecdn.com/VAe48NTN3seaX3QZ16KSJfU6lRGnLDwLVB5gGL12rfs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BbnRocm9waWMtQ0VPLURhcmlvLUFtb2RlaS5qcGc=.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-unfi-cuts-distribution-center-energy-use-2026-12-01",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "UNFI cuts distribution center energy use in decarbonization push",
-        "excerpt": "Despite efforts, including solar power and an electric fleet, the food distributor said it s behind on its goal to reduce scope 3 emissions.",
-        "url": "https://www.esgdive.com/news/unfi-cuts-distribution-center-energy-use-to-decarbonize/875987/",
-        "publishedAt": "2026-12-01T17:00:00.000Z",
-        "image": "https://imgproxy.divecdn.com/e1n-v3cAZt8EI0hg0vx2OteMiIHfdXpXAfb1X48YUSs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX1JpdmVyc2lkZV9EQy5qcGc=.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
         "id": "carbon-brief-climate-change-has-made-powerful-el-ni-o-2026-12-01",
         "source": "carbon-brief",
         "sourceName": "Carbon Brief",
@@ -1090,28 +1113,6 @@
         "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
         "publishedAt": "2026-11-25T16:09:13.000Z",
         "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Uncategorized",
-          "feed": "https://www.carbonbrief.org/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "carbon-brief-cb-live-carbon-brief-journalists-discuss-2026-11-24",
-        "source": "carbon-brief",
-        "sourceName": "Carbon Brief",
-        "type": "esg",
-        "tag": "CLIMATE",
-        "accent": "#34d399",
-        "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
-        "excerpt": "Share Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live panel discussion. COP31 came to a dramatic conclusion nearly 50 hours after its scheduled close – making it the longest COP in history. Less than 24 hours later, Carbon Brief published its 21,000-word summary , capturing everything that happened in the negotiations, the cover decision and more. This includes the “Antalya pact”, proposed by the joint Turkish-Australian presidency, being rejected in the final hours of the summit by…",
-        "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
-        "publishedAt": "2026-11-24T17:06:20.000Z",
-        "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china-768x512.jpg",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1355,16 +1356,16 @@
         "region": "world"
       },
       {
-        "id": "google-carbon-carbon-markets-are-incomplete-without-nu-2025-09-23",
+        "id": "google-carbon-verra-rolls-out-first-high-integrity-for-2025-12-10",
         "source": "google-carbon",
         "sourceName": "Carbon Markets",
         "type": "esg",
-        "tag": "CARBON MARKET",
-        "accent": "#a78bfa",
-        "title": "Carbon markets are incomplete without nuclear - Utility Dive",
-        "excerpt": "Carbon markets are incomplete without nuclear Utility Dive",
-        "url": "https://www.utilitydive.com/news/carbon-markets-nuclear-power/759559/",
-        "publishedAt": "2025-09-23T07:00:00.000Z",
+        "tag": "VERRA",
+        "accent": "#86efac",
+        "title": "Verra Rolls Out First High-Integrity Forest Carbon Credits Under New Methodology - Carbon Herald",
+        "excerpt": "Verra Rolls Out First High-Integrity Forest Carbon Credits Under New Methodology Carbon Herald",
+        "url": "https://carbonherald.com/verra-high-integrity-forest-carbon-credits-methodology/",
+        "publishedAt": "2025-12-10T08:00:00.000Z",
         "image": null,
         "country": null,
         "methodology": null,
@@ -1373,7 +1374,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tRWIzX2xqc3d1V183ODhNNFJPS3dBaU9WNnRaSTB1el80RTAtMHVpOWVQRTRtOVQxSU1McHVHX1lHcTlENDIxUVFUVzB5UnFQYmwxWmxnMG1JM2gtQVVtcUZPQS1xVjVtS2RTYng3QTRCVXhmRnRHLQ?oc=5"
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORF9lbTBzUTR3ZHpSNHo5aDJ3UWxDNmM5THNIUXZIb294TUVOYlduZnhRY1VVQl9NTnR3RWhWT1JZdHNjUE1ZWV9JSk1QbmpnTWpKMFB6YlhxbkhfcmFZNW1uZFB0d0s2ODRGNnFFaV9kcGJwNnowLXdrbkZDMzFRUTZlWDk3OG8?oc=5"
         },
         "region": "world"
       },
@@ -1476,6 +1477,205 @@
     ]
   },
   "articles": [
+    {
+      "id": "esg-today-warner-music-group-appoints-madeleine-sm-2026-12-08",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG",
+      "excerpt": "Global music entertainment company Warner Music Group (WMG) announced the appointment of Madeleine Smith as VP of Global ESG, the top ESG position at the company. Smith takes on the new position after 4 years at Warner Music Group, most recently serving as Senior Director, ESG. Prior to joining the company, she served as Project Director at circular economy-focused firm Closed Loop Partners, and also worked in supply chain and sustainability-focused roles at apparel, footwear and equipment company VF Corporation. In her new role leading WMG’s global ESG…",
+      "url": "https://www.esgtoday.com/warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg/?utm_source=rss utm_medium=rss utm_campaign=warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg",
+      "publishedAt": "2026-12-08T18:06:30.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Warner-Smith.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Companies",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-hsbc-launches-saf-program-to-decarbonize-2026-12-08",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "CARBON MARKET",
+      "accent": "#a78bfa",
+      "title": "HSBC launches SAF program to decarbonize business travel",
+      "excerpt": "The London-based bank is partnering with British Airways, Cathay Pacific and Shell Aviation to back sustainable aviation fuel and offset emissions associated with its business flights.",
+      "url": "https://www.esgdive.com/news/hsbc-launches-saf-program-to-decarbonize-business-travel/876709/",
+      "publishedAt": "2026-12-08T17:30:01.000Z",
+      "image": "https://imgproxy.divecdn.com/O96mOtRDEWW4WYWhM9ueeIYZvF8RG3ZTvXhst6J7Kto/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MzI1ODM0MTQuanBn.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-sec-investment-advisers-don-t-need-to-vo-2026-12-08",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "SEC: Investment advisers don’t need to vote every proxy",
+      "excerpt": "The agency is emphasizing alternative arrangements advisers can make with their clients, including abstaining from votes or adopting pass-through voting policies.",
+      "url": "https://www.esgdive.com/news/sec-guidance-investment-advisers-dont-need-to-vote-every-proxy/876690/",
+      "publishedAt": "2026-12-08T16:32:00.000Z",
+      "image": "https://imgproxy.divecdn.com/L8855Y2BXPvAqNwFru0_s3noFPvBDpjnwEgZ6h09m8c/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjEyMDAyMTg4LmpwZw==.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-nvidia-discloses-material-weaknesses-del-2026-12-08",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Nvidia discloses material weaknesses, delays 10-Q",
+      "excerpt": "The embattled AI chip maker notified the Securities and Exchange Commission of its inability to file its 10-Q on time in a filing late Friday.",
+      "url": "https://www.esgdive.com/news/nvidia-discloses-material-weaknesses-delays-10-q/876688/",
+      "publishedAt": "2026-12-08T16:20:00.000Z",
+      "image": "https://imgproxy.divecdn.com/ikKfm4CsBCKJTPcR6jxysUon_j9dzd3f01SJObL8B_o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS92b3lhZ2VyLWV4dGVyaW9yLXNpZ24tMl8xODI5YWMzYy04NWFjLTQ5MjktOGM2Ny01OTk0YzE1YzcwYzktcHJ2LmpwZw==.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-aiib-signs-1-25-billion-finance-deals-to-2026-12-08",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
+      "excerpt": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements totaling $1.25 billion with seven Indian financial institutions, aimed at supporting investments in renewable energy, battery energy storage systems, sustainable transportation, and other climate mitigation activities, including innovative technologies. The transactions come as India’s transition to a low-carbon economy requires substantial investment in clean energy and sustainable infrastructure. According to AIIB, the program…",
+      "url": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss utm_medium=rss utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
+      "publishedAt": "2026-12-08T15:46:12.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/AIIB-india.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Sustainable Finance",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "india"
+    },
+    {
+      "id": "esg-today-canada-to-miss-2030-climate-target-reset-2026-12-08",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Canada to Miss 2030 Climate Target, Resets 2050 Net Zero Strategy",
+      "excerpt": "Canadian Prime Minister Mark Carney announced the launch of Canada’s new “Net-Zero Action Agenda,” its new 2050 net zero strategy, while acknowledging that the country will not hit the 2030 emissions reduction goal set by the former government under Prime Minister Justin Trudeau. In a speech announcing the new strategy, Carney said that it will shift Canada’s emissions reduction approach from “bans and regulations” to investments and incentives, with progress towards the 2050 goal also relying heavily on the development of new technologies over the…",
+      "url": "https://www.esgtoday.com/canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy/?utm_source=rss utm_medium=rss utm_campaign=canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy",
+      "publishedAt": "2026-12-08T15:24:33.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Canada-Carney4.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Environment",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "carbon-brief-explainer-how-climate-change-is-affectin-2026-12-08",
+      "source": "carbon-brief",
+      "sourceName": "Carbon Brief",
+      "type": "esg",
+      "tag": "CLIMATE",
+      "accent": "#34d399",
+      "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+      "excerpt": "Share Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called the “global carbon cycle”. For thousands of years, this cycle was in balance. However, the advent of the industrial revolution turned the cycle on its head. The extraction and burning of coal, fossil gas and oil – in combination with the large-scale clearing of forests for agriculture – have released billions of tonnes of long-held carbon. Almost half of the carbon emitted by human activity stays in the atmosphere, causing global…",
+      "url": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+      "publishedAt": "2026-12-08T13:41:41.000Z",
+      "image": "https://interactive.carbonbrief.org/carbon-sinks-explainer/images/carbon-sinks-preview-card_1.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Uncategorized",
+        "feed": "https://www.carbonbrief.org/feed/",
+        "imageSource": "publisher"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-hsbc-to-apply-internal-carbon-price-on-b-2026-12-08",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "HSBC to Apply Internal Carbon Price on Business Flights to Support SAF Purchases",
+      "excerpt": "HSBC, British Airways, Cathay Pacific and Shell Aviation announced the launch of a new two-year program aimed at addressing HSBC’s business travel emissions through sustainable aviation fuel (SAF) purchases. The new program, scheduled to launch in January 2027, aims to fund SAF purchases corresponding to approximately 20% of HSBC’s annual business flight emissions in 2027 and 2028, based on 2024 flight volumes. The program spans the UK, Asia and global markets, extending support to some regions where SAF adoption is still at an early stage. Tom Byrne,…",
+      "url": "https://www.esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases/?utm_source=rss utm_medium=rss utm_campaign=hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases",
+      "publishedAt": "2026-12-08T13:32:35.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/HSBC3.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Companies",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-eu-lawmakers-back-major-reforms-to-emiss-2026-12-08",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "EU Lawmakers Back Major Reforms to Emissions Trading System to Ease Pressure on Industry",
+      "excerpt": "Lawmakers in the European Parliament’s Environment Committee (ENVI) adopted a position in a 45-31 vote, with 2 abstentions, to back a series of reforms to the EU Emissions Trading System (ETS), designed to relieve pressure on industry by slowing the trajectory of emissions reductions mandated by the carbon pricing system. While the ENVI Committee’s position backs many of the changes to the ETS proposed earlier this year by the European Commission, it pushes for a faster pace of emissions reduction than the Commission’s proposal, and also includes…",
+      "url": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/?utm_source=rss utm_medium=rss utm_campaign=eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry",
+      "publishedAt": "2026-12-08T12:34:35.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EUparliament.jpeg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Environment",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
     {
       "id": "esg-today-chaincraft-raises-170-million-to-replace-2026-12-08",
       "source": "esg-today",
@@ -1698,72 +1898,6 @@
       "region": "world"
     },
     {
-      "id": "esg-today-impact-fund-denmark-launches-program-to--2026-12-07",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Impact Fund Denmark Launches Program to Open Developing Markets Opportunities to Wider Investor Base",
-      "excerpt": "Danish development finance institution Impact Fund Denmark announced the launch of Impact Investor Partnership, a new four-year, DKK 150 million ($21.7 million) investment initiative in collaboration with the Danish Ministry of Foreign Affairs, aimed at mobilizing more than DKK 500 million ($72.2 million) in private capital for growth and developing markets. Impact Fund Denmark operates as Denmark’s development finance institution. The fund acts as an impact investor contributing to green, just and inclusive societies as well as supporting the…",
-      "url": "https://www.esgtoday.com/impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base/?utm_source=rss utm_medium=rss utm_campaign=impact-fund-denmark-launches-program-to-open-developing-markets-opportunities-to-wider-investor-base",
-      "publishedAt": "2026-12-07T11:55:56.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Impact-Fund-Denmark-Andreasen.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Investors",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-eu-commission-launches-5-2-billion-in-fu-2026-12-07",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "EU Commission Launches €5.2 Billion in Funding for Clean Tech, Industrial Decarbonization Projects",
-      "excerpt": "The European Commission announced the launch of a series of new calls for proposals under its Innovation Fund, with plans to reinvest up to €5.2 billion (USD$5.6 billion) in revenues from its Emissions Trading System (ETS) in projects advancing the clean transition and supporting the EU’s 2030 and 2050 climate goals. The new funding opportunities include more than €4.8 billion to scale up net zero technologies, hydrogen production and solutions to reduce emissions from industrial process heat, and adds for the first time a call for projects enabling…",
-      "url": "https://www.esgtoday.com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/?utm_source=rss utm_medium=rss utm_campaign=eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects",
-      "publishedAt": "2026-12-07T11:20:48.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/EU-flags3-3.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Energy Transition",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-esg-today-week-in-review-2026-12-06",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "ESG Today: Week in Review",
-      "excerpt": "This week in ESG news: EIB launches free climate risk assessment solution for investors; EFRAG reconsiders easier CSRD sustainability reporting rules for non-EU companies; $10.5 trillion investor alliance retains net zero portfolio commitment; EU expands CBAM carbon import tax to more than 400 new products; Switzerland moves to cut number of companies under sustainability reporting requirements in half; CDP sees 18% jump in companies awarded top sustainability reporting scores; sustainable investments funded by €85 billion EU green bond program…",
-      "url": "https://www.esgtoday.com/esg-today-week-in-review-286/?utm_source=rss utm_medium=rss utm_campaign=esg-today-week-in-review-286",
-      "publishedAt": "2026-12-06T08:15:00.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "ESG News",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
       "id": "esg-dive-mars-inks-california-solar-deal-to-cut-s-2026-12-04",
       "source": "esg-dive",
       "sourceName": "ESG Dive",
@@ -1848,50 +1982,6 @@
       "meta": {
         "category": "Uncategorized",
         "feed": "https://www.carbonbrief.org/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-eu-commission-greenlights-2-1-billion-st-2026-12-04",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "EU Commission Greenlights €2.1 Billion State Aid for Synthetic Sustainable Aviation Fuel Production",
-      "excerpt": "The European Commission announced that it has approved a €2.1 billion state aid program by Germany, Luxemburg and Austria, aimed at supporting the production of synthetic aviation fuel (eSAF) in the European Economic Area (EEA). Fuel accounts for the vast majority of the aviation sector’s emissions. Generally produced from feedstocks such as waste oils and agricultural residues, sustainable aviation fuel (SAF) is seen as one of the key tools to help decarbonize the aviation industry in the near- to medium-term. According to a recent report by the…",
-      "url": "https://www.esgtoday.com/eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production/?utm_source=rss utm_medium=rss utm_campaign=eu-commission-greenlights-e2-1-billion-state-aid-for-synthetic-sustainable-aviation-fuel-production",
-      "publishedAt": "2026-12-04T13:11:00.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Airplane.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Energy Transition",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-dnca-finance-appoints-andrea-sekularac-a-2026-12-04",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "DNCA Finance Appoints Andrea Sekularac as Head of Responsible Investment",
-      "excerpt": "Natixis Investment Managers affiliate asset management company DNCA Finance announced the appointment of Andrea Sekularac as Head of Responsible Investment. Sekularac joins DNCA Finance after more than ten years at Rothschild & Co Asset Management, most recently serving as an ESG Specialist, after holding roles on the firm’s product management team and investment solutions team. DNCA Finance noted her comprehensive expertise in sustainable finance issues, spanning investment management, product offering, regulation and client relations. François Collet,…",
-      "url": "https://www.esgtoday.com/dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment/?utm_source=rss utm_medium=rss utm_campaign=dnca-finance-appoints-andrea-sekularac-as-head-of-responsible-investment",
-      "publishedAt": "2026-12-04T10:27:15.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DNCA-Sekularac.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Executive Moves",
-        "feed": "https://www.esgtoday.com/feed/"
       },
       "region": "world"
     },
@@ -1986,72 +2076,6 @@
       "region": "world"
     },
     {
-      "id": "esg-dive-lego-invests-over-1b-in-renewable-powere-2026-12-02",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Lego invests over $1B in renewable-powered factory in Portugal",
-      "excerpt": "The Danish toymaker said it plans to source 100% renewable energy for the new factory and expects 80% of its annual energy needs to be met through sustainable onsite infrastructure like solar panels.",
-      "url": "https://www.esgdive.com/news/lego-invests-over-1b-into-renewable-powered-factory-in-portugal/876167/",
-      "publishedAt": "2026-12-02T17:38:11.000Z",
-      "image": "https://imgproxy.divecdn.com/SAo0UXWRu4texXSZHiHve9Qoq-chRof8s3FxpWjje_s/g:nowe:0:0/c:5415:3059/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MjM4MTM0NTQuanBn.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-anthropic-doubles-down-on-calls-for-fede-2026-12-02",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "POLICY",
-      "accent": "#5eead4",
-      "title": "Anthropic doubles down on calls for federal regulation of AI",
-      "excerpt": "The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards.",
-      "url": "https://www.esgdive.com/news/anthropic-doubles-down-AI-legislation/876134/",
-      "publishedAt": "2026-12-02T16:29:00.000Z",
-      "image": "https://imgproxy.divecdn.com/VAe48NTN3seaX3QZ16KSJfU6lRGnLDwLVB5gGL12rfs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BbnRocm9waWMtQ0VPLURhcmlvLUFtb2RlaS5qcGc=.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-unfi-cuts-distribution-center-energy-use-2026-12-01",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "UNFI cuts distribution center energy use in decarbonization push",
-      "excerpt": "Despite efforts, including solar power and an electric fleet, the food distributor said it s behind on its goal to reduce scope 3 emissions.",
-      "url": "https://www.esgdive.com/news/unfi-cuts-distribution-center-energy-use-to-decarbonize/875987/",
-      "publishedAt": "2026-12-01T17:00:00.000Z",
-      "image": "https://imgproxy.divecdn.com/e1n-v3cAZt8EI0hg0vx2OteMiIHfdXpXAfb1X48YUSs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9VTkZJX1JpdmVyc2lkZV9EQy5qcGc=.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
       "id": "carbon-brief-climate-change-has-made-powerful-el-ni-o-2026-12-01",
       "source": "carbon-brief",
       "sourceName": "Carbon Brief",
@@ -2129,28 +2153,6 @@
       "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
       "publishedAt": "2026-11-25T16:09:13.000Z",
       "image": "https://www.carbonbrief.org/wp-content/uploads/2026/10/cb-plus-banner-scaled.png",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Uncategorized",
-        "feed": "https://www.carbonbrief.org/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "carbon-brief-cb-live-carbon-brief-journalists-discuss-2026-11-24",
-      "source": "carbon-brief",
-      "sourceName": "Carbon Brief",
-      "type": "esg",
-      "tag": "CLIMATE",
-      "accent": "#34d399",
-      "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
-      "excerpt": "Share Following the close of COP31 in Antalya, Turkey, Carbon Brief’s journalists answered a range of questions in a CB Live panel discussion. COP31 came to a dramatic conclusion nearly 50 hours after its scheduled close – making it the longest COP in history. Less than 24 hours later, Carbon Brief published its 21,000-word summary , capturing everything that happened in the negotiations, the cover decision and more. This includes the “Antalya pact”, proposed by the joint Turkish-Australian presidency, being rejected in the final hours of the summit by…",
-      "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
-      "publishedAt": "2026-11-24T17:06:20.000Z",
-      "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china-768x512.jpg",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2774,16 +2776,16 @@
       "region": "india"
     },
     {
-      "id": "google-carbon-carbon-markets-are-incomplete-without-nu-2025-09-23",
+      "id": "google-carbon-verra-rolls-out-first-high-integrity-for-2025-12-10",
       "source": "google-carbon",
       "sourceName": "Carbon Markets",
       "type": "esg",
-      "tag": "CARBON MARKET",
-      "accent": "#a78bfa",
-      "title": "Carbon markets are incomplete without nuclear - Utility Dive",
-      "excerpt": "Carbon markets are incomplete without nuclear Utility Dive",
-      "url": "https://www.utilitydive.com/news/carbon-markets-nuclear-power/759559/",
-      "publishedAt": "2025-09-23T07:00:00.000Z",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "Verra Rolls Out First High-Integrity Forest Carbon Credits Under New Methodology - Carbon Herald",
+      "excerpt": "Verra Rolls Out First High-Integrity Forest Carbon Credits Under New Methodology Carbon Herald",
+      "url": "https://carbonherald.com/verra-high-integrity-forest-carbon-credits-methodology/",
+      "publishedAt": "2025-12-10T08:00:00.000Z",
       "image": null,
       "country": null,
       "methodology": null,
@@ -2792,7 +2794,7 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tRWIzX2xqc3d1V183ODhNNFJPS3dBaU9WNnRaSTB1el80RTAtMHVpOWVQRTRtOVQxSU1McHVHX1lHcTlENDIxUVFUVzB5UnFQYmwxWmxnMG1JM2gtQVVtcUZPQS1xVjVtS2RTYng3QTRCVXhmRnRHLQ?oc=5"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORF9lbTBzUTR3ZHpSNHo5aDJ3UWxDNmM5THNIUXZIb294TUVOYlduZnhRY1VVQl9NTnR3RWhWT1JZdHNjUE1ZWV9JSk1QbmpnTWpKMFB6YlhxbkhfcmFZNW1uZFB0d0s2ODRGNnFFaV9kcGJwNnowLXdrbkZDMzFRUTZlWDk3OG8?oc=5"
       },
       "region": "world"
     },
