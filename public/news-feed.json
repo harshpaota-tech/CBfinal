@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-10T14:58:26.989Z",
+  "fetchedAt": "2026-12-10T23:53:18.130Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -45,38 +45,16 @@
   ],
   "stats": {
     "total": 62,
-    "india": 17,
-    "world": 45,
-    "withImages": 57,
-    "avgExcerptLength": 448,
+    "india": 15,
+    "world": 47,
+    "withImages": 54,
+    "avgExcerptLength": 432,
     "verra": 10,
     "registry": 0,
     "esg": 52
   },
   "sections": {
     "india": [
-      {
-        "id": "esg-today-aiib-signs-1-25-billion-finance-deals-to-2026-12-08",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
-        "excerpt": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements totaling $1.25 billion with seven Indian financial institutions, aimed at supporting investments in renewable energy, battery energy storage systems, sustainable transportation, and other climate mitigation activities, including innovative technologies. The transactions come as India’s transition to a low-carbon economy requires substantial investment in clean energy and sustainable infrastructure. According to AIIB, the program…",
-        "url": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss utm_medium=rss utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
-        "publishedAt": "2026-12-08T15:46:12.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/AIIB-india.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Sustainable Finance",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "india"
-      },
       {
         "id": "google-india-india-s-carbon-market-must-not-turn-marg-2026-11-19",
         "source": "google-india",
@@ -85,19 +63,17 @@
         "tag": "INDIA",
         "accent": "#fbbf24",
         "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
-        "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
-        "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
+        "excerpt": "India’s carbon market must not turn marginal farmers into greenwashing suppliers Ideas for India",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
         "publishedAt": "2026-11-19T08:00:00.000Z",
-        "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
+        "image": null,
         "country": "India",
         "methodology": null,
         "registryId": null,
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
-          "imageSource": "publisher"
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
         },
         "region": "india"
       },
@@ -144,6 +120,30 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+        "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+        "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+        "publishedAt": "2026-10-23T07:00:00.000Z",
+        "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -292,54 +292,6 @@
         "region": "india"
       },
       {
-        "id": "google-india-decarbonising-the-aluminium-sector-in-in-2026-08-06",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Decarbonising the aluminium sector in India: implications of the Carbon Credit Trading Scheme - The London School of Economics and Political Science",
-        "excerpt": "Photo: Unsplash Download Decarbonising the aluminium sector in India (PDF) Few industrial materials are as crucial to the low-carbon transition in India as aluminium, which is essential in the manufacture of solar panels, and electric vehicle battery housings and transmission cables. But producing primary aluminium creates emissions of around 18 24 tonnes of carbon dioxide-equivalent (tCO e) in India, making it one of the most emission-intensive industrial processes in the world. The Indian Carbon Credit Trading Scheme (CCTS) aims to support the country…",
-        "url": "https://www.lse.ac.uk/granthaminstitute/publication/decarbonising-the-aluminium-sector-in-india-implications-of-the-carbon-credit-trading-scheme/",
-        "publishedAt": "2026-08-06T07:00:00.000Z",
-        "image": "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2026/07/Metal-worker-in-India-scaled.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTUNsZk5QXzVYODZJaWxLYTVLUWtNYlNmVnctcVFRcVVZZHhDVkl3ODFPZEw2QWFZTl9nU1lySUZjUlNLLTNRVnJWZE1RR0NIajByeHNIU2tlUFlCaVc5UHZQUzlBS25OaXFaVmRwblU1dk9TV2NzTnA2UmVIME5mM3JaVjR4Y3Q4dFNLZ2hzVHVzMFVwY2xnZ0ZQajBOb2ZmaXhZRjl3amtBdFVlelV1eWtwQlRObGp2YlJ0cDBLYWNvTHFTNkRKMW5aYkt3STlMaXZwSFhaMzVCR0oxT2c?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-h2-a-new-era-of-green-mobility-a-milestone--2026-08-06",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd - Eurasia Review",
-        "excerpt": "India s hydrogen-powered train Namo Green Rail. Photo Credit: Kshitij08, Wikipedia Commons Green hydrogen is emerging as sustainable and resilience sources of energy for achieving the target of net-zero carbon emissions. India user a new phase of green energy transaction with the launch of its first hydrogen-powered train. The train, is also known as Namo Green Rail, was flagged off by Prime Minister Narendra Modi, running from Jind to Sonipat city in the northern state of Haryana. Indian Railways achieving significant milestone by adopting sustainable…",
-        "url": "https://www.eurasiareview.com/06082026-a-new-era-of-green-mobility-a-milestone-in-sustainable-railway-transportation-oped/",
-        "publishedAt": "2026-08-06T07:00:00.000Z",
-        "image": "https://www.eurasiareview.com/wp-content/uploads/2026/08/a-51.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -459,6 +411,139 @@
       }
     ],
     "world": [
+      {
+        "id": "verra-verra-releases-updated-ifm-methodology-2026-12-10",
+        "source": "verra",
+        "sourceName": "Verra",
+        "type": "announcement",
+        "tag": "VERRA",
+        "accent": "#86efac",
+        "title": "Verra Releases Updated IFM Methodology",
+        "excerpt": "Verra has released VM0045 Improved Forest Management using Dynamic Matched Baselines from National Forest Inventories, v1.3 in the Verified Carbon Standard (VCS) Program . This revision to VM0045, v1.2 extends the methodology s applicability beyond the United States, enabling its use by forest owners and managers in jurisdictions where suitable national forest inventory data are available. The updated version also establishes safeguards for data quality, statistical comparability, transparency, and independent verification. This revision represents an…",
+        "url": "https://verra.org/verra-releases-updated-ifm-methodology/",
+        "publishedAt": "2026-12-10T20:26:35.000Z",
+        "image": "https://verra.org/wp-content/uploads/2026/12/heloise-delbos-PQ087LX1ooo-unsplash-scaled-e1796912831453.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Announcements",
+          "feed": "https://verra.org/feed/",
+          "imageSource": "publisher"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-us-sustainable-assets-dip-20-as-disclosu-2026-12-10",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises",
+        "excerpt": "U.S. sustainable assets fell to $5.3 trillion in 2026 as firms stepped back from disclosing stewardship policies and advertising their work, the U.S. Sustainable Investment Forum found.",
+        "url": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/",
+        "publishedAt": "2026-12-10T16:46:00.000Z",
+        "image": "https://imgproxy.divecdn.com/v0D5Ajbuzjf7G4SQRuR5yVFGXoGWXxkevKZwUQRcJjs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU2MTc2MTM5LmpwZw==.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-mars-danone-launch-new-program-to-reduce-2026-12-10",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Mars, Danone Launch New Program to Reduce Emissions from U.S. Dairy Supply Chain",
+        "excerpt": "Snacking, food and pet care products provider Mars and food and beverage company Danone USA announced the launch of a five-year pilot regenerative agriculture program aimed at strengthening dairy farm operations, reducing emissions and improving supply chain sustainability. The companies said that they will invest a combined $2.8 million in the program, to support two farms within Benton Group Dairies in Indiana that supply milk for Danone’s yogurt brands and cream for Mars’ ice cream products. If successful, the initiative could serve as a model for…",
+        "url": "https://www.esgtoday.com/mars-danone-launch-new-program-to-reduce-emissions-from-u-s-dairy-supply-chain/?utm_source=rss utm_medium=rss utm_campaign=mars-danone-launch-new-program-to-reduce-emissions-from-u-s-dairy-supply-chain",
+        "publishedAt": "2026-12-10T16:38:40.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Mars2-1.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Companies",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-eeoc-votes-to-end-annual-demographic-rep-2026-12-10",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "EEOC votes to end annual demographic reporting from employers",
+        "excerpt": "The 60-year-old programs were unconstitutional and not reasonable, necessary or appropriate for Title VII enforcement, EEOC Chair Andrea Lucas said Tuesday.",
+        "url": "https://www.esgdive.com/news/eeoc-votes-to-end-annual-demographic-reporting-from-employers-eeo1/876971/",
+        "publishedAt": "2026-12-10T16:29:35.000Z",
+        "image": null,
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-ifrs-publishes-comparison-of-proposed-is-2026-12-10",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations",
+        "excerpt": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards Board’s (ISSB) proposed nature-related disclosure requirements with the Taskforce on Nature-related Financial Disclosures (TNFD) recommendations. According to the IFRS Foundation, the new publication is aimed at helping stakeholders understand the similarities and differences between the TNFD recommendations and the ISSB’s proposed Practice Statement, as part of the ongoing consultation into the Practice Statement. The publication of the…",
+        "url": "https://www.esgtoday.com/ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations/?utm_source=rss utm_medium=rss utm_campaign=ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations",
+        "publishedAt": "2026-12-10T16:27:07.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IFRS.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "ESG Reporting",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-over-60-of-investors-expect-u-s-sustaina-2026-12-10",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Over 60% of Investors Expect U.S. Sustainable Investing Market to Grow Over Next 2 Years: Survey",
+        "excerpt": "More than 60% of investors expect the U.S. sustainable investing market to grow over the next two years, and the proportion of those planning to increase their own sustainable allocations over the next year increased to nearly 40%, with only 2% planning to reduce allocations, according to a new survey released by the US Sustainable Investment Forum (US SIF). The survey identified client demand as the top driver for integrating sustainability or ESG factors into investment selection, followed closely by making a positive impact, which rebounded as a…",
+        "url": "https://www.esgtoday.com/over-60-of-investors-expect-u-s-sustainable-investing-market-to-grow-over-next-2-years-survey/?utm_source=rss utm_medium=rss utm_campaign=over-60-of-investors-expect-u-s-sustainable-investing-market-to-grow-over-next-2-years-survey",
+        "publishedAt": "2026-12-10T15:08:49.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Skyscrapers-nyc-1.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Investors",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
       {
         "id": "esg-today-bain-capital-signs-saf-purchase-deal-wit-2026-12-10",
         "source": "esg-today",
@@ -725,50 +810,6 @@
         "region": "world"
       },
       {
-        "id": "esg-today-ares-acquires-stake-in-copenhagen-infras-2026-12-09",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Ares Acquires Stake in Copenhagen Infrastructure Partners to Expand Energy Transition Investing",
-        "excerpt": "Alternative asset management firm Ares and energy transition-focused investment manager Copenhagen Infrastructure Partners (CIP) announced the launch of a new strategic partnership aimed at developing new energy infrastructure investment solutions and jointly investing in renewables and power infrastructure. As part of the new partnership, Ares announced that it has acquired a 2.5% equity stake from wind energy turbine company Vestas Wind Systems. Founded in 2012, CIP invests in solar and wind power generation, energy storage, transmission and…",
-        "url": "https://www.esgtoday.com/ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing/?utm_source=rss utm_medium=rss utm_campaign=ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing",
-        "publishedAt": "2026-12-09T10:17:49.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ares2.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Energy Transition",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-warner-music-group-appoints-madeleine-sm-2026-12-08",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG",
-        "excerpt": "Global music entertainment company Warner Music Group (WMG) announced the appointment of Madeleine Smith as VP of Global ESG, the top ESG position at the company. Smith takes on the new position after 4 years at Warner Music Group, most recently serving as Senior Director, ESG. Prior to joining the company, she served as Project Director at circular economy-focused firm Closed Loop Partners, and also worked in supply chain and sustainability-focused roles at apparel, footwear and equipment company VF Corporation. In her new role leading WMG’s global ESG…",
-        "url": "https://www.esgtoday.com/warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg/?utm_source=rss utm_medium=rss utm_campaign=warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg",
-        "publishedAt": "2026-12-08T18:06:30.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Warner-Smith.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Companies",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
         "id": "esg-dive-hsbc-launches-saf-program-to-decarbonize-2026-12-08",
         "source": "esg-dive",
         "sourceName": "ESG Dive",
@@ -980,50 +1021,6 @@
         "url": "https://www.esgdive.com/news/mars-terra-gen-deal-to-boost-renewable-energy-capacity-in-california-decarbonize-supply-chain/876456/",
         "publishedAt": "2026-12-04T17:30:12.000Z",
         "image": "https://imgproxy.divecdn.com/6ufF1q3sJGkg17VrW3KT08JGseFcx0mh-QtF9_1HrHo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTE4MzU0NzguanBn.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-inside-amazon-s-latest-interim-carbon-in-2026-12-04",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Inside Amazon’s latest interim carbon intensity goal",
-        "excerpt": "The tech and e-commerce giant sees its new carbon intensity target as a way to show growth and responsibility can go together, Chris Roe, Amazon s director of sustainable operations, told ESG Dive.",
-        "url": "https://www.esgdive.com/news/inside-amazons-latest-interim-carbon-intensity-goal/876439/",
-        "publishedAt": "2026-12-04T16:40:00.000Z",
-        "image": "https://imgproxy.divecdn.com/RrwCNThupX5SCSUk1uLEQ7gH08KBz47Wgv11GpU8KPw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzIxNDk2NzQyXzFyN2dFaGIuanBn.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-target-to-pay-13m-reduce-plastic-packagi-2026-12-04",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Target to pay $13M, reduce plastic packaging after violating NY bag law",
-        "excerpt": "A New York attorney general investigation found widespread violations of the state s six-year-old plastic carryout bags ban. The retailer agreed to lower plastic in store-brand packaging by 4,000 metric tons in the next few years.",
-        "url": "https://www.esgdive.com/news/target-to-pay-13m-reduce-plastic-packaging-after-violating-ny-bag-law/876425/",
-        "publishedAt": "2026-12-04T16:30:00.000Z",
-        "image": "https://imgproxy.divecdn.com/-cDYbZjNd4Bg_2u8GgfY1-EibriwIcDr1_5vBoXYFhM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ib2xpZGF5LUYtQl9DUy1IZXJvLnBuZw==.webp",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1261,29 +1258,6 @@
         "region": "world"
       },
       {
-        "id": "verra-projects-open-for-public-comment-novembe-2026-11-16",
-        "source": "verra",
-        "sourceName": "Verra",
-        "type": "announcement",
-        "tag": "VERRA",
-        "accent": "#86efac",
-        "title": "Projects Open for Public Comment: November 16, 2026",
-        "excerpt": "To ensure the transparency and rigor of our standards programs, Verra invites comments from the public on whether projects seeking to register in one or more of Verra’s standards programs meet the requirements of that program. Comments received by Verra will be published to the project record on the Verra Registry and must be considered by the project proponent. Note: Project descriptions and other documents of projects undergoing public comment have not been reviewed by Verra. The public comment periods for the following projects opened during the week…",
-        "url": "https://verra.org/projects-open-for-public-comment-november-16-2026/",
-        "publishedAt": "2026-11-16T13:00:00.000Z",
-        "image": "https://verra.org/wp-content/uploads/2024/04/Agents-of-Change-Orchestrating-the-Recycling-Chain-4470-OMA-Ativos-Ambientais-S.A-Brazil-Plastic-waste-bales-1024x683.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Announcements",
-          "feed": "https://verra.org/feed/",
-          "imageSource": "publisher"
-        },
-        "region": "world"
-      },
-      {
         "id": "google-carbon-verra-wins-icvcm-approval-for-vcs-versio-2026-09-03",
         "source": "google-carbon",
         "sourceName": "Carbon Markets",
@@ -1328,6 +1302,29 @@
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1YSHJIaUktMzFaMi1Vb3oyUjBxZDBkLUh5VkJXZWhQUGdBSU1ORHcxUUV1aFJKQVBZcEZkWXQtTkdoQ3MtbW05MXdlUFBmclZTUTJnbkhRQjZNcDhoenV0NGxDUC10ZVdFMTNsdW1xbmtTcWRTRWRneWJWT0tSeERQUHBUd2N3MHpiSVRLTTVZSkJGNHh5c05iOFpaQzJzTXh4dGVoMzljSFZvV3hwelRORE1JVkFOekJydlBn0gHOAUFVX3lxTE9USktnVWpFMndLa1ZEMmNfRTJVY3JyNHJxRGo1al9TbHRFOWl1MjhSREx5czFmcFdjdDVQckpmcWE4Yld2clZHQVU1VkNuVHNCNEZ6b1VQRzNfU0pDYzJKcWtONzVIa0ptU1puME50Sjc3OUY3b3BWNE1PZ3BMRnJwVmZjYld1ZThEdWpKY1h2WllOZG1UbGdGeV9DZHRHdmNvakxLWTg0RFo4TUdRYUplTWNFcXR4Nl9uUkJIakNjRWJDMnJaVmpiSDdtZVJn?oc=5",
           "imageSource": "publisher"
+        },
+        "region": "world"
+      },
+      {
+        "id": "google-h2-a-new-era-of-green-mobility-a-milestone--2026-08-06",
+        "source": "google-h2",
+        "sourceName": "Green Hydrogen",
+        "type": "esg",
+        "tag": "GREEN HYDROGEN",
+        "accent": "#5eead4",
+        "title": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd - Eurasia Review",
+        "excerpt": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd Eurasia Review",
+        "url": "https://www.eurasiareview.com/06082026-a-new-era-of-green-mobility-a-milestone-in-sustainable-railway-transportation-oped/",
+        "publishedAt": "2026-08-06T07:00:00.000Z",
+        "image": null,
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5"
         },
         "region": "world"
       },
@@ -1477,6 +1474,139 @@
     ]
   },
   "articles": [
+    {
+      "id": "verra-verra-releases-updated-ifm-methodology-2026-12-10",
+      "source": "verra",
+      "sourceName": "Verra",
+      "type": "announcement",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "Verra Releases Updated IFM Methodology",
+      "excerpt": "Verra has released VM0045 Improved Forest Management using Dynamic Matched Baselines from National Forest Inventories, v1.3 in the Verified Carbon Standard (VCS) Program . This revision to VM0045, v1.2 extends the methodology s applicability beyond the United States, enabling its use by forest owners and managers in jurisdictions where suitable national forest inventory data are available. The updated version also establishes safeguards for data quality, statistical comparability, transparency, and independent verification. This revision represents an…",
+      "url": "https://verra.org/verra-releases-updated-ifm-methodology/",
+      "publishedAt": "2026-12-10T20:26:35.000Z",
+      "image": "https://verra.org/wp-content/uploads/2026/12/heloise-delbos-PQ087LX1ooo-unsplash-scaled-e1796912831453.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Announcements",
+        "feed": "https://verra.org/feed/",
+        "imageSource": "publisher"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-us-sustainable-assets-dip-20-as-disclosu-2026-12-10",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises",
+      "excerpt": "U.S. sustainable assets fell to $5.3 trillion in 2026 as firms stepped back from disclosing stewardship policies and advertising their work, the U.S. Sustainable Investment Forum found.",
+      "url": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/",
+      "publishedAt": "2026-12-10T16:46:00.000Z",
+      "image": "https://imgproxy.divecdn.com/v0D5Ajbuzjf7G4SQRuR5yVFGXoGWXxkevKZwUQRcJjs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU2MTc2MTM5LmpwZw==.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-mars-danone-launch-new-program-to-reduce-2026-12-10",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Mars, Danone Launch New Program to Reduce Emissions from U.S. Dairy Supply Chain",
+      "excerpt": "Snacking, food and pet care products provider Mars and food and beverage company Danone USA announced the launch of a five-year pilot regenerative agriculture program aimed at strengthening dairy farm operations, reducing emissions and improving supply chain sustainability. The companies said that they will invest a combined $2.8 million in the program, to support two farms within Benton Group Dairies in Indiana that supply milk for Danone’s yogurt brands and cream for Mars’ ice cream products. If successful, the initiative could serve as a model for…",
+      "url": "https://www.esgtoday.com/mars-danone-launch-new-program-to-reduce-emissions-from-u-s-dairy-supply-chain/?utm_source=rss utm_medium=rss utm_campaign=mars-danone-launch-new-program-to-reduce-emissions-from-u-s-dairy-supply-chain",
+      "publishedAt": "2026-12-10T16:38:40.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Mars2-1.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Companies",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-eeoc-votes-to-end-annual-demographic-rep-2026-12-10",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "EEOC votes to end annual demographic reporting from employers",
+      "excerpt": "The 60-year-old programs were unconstitutional and not reasonable, necessary or appropriate for Title VII enforcement, EEOC Chair Andrea Lucas said Tuesday.",
+      "url": "https://www.esgdive.com/news/eeoc-votes-to-end-annual-demographic-reporting-from-employers-eeo1/876971/",
+      "publishedAt": "2026-12-10T16:29:35.000Z",
+      "image": null,
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-ifrs-publishes-comparison-of-proposed-is-2026-12-10",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations",
+      "excerpt": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards Board’s (ISSB) proposed nature-related disclosure requirements with the Taskforce on Nature-related Financial Disclosures (TNFD) recommendations. According to the IFRS Foundation, the new publication is aimed at helping stakeholders understand the similarities and differences between the TNFD recommendations and the ISSB’s proposed Practice Statement, as part of the ongoing consultation into the Practice Statement. The publication of the…",
+      "url": "https://www.esgtoday.com/ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations/?utm_source=rss utm_medium=rss utm_campaign=ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations",
+      "publishedAt": "2026-12-10T16:27:07.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IFRS.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "ESG Reporting",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-over-60-of-investors-expect-u-s-sustaina-2026-12-10",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Over 60% of Investors Expect U.S. Sustainable Investing Market to Grow Over Next 2 Years: Survey",
+      "excerpt": "More than 60% of investors expect the U.S. sustainable investing market to grow over the next two years, and the proportion of those planning to increase their own sustainable allocations over the next year increased to nearly 40%, with only 2% planning to reduce allocations, according to a new survey released by the US Sustainable Investment Forum (US SIF). The survey identified client demand as the top driver for integrating sustainability or ESG factors into investment selection, followed closely by making a positive impact, which rebounded as a…",
+      "url": "https://www.esgtoday.com/over-60-of-investors-expect-u-s-sustainable-investing-market-to-grow-over-next-2-years-survey/?utm_source=rss utm_medium=rss utm_campaign=over-60-of-investors-expect-u-s-sustainable-investing-market-to-grow-over-next-2-years-survey",
+      "publishedAt": "2026-12-10T15:08:49.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Skyscrapers-nyc-1.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Investors",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
     {
       "id": "esg-today-bain-capital-signs-saf-purchase-deal-wit-2026-12-10",
       "source": "esg-today",
@@ -1743,50 +1873,6 @@
       "region": "world"
     },
     {
-      "id": "esg-today-ares-acquires-stake-in-copenhagen-infras-2026-12-09",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Ares Acquires Stake in Copenhagen Infrastructure Partners to Expand Energy Transition Investing",
-      "excerpt": "Alternative asset management firm Ares and energy transition-focused investment manager Copenhagen Infrastructure Partners (CIP) announced the launch of a new strategic partnership aimed at developing new energy infrastructure investment solutions and jointly investing in renewables and power infrastructure. As part of the new partnership, Ares announced that it has acquired a 2.5% equity stake from wind energy turbine company Vestas Wind Systems. Founded in 2012, CIP invests in solar and wind power generation, energy storage, transmission and…",
-      "url": "https://www.esgtoday.com/ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing/?utm_source=rss utm_medium=rss utm_campaign=ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing",
-      "publishedAt": "2026-12-09T10:17:49.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ares2.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Energy Transition",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-warner-music-group-appoints-madeleine-sm-2026-12-08",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG",
-      "excerpt": "Global music entertainment company Warner Music Group (WMG) announced the appointment of Madeleine Smith as VP of Global ESG, the top ESG position at the company. Smith takes on the new position after 4 years at Warner Music Group, most recently serving as Senior Director, ESG. Prior to joining the company, she served as Project Director at circular economy-focused firm Closed Loop Partners, and also worked in supply chain and sustainability-focused roles at apparel, footwear and equipment company VF Corporation. In her new role leading WMG’s global ESG…",
-      "url": "https://www.esgtoday.com/warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg/?utm_source=rss utm_medium=rss utm_campaign=warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg",
-      "publishedAt": "2026-12-08T18:06:30.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Warner-Smith.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Companies",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
       "id": "esg-dive-hsbc-launches-saf-program-to-decarbonize-2026-12-08",
       "source": "esg-dive",
       "sourceName": "ESG Dive",
@@ -1851,28 +1937,6 @@
         "feed": "https://www.esgdive.com/feeds/news/"
       },
       "region": "world"
-    },
-    {
-      "id": "esg-today-aiib-signs-1-25-billion-finance-deals-to-2026-12-08",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
-      "excerpt": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements totaling $1.25 billion with seven Indian financial institutions, aimed at supporting investments in renewable energy, battery energy storage systems, sustainable transportation, and other climate mitigation activities, including innovative technologies. The transactions come as India’s transition to a low-carbon economy requires substantial investment in clean energy and sustainable infrastructure. According to AIIB, the program…",
-      "url": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss utm_medium=rss utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
-      "publishedAt": "2026-12-08T15:46:12.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/AIIB-india.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Sustainable Finance",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "india"
     },
     {
       "id": "carbon-brief-explainer-how-climate-change-is-affectin-2026-12-08",
@@ -2020,50 +2084,6 @@
       "url": "https://www.esgdive.com/news/mars-terra-gen-deal-to-boost-renewable-energy-capacity-in-california-decarbonize-supply-chain/876456/",
       "publishedAt": "2026-12-04T17:30:12.000Z",
       "image": "https://imgproxy.divecdn.com/6ufF1q3sJGkg17VrW3KT08JGseFcx0mh-QtF9_1HrHo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTE4MzU0NzguanBn.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-inside-amazon-s-latest-interim-carbon-in-2026-12-04",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Inside Amazon’s latest interim carbon intensity goal",
-      "excerpt": "The tech and e-commerce giant sees its new carbon intensity target as a way to show growth and responsibility can go together, Chris Roe, Amazon s director of sustainable operations, told ESG Dive.",
-      "url": "https://www.esgdive.com/news/inside-amazons-latest-interim-carbon-intensity-goal/876439/",
-      "publishedAt": "2026-12-04T16:40:00.000Z",
-      "image": "https://imgproxy.divecdn.com/RrwCNThupX5SCSUk1uLEQ7gH08KBz47Wgv11GpU8KPw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzIxNDk2NzQyXzFyN2dFaGIuanBn.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-target-to-pay-13m-reduce-plastic-packagi-2026-12-04",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Target to pay $13M, reduce plastic packaging after violating NY bag law",
-      "excerpt": "A New York attorney general investigation found widespread violations of the state s six-year-old plastic carryout bags ban. The retailer agreed to lower plastic in store-brand packaging by 4,000 metric tons in the next few years.",
-      "url": "https://www.esgdive.com/news/target-to-pay-13m-reduce-plastic-packaging-after-violating-ny-bag-law/876425/",
-      "publishedAt": "2026-12-04T16:30:00.000Z",
-      "image": "https://imgproxy.divecdn.com/-cDYbZjNd4Bg_2u8GgfY1-EibriwIcDr1_5vBoXYFhM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ib2xpZGF5LUYtQl9DUy1IZXJvLnBuZw==.webp",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2262,19 +2282,17 @@
       "tag": "INDIA",
       "accent": "#fbbf24",
       "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
-      "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
-      "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
+      "excerpt": "India’s carbon market must not turn marginal farmers into greenwashing suppliers Ideas for India",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
       "publishedAt": "2026-11-19T08:00:00.000Z",
-      "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
+      "image": null,
       "country": "India",
       "methodology": null,
       "registryId": null,
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
-        "imageSource": "publisher"
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
       },
       "region": "india"
     },
@@ -2313,29 +2331,6 @@
       "url": "https://verra.org/ten-additional-vcs-methodologies-now-available-digitally-via-hedera-guardian/",
       "publishedAt": "2026-11-18T14:56:31.000Z",
       "image": "https://verra.org/wp-content/uploads/2026/11/pexels-szymon-shields-1503561-10948188-scaled-e1794942131231.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Announcements",
-        "feed": "https://verra.org/feed/",
-        "imageSource": "publisher"
-      },
-      "region": "world"
-    },
-    {
-      "id": "verra-projects-open-for-public-comment-novembe-2026-11-16",
-      "source": "verra",
-      "sourceName": "Verra",
-      "type": "announcement",
-      "tag": "VERRA",
-      "accent": "#86efac",
-      "title": "Projects Open for Public Comment: November 16, 2026",
-      "excerpt": "To ensure the transparency and rigor of our standards programs, Verra invites comments from the public on whether projects seeking to register in one or more of Verra’s standards programs meet the requirements of that program. Comments received by Verra will be published to the project record on the Verra Registry and must be considered by the project proponent. Note: Project descriptions and other documents of projects undergoing public comment have not been reviewed by Verra. The public comment periods for the following projects opened during the week…",
-      "url": "https://verra.org/projects-open-for-public-comment-november-16-2026/",
-      "publishedAt": "2026-11-16T13:00:00.000Z",
-      "image": "https://verra.org/wp-content/uploads/2024/04/Agents-of-Change-Orchestrating-the-Recycling-Chain-4470-OMA-Ativos-Ambientais-S.A-Brazil-Plastic-waste-bales-1024x683.jpg",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2390,6 +2385,30 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+      "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+      "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+      "publishedAt": "2026-10-23T07:00:00.000Z",
+      "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+        "imageSource": "publisher"
       },
       "region": "india"
     },
@@ -2586,30 +2605,6 @@
       "region": "india"
     },
     {
-      "id": "google-india-decarbonising-the-aluminium-sector-in-in-2026-08-06",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Decarbonising the aluminium sector in India: implications of the Carbon Credit Trading Scheme - The London School of Economics and Political Science",
-      "excerpt": "Photo: Unsplash Download Decarbonising the aluminium sector in India (PDF) Few industrial materials are as crucial to the low-carbon transition in India as aluminium, which is essential in the manufacture of solar panels, and electric vehicle battery housings and transmission cables. But producing primary aluminium creates emissions of around 18 24 tonnes of carbon dioxide-equivalent (tCO e) in India, making it one of the most emission-intensive industrial processes in the world. The Indian Carbon Credit Trading Scheme (CCTS) aims to support the country…",
-      "url": "https://www.lse.ac.uk/granthaminstitute/publication/decarbonising-the-aluminium-sector-in-india-implications-of-the-carbon-credit-trading-scheme/",
-      "publishedAt": "2026-08-06T07:00:00.000Z",
-      "image": "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2026/07/Metal-worker-in-India-scaled.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTUNsZk5QXzVYODZJaWxLYTVLUWtNYlNmVnctcVFRcVVZZHhDVkl3ODFPZEw2QWFZTl9nU1lySUZjUlNLLTNRVnJWZE1RR0NIajByeHNIU2tlUFlCaVc5UHZQUzlBS25OaXFaVmRwblU1dk9TV2NzTnA2UmVIME5mM3JaVjR4Y3Q4dFNLZ2hzVHVzMFVwY2xnZ0ZQajBOb2ZmaXhZRjl3amtBdFVlelV1eWtwQlRObGp2YlJ0cDBLYWNvTHFTNkRKMW5aYkt3STlMaXZwSFhaMzVCR0oxT2c?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-h2-a-new-era-of-green-mobility-a-milestone--2026-08-06",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2617,10 +2612,10 @@
       "tag": "GREEN HYDROGEN",
       "accent": "#5eead4",
       "title": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd - Eurasia Review",
-      "excerpt": "India s hydrogen-powered train Namo Green Rail. Photo Credit: Kshitij08, Wikipedia Commons Green hydrogen is emerging as sustainable and resilience sources of energy for achieving the target of net-zero carbon emissions. India user a new phase of green energy transaction with the launch of its first hydrogen-powered train. The train, is also known as Namo Green Rail, was flagged off by Prime Minister Narendra Modi, running from Jind to Sonipat city in the northern state of Haryana. Indian Railways achieving significant milestone by adopting sustainable…",
+      "excerpt": "A New Era Of Green Mobility: A Milestone In Sustainable Railway Transportation – OpEd Eurasia Review",
       "url": "https://www.eurasiareview.com/06082026-a-new-era-of-green-mobility-a-milestone-in-sustainable-railway-transportation-oped/",
       "publishedAt": "2026-08-06T07:00:00.000Z",
-      "image": "https://www.eurasiareview.com/wp-content/uploads/2026/08/a-51.jpg",
+      "image": null,
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2628,10 +2623,9 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5",
-        "imageSource": "publisher"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWNDdHZYZXNUdUJvQ3NvYTNpRnplRUx3QW9NN2d4cXFpdWlWSWlhVG44MkxhVW5ZUEh0MUZkTGJJbUhwSmxsM0UzTkhuaVpxSnlwNjl6c2tZc1ZxUFdpOGl4ZHlaS2MxMHpYMEkxTWE1ekZobGMzZUUzNUZ1Nm1tN1d5MmFncmJmQ2FQbkNIRXJPMTYya0tSMGVVQW81cDRaVGZLSF9BOFEyWk9JcmR5QnNmWHQ3QXprSzY0ZXRyZw?oc=5"
       },
-      "region": "india"
+      "region": "world"
     },
     {
       "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
