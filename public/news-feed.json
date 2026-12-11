@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-11T09:33:07.050Z",
+  "fetchedAt": "2026-12-11T15:59:44.874Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -47,8 +47,8 @@
     "total": 62,
     "india": 16,
     "world": 46,
-    "withImages": 56,
-    "avgExcerptLength": 440,
+    "withImages": 55,
+    "avgExcerptLength": 439,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -99,6 +99,53 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanJ6dlRIRGx3NElSNG1HaERvWVVjYm1lQ05mSVJhSjhVSldIS1pvWVkzVVdCeVBoT3hlY2pjSHZaWnV1VzlsVDVuMVl1bFJfVjh2d2E2SEx5c19vLS1aMkVkZFNpX3FUdlB3YUtsRnYzMVpHX1hJU09Kc1ZDRGlNYmNsUE5xREdlX200?oc=5"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "CLIMATE",
+        "accent": "#34d399",
+        "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
+        "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
+        "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
+        "publishedAt": "2026-11-03T08:00:00.000Z",
+        "image": null,
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+        "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+        "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+        "publishedAt": "2026-10-23T07:00:00.000Z",
+        "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -366,53 +413,6 @@
         "region": "india"
       },
       {
-        "id": "google-india-cbam-trends-in-indian-industries-ey-2026-04-03",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "CBAM trends in Indian industries - EY",
-        "excerpt": "Insights AI CFO CEO EY Transformation Services AI Agentic AI AI Ready Data ey.ai The Reimagination Engine Physical AI Responsible AI Assurance Services Climate Change and Sustainability Services Financial Accounting and Advisory Services Forensic and Integrity Services Consulting Cybersecurity Digital Transformation People and Workforce Risk Consulting Services Supply Chain Management and Operations Technology Transformation Global Capability Centers Capability Center-as-a-Service (CaaS) EY GCC Exchange: Video Series EY GCC Leadership Dialogues The FS…",
-        "url": "https://www.ey.com/en_in/insights/climate-change-sustainability-services/how-indian-industries-are-adapting-to-cbam-and-carbon-pricing",
-        "publishedAt": "2026-04-03T07:24:04.000Z",
-        "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/climate-change-sustainability-services/images/2026/ey-carbon-stones.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTdQN21xMnpTcHh1dFRnQTcyMnk4UENWRnE5cEtyc1FUZmlEdUtjR0pDN0JMY3hlODdMTlY2S0x4OEFjN0RROVU0WnhPaS1kREx2OE9DRy1oRU1yeXJ2RjhscG9ZUjB3R2xsTW1zd3Rsa0RkdEhuZ3dJN2ZTcWt1a19LTHlTVkduV0tWOTFrTTF5cEdHRXVWVTg1UE9XSTRHZ3ZBWV9DUHo1Q2RSMWtnUmJGS1VtbUhVNG9TbnA1VHV4YVJraGNjcVBpcjZKSnM?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - www.pib.gov.in",
-        "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments www.pib.gov.in",
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
-        "publishedAt": "2026-03-21T07:00:00.000Z",
-        "image": null,
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-h2-india-s-green-hydrogen-ambition-millenni-2026-01-21",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -437,6 +437,50 @@
       }
     ],
     "world": [
+      {
+        "id": "carbon-brief-petroleum-mafia-what-drove-panama-s-cont-2026-12-11",
+        "source": "carbon-brief",
+        "sourceName": "Carbon Brief",
+        "type": "esg",
+        "tag": "CLIMATE",
+        "accent": "#34d399",
+        "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+        "excerpt": "Share Article Contents Expand menu Close Taking a stand Taking it back ‘No coherence’ ‘Moral authority’ Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “ petroleum mafia ” at the COP31 climate summit. Yet, just two weeks later, his nation drew condemnation for blocking efforts to curb fossil fuels at UN shipping negotiations . Experts tell Carbon Brief this contradiction stems from a mix of US pressure, concerns about the loss of shipping revenues and severe climate threats. They also highlight…",
+        "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+        "publishedAt": "2026-12-11T12:36:10.000Z",
+        "image": "https://www.carbonbrief.org/wp-content/uploads/2026/07/debriefed_MAILERLITE-copy_MAILERLITE-copy.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Uncategorized",
+          "feed": "https://www.carbonbrief.org/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-impax-asset-management-launches-sustaina-2026-12-11",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Impax Asset Management Launches Sustainable Transition-Focused Global Equity Fund",
+        "excerpt": "UK-based sustainability-focused investor Impax Asset Management announced the launch of the Impax Global Systematic Equity strategy, a new core global equities strategy focused on investing in companies positioned to benefit from the transition to a more sustainable economy. The new fund marks Impax’s first systematic equities offering available to investors outside North America, and expands the firms existing systematic equities range, with a total £2.6 billion in assets under management. Impax Asset Management Deputy CEO Stuart White said: “We have…",
+        "url": "https://www.esgtoday.com/impax-asset-management-launches-sustainable-transition-focused-global-equity-fund/?utm_source=rss utm_medium=rss utm_campaign=impax-asset-management-launches-sustainable-transition-focused-global-equity-fund",
+        "publishedAt": "2026-12-11T10:27:18.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Impax.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Investors",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
       {
         "id": "verra-verra-releases-updated-ifm-methodology-2026-12-10",
         "source": "verra",
@@ -467,7 +511,7 @@
         "type": "esg",
         "tag": "ESG",
         "accent": "#60a5fa",
-        "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises: report",
+        "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises",
         "excerpt": "U.S. sustainable assets fell to $5.3 trillion in 2026 as firms stepped back from disclosing stewardship policies and advertising their work, the U.S. Sustainable Investment Forum found.",
         "url": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/",
         "publishedAt": "2026-12-10T16:46:00.000Z",
@@ -777,7 +821,7 @@
         "tag": "ESG",
         "accent": "#60a5fa",
         "title": "Ford Appoints Emily Frascaroli as New Chief Sustainability Officer",
-        "excerpt": "Ford Motor Company announced the appointment of Emily Frascaroli as named Chief Sustainability Officer and Executive Director, Sustainability and Environmental Compliance. Frascaroli takes on the role after more than 30 years at Ford, serving in roles across engineering, legal, and safety, most recently as Global Director of the company’s Automotive Safety Office and including 20 years in Ford’s Office of the General Counsel. Steve Croley, Chief Policy Officer and General Counsel, said: “Emily brings a strong regulatory, safety, and legal perspective,…",
+        "excerpt": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive Director, Sustainability and Environmental Compliance. Frascaroli takes on the role after more than 30 years at Ford, serving in roles across engineering, legal, and safety, most recently as Global Director of the company’s Automotive Safety Office and including 20 years in Ford’s Office of the General Counsel. Steve Croley, Chief Policy Officer and General Counsel, said: “Emily brings a strong regulatory, safety, and legal perspective, which…",
         "url": "https://www.esgtoday.com/ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer/?utm_source=rss utm_medium=rss utm_campaign=ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer",
         "publishedAt": "2026-12-09T12:51:43.000Z",
         "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ford-Frascaroli.jpg",
@@ -787,28 +831,6 @@
         "status": null,
         "meta": {
           "category": "Companies",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-aegon-asset-management-launches-new-glob-2026-12-09",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Aegon Asset Management Launches New Global Equity Income Impact Fund",
-        "excerpt": "Aegon Asset Management (Aegon AM) announced the launch of its Global Equity Income Impact strategy, aimed at providing investors with income and long-term capital alongside positive environmental and social outcomes, with a lower beta and a larger-cap profile than typical impact funds. The new strategy is being launched with the establishment of the CG Aegon Global Equity Income Impact Fund, which has been repurposed and was formerly named the CG Aegon Sustainable Equity Fund, which will now carry the Sustainability Impact label under the FCA’s…",
-        "url": "https://www.esgtoday.com/aegon-asset-management-launches-new-global-equity-income-impact-fund/?utm_source=rss utm_medium=rss utm_campaign=aegon-asset-management-launches-new-global-equity-income-impact-fund",
-        "publishedAt": "2026-12-09T10:58:01.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Aegon-Pedeen-Clarke.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Investors",
           "feed": "https://www.esgtoday.com/feed/"
         },
         "region": "world"
@@ -824,7 +846,7 @@
         "excerpt": "Share Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds me of Stockholm syndrome ”, says Dr Fatih Birol, executive director of the International Energy Agency (IEA). In a wide-ranging interview with Carbon Brief, Birol says that these importing countries – which represent 75% of the world’s population – should be looking “as much as possible” towards “home-grown energy” sources and the electrification of energy demand. For the UK, where high electricity prices…",
         "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
         "publishedAt": "2026-12-09T10:22:00.000Z",
-        "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3DHA46C-768x512.jpg",
+        "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3G5GA2A-768x512.jpg",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1148,28 +1170,6 @@
         "region": "world"
       },
       {
-        "id": "carbon-brief-q-a-what-does-right-wing-victory-in-spai-2026-11-30",
-        "source": "carbon-brief",
-        "sourceName": "Carbon Brief",
-        "type": "esg",
-        "tag": "CLIMATE",
-        "accent": "#34d399",
-        "title": "Q A: What does right-wing victory in Spain mean for climate and energy?",
-        "excerpt": "Share After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by a right-wing coalition. This is likely to mean a considerable change in climate and energy policies under the centre-right People’s Party (PP), which will seek to form a governing coalition with the far-right – and explicitly climate-sceptic – Vox party. Over eight years in office, the Sánchez government has overseen a rapid expansion of renewables, cut Spain’s carbon dioxide (CO2) emissions by a fifth and backed a global transition…",
-        "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-        "publishedAt": "2026-11-30T16:53:56.000Z",
-        "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size0_2-2500x1542.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Uncategorized",
-          "feed": "https://www.carbonbrief.org/feed/"
-        },
-        "region": "world"
-      },
-      {
         "id": "verra-projects-open-for-public-comment-novembe-2026-11-23",
         "source": "verra",
         "sourceName": "Verra",
@@ -1291,10 +1291,10 @@
         "tag": "VERRA",
         "accent": "#86efac",
         "title": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens - CarbonCredits.com",
-        "excerpt": "Verra has gained key backing for its Verified Carbon Standard (VCS) Version 5. The Integrity Council for the Voluntary Carbon Market (ICVCM) recognized VCS Version 5 as CCP-Eligible on September 2, 2026. The decision shows that the latest version of Verra s program meets the ICVCM s Core Carbon Principles (CCPs). These principles set a global standard for trustworthy carbon markets. The decision is important. Verra runs the world s largest voluntary carbon credit program. It has issued about 1.3 billion Verified Carbon Units (VCUs) across 2,579 VCS…",
+        "excerpt": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens CarbonCredits.com",
         "url": "https://carboncredits.com/verra-vcs-version-5-icvcm-approval/",
         "publishedAt": "2026-09-03T07:00:00.000Z",
-        "image": "https://carboncredits.com/wp-content/uploads/2026/09/shutterstock_2291283739.jpg",
+        "image": null,
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1302,8 +1302,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5",
-          "imageSource": "publisher"
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5"
         },
         "region": "world"
       },
@@ -1478,6 +1477,50 @@
   },
   "articles": [
     {
+      "id": "carbon-brief-petroleum-mafia-what-drove-panama-s-cont-2026-12-11",
+      "source": "carbon-brief",
+      "sourceName": "Carbon Brief",
+      "type": "esg",
+      "tag": "CLIMATE",
+      "accent": "#34d399",
+      "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+      "excerpt": "Share Article Contents Expand menu Close Taking a stand Taking it back ‘No coherence’ ‘Moral authority’ Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “ petroleum mafia ” at the COP31 climate summit. Yet, just two weeks later, his nation drew condemnation for blocking efforts to curb fossil fuels at UN shipping negotiations . Experts tell Carbon Brief this contradiction stems from a mix of US pressure, concerns about the loss of shipping revenues and severe climate threats. They also highlight…",
+      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+      "publishedAt": "2026-12-11T12:36:10.000Z",
+      "image": "https://www.carbonbrief.org/wp-content/uploads/2026/07/debriefed_MAILERLITE-copy_MAILERLITE-copy.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Uncategorized",
+        "feed": "https://www.carbonbrief.org/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-impax-asset-management-launches-sustaina-2026-12-11",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Impax Asset Management Launches Sustainable Transition-Focused Global Equity Fund",
+      "excerpt": "UK-based sustainability-focused investor Impax Asset Management announced the launch of the Impax Global Systematic Equity strategy, a new core global equities strategy focused on investing in companies positioned to benefit from the transition to a more sustainable economy. The new fund marks Impax’s first systematic equities offering available to investors outside North America, and expands the firms existing systematic equities range, with a total £2.6 billion in assets under management. Impax Asset Management Deputy CEO Stuart White said: “We have…",
+      "url": "https://www.esgtoday.com/impax-asset-management-launches-sustainable-transition-focused-global-equity-fund/?utm_source=rss utm_medium=rss utm_campaign=impax-asset-management-launches-sustainable-transition-focused-global-equity-fund",
+      "publishedAt": "2026-12-11T10:27:18.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Impax.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Investors",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
       "id": "verra-verra-releases-updated-ifm-methodology-2026-12-10",
       "source": "verra",
       "sourceName": "Verra",
@@ -1507,7 +1550,7 @@
       "type": "esg",
       "tag": "ESG",
       "accent": "#60a5fa",
-      "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises: report",
+      "title": "US sustainable assets dip 20% as disclosures fall, greenhushing rises",
       "excerpt": "U.S. sustainable assets fell to $5.3 trillion in 2026 as firms stepped back from disclosing stewardship policies and advertising their work, the U.S. Sustainable Investment Forum found.",
       "url": "https://www.esgdive.com/news/us-sustainable-assets-dip-20-as-disclosures-fall-greenhushing-rises-repo/876973/",
       "publishedAt": "2026-12-10T16:46:00.000Z",
@@ -1817,7 +1860,7 @@
       "tag": "ESG",
       "accent": "#60a5fa",
       "title": "Ford Appoints Emily Frascaroli as New Chief Sustainability Officer",
-      "excerpt": "Ford Motor Company announced the appointment of Emily Frascaroli as named Chief Sustainability Officer and Executive Director, Sustainability and Environmental Compliance. Frascaroli takes on the role after more than 30 years at Ford, serving in roles across engineering, legal, and safety, most recently as Global Director of the company’s Automotive Safety Office and including 20 years in Ford’s Office of the General Counsel. Steve Croley, Chief Policy Officer and General Counsel, said: “Emily brings a strong regulatory, safety, and legal perspective,…",
+      "excerpt": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive Director, Sustainability and Environmental Compliance. Frascaroli takes on the role after more than 30 years at Ford, serving in roles across engineering, legal, and safety, most recently as Global Director of the company’s Automotive Safety Office and including 20 years in Ford’s Office of the General Counsel. Steve Croley, Chief Policy Officer and General Counsel, said: “Emily brings a strong regulatory, safety, and legal perspective, which…",
       "url": "https://www.esgtoday.com/ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer/?utm_source=rss utm_medium=rss utm_campaign=ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer",
       "publishedAt": "2026-12-09T12:51:43.000Z",
       "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Ford-Frascaroli.jpg",
@@ -1827,28 +1870,6 @@
       "status": null,
       "meta": {
         "category": "Companies",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-aegon-asset-management-launches-new-glob-2026-12-09",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Aegon Asset Management Launches New Global Equity Income Impact Fund",
-      "excerpt": "Aegon Asset Management (Aegon AM) announced the launch of its Global Equity Income Impact strategy, aimed at providing investors with income and long-term capital alongside positive environmental and social outcomes, with a lower beta and a larger-cap profile than typical impact funds. The new strategy is being launched with the establishment of the CG Aegon Global Equity Income Impact Fund, which has been repurposed and was formerly named the CG Aegon Sustainable Equity Fund, which will now carry the Sustainability Impact label under the FCA’s…",
-      "url": "https://www.esgtoday.com/aegon-asset-management-launches-new-global-equity-income-impact-fund/?utm_source=rss utm_medium=rss utm_campaign=aegon-asset-management-launches-new-global-equity-income-impact-fund",
-      "publishedAt": "2026-12-09T10:58:01.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Aegon-Pedeen-Clarke.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Investors",
         "feed": "https://www.esgtoday.com/feed/"
       },
       "region": "world"
@@ -1864,7 +1885,7 @@
       "excerpt": "Share Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds me of Stockholm syndrome ”, says Dr Fatih Birol, executive director of the International Energy Agency (IEA). In a wide-ranging interview with Carbon Brief, Birol says that these importing countries – which represent 75% of the world’s population – should be looking “as much as possible” towards “home-grown energy” sources and the electrification of energy demand. For the UK, where high electricity prices…",
       "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
       "publishedAt": "2026-12-09T10:22:00.000Z",
-      "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3DHA46C-768x512.jpg",
+      "image": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3G5GA2A-768x512.jpg",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2188,28 +2209,6 @@
       "region": "world"
     },
     {
-      "id": "carbon-brief-q-a-what-does-right-wing-victory-in-spai-2026-11-30",
-      "source": "carbon-brief",
-      "sourceName": "Carbon Brief",
-      "type": "esg",
-      "tag": "CLIMATE",
-      "accent": "#34d399",
-      "title": "Q A: What does right-wing victory in Spain mean for climate and energy?",
-      "excerpt": "Share After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by a right-wing coalition. This is likely to mean a considerable change in climate and energy policies under the centre-right People’s Party (PP), which will seek to form a governing coalition with the far-right – and explicitly climate-sceptic – Vox party. Over eight years in office, the Sánchez government has overseen a rapid expansion of renewables, cut Spain’s carbon dioxide (CO2) emissions by a fifth and backed a global transition…",
-      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-      "publishedAt": "2026-11-30T16:53:56.000Z",
-      "image": "https://www.carbonbrief.org/wp-content/uploads/2026/11/span-stylefont-size0_2-2500x1542.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Uncategorized",
-        "feed": "https://www.carbonbrief.org/feed/"
-      },
-      "region": "world"
-    },
-    {
       "id": "verra-projects-open-for-public-comment-novembe-2026-11-23",
       "source": "verra",
       "sourceName": "Verra",
@@ -2371,6 +2370,53 @@
       "region": "india"
     },
     {
+      "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "CLIMATE",
+      "accent": "#34d399",
+      "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
+      "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
+      "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "image": null,
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+      "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+      "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+      "publishedAt": "2026-10-23T07:00:00.000Z",
+      "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-india-india-s-carbon-market-needs-more-than-a--2026-10-21",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2498,10 +2544,10 @@
       "tag": "VERRA",
       "accent": "#86efac",
       "title": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens - CarbonCredits.com",
-      "excerpt": "Verra has gained key backing for its Verified Carbon Standard (VCS) Version 5. The Integrity Council for the Voluntary Carbon Market (ICVCM) recognized VCS Version 5 as CCP-Eligible on September 2, 2026. The decision shows that the latest version of Verra s program meets the ICVCM s Core Carbon Principles (CCPs). These principles set a global standard for trustworthy carbon markets. The decision is important. Verra runs the world s largest voluntary carbon credit program. It has issued about 1.3 billion Verified Carbon Units (VCUs) across 2,579 VCS…",
+      "excerpt": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens CarbonCredits.com",
       "url": "https://carboncredits.com/verra-vcs-version-5-icvcm-approval/",
       "publishedAt": "2026-09-03T07:00:00.000Z",
-      "image": "https://carboncredits.com/wp-content/uploads/2026/09/shutterstock_2291283739.jpg",
+      "image": null,
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2509,8 +2555,7 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5",
-        "imageSource": "publisher"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5"
       },
       "region": "world"
     },
@@ -2704,53 +2749,6 @@
         "imageSource": "publisher"
       },
       "region": "world"
-    },
-    {
-      "id": "google-india-cbam-trends-in-indian-industries-ey-2026-04-03",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "CBAM trends in Indian industries - EY",
-      "excerpt": "Insights AI CFO CEO EY Transformation Services AI Agentic AI AI Ready Data ey.ai The Reimagination Engine Physical AI Responsible AI Assurance Services Climate Change and Sustainability Services Financial Accounting and Advisory Services Forensic and Integrity Services Consulting Cybersecurity Digital Transformation People and Workforce Risk Consulting Services Supply Chain Management and Operations Technology Transformation Global Capability Centers Capability Center-as-a-Service (CaaS) EY GCC Exchange: Video Series EY GCC Leadership Dialogues The FS…",
-      "url": "https://www.ey.com/en_in/insights/climate-change-sustainability-services/how-indian-industries-are-adapting-to-cbam-and-carbon-pricing",
-      "publishedAt": "2026-04-03T07:24:04.000Z",
-      "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/climate-change-sustainability-services/images/2026/ey-carbon-stones.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTdQN21xMnpTcHh1dFRnQTcyMnk4UENWRnE5cEtyc1FUZmlEdUtjR0pDN0JMY3hlODdMTlY2S0x4OEFjN0RROVU0WnhPaS1kREx2OE9DRy1oRU1yeXJ2RjhscG9ZUjB3R2xsTW1zd3Rsa0RkdEhuZ3dJN2ZTcWt1a19LTHlTVkduV0tWOTFrTTF5cEdHRXVWVTg1UE9XSTRHZ3ZBWV9DUHo1Q2RSMWtnUmJGS1VtbUhVNG9TbnA1VHV4YVJraGNjcVBpcjZKSnM?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - www.pib.gov.in",
-      "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments www.pib.gov.in",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
-      "publishedAt": "2026-03-21T07:00:00.000Z",
-      "image": null,
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
-      },
-      "region": "india"
     },
     {
       "id": "google-h2-india-s-green-hydrogen-ambition-millenni-2026-01-21",
