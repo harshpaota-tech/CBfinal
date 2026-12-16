@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-16T06:18:37.526Z",
+  "fetchedAt": "2026-12-16T08:52:59.989Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -47,8 +47,8 @@
     "total": 62,
     "india": 17,
     "world": 45,
-    "withImages": 55,
-    "avgExcerptLength": 437,
+    "withImages": 54,
+    "avgExcerptLength": 430,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -196,6 +196,30 @@
         "region": "india"
       },
       {
+        "id": "google-india-emissions-trading-and-carbon-credits-in--2026-10-12",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "Emissions Trading And Carbon Credits In India: A Legal Perspective - Legal 500",
+        "excerpt": "India has pledged to reduce its GDP emissions intensity by 45% by 2030 and reach net-zero by 2070. The Carbon Credit Trading Scheme, 2023 establishes a…",
+        "url": "https://www.legal500.com/intelligence/india/environment/emissions-trading-and-carbon-credits-in-india-a-legal-perspective",
+        "publishedAt": "2026-10-12T07:00:00.000Z",
+        "image": "https://www.legal500.com/assets/dynamic/cef4fcec0c5604c4aed61867b418990cbe939525b19119b4c92721e7f3057f88/argus-logo-revised-01.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2IxVWRXbkJzU2FTaVpoSVNfM3BidFJJMmJOOEpYM1NaQXctUzBtQjBZVHZlblhZWFVtRTczaXpNbnRVYXNMV0t5OG5rc2o1UFBJX1A4aGdDMnF5YUVPbDFWWnF0M1ZVZUdmOXFrRHl2ZVdmU2VJajA1cTJmZ1daTnQ5S2pKcjJLVjlsSXhCZE9XcGcxU0NDdEtocXJLLVZVX3lDaDdMbENnSmlRTGtFd183WjZETHBKN1ZqWUJR?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -215,30 +239,6 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-carbon-credits-enter-the-market-india-s--2026-09-21",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Carbon Credits Enter The Market: India's First Regulatory Framework For Exchange-Traded Carbon Credit Certificate - Legal 500",
-        "excerpt": "The concept emerged from international climate architecture - first under the Kyoto Protocol, 1997, which introduced market-based mechanisms such as the Clean…",
-        "url": "https://www.legal500.com/intelligence/india/energy-and-natural-resources/carbon-credits-enter-the-market-indias-first-regulatory-framework-for-exchange-traded-carbon-credit-certificate",
-        "publishedAt": "2026-09-21T21:09:50.000Z",
-        "image": "https://www.legal500.com/assets/dynamic/d8c82dd4814bad8458725137f6e62e1c7b7e0a57c6ffcb546e8b14b517470b87/31678.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNQmxBYjJLNUpibE9hMTZidUpsWTZTMGxNM2FyQkJtRVRKV2JKX0NtS1VCUWxHNEpOVEMxdjJtaTdaNDdwaXBnVVJFZ3JCel9mdVFfWmhOemJhc1VuNXZJa2d6eFNpZkVGZ3ROM0hSTzR5Y3h6ZGNVOGFDVlB0R1BXRDRiVGNKNlhkaEthc2ZaemdxQ0oyUVpaQlBMNFZOcWhDMmlHUjZFR2hsRGVVd0tLMWdfZzFoNmdPTkVINnk1Y2NDT1E4UlZsdlNLeW1SQWpYVld6bXdjNnk5VldtUDViQlpXbGpKdC1RY003RFRIMFpTZjJZc1RSQkhvbmFjQktmY09VemkzWlNSajJjekhBM01n?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -493,28 +493,6 @@
         "url": "https://www.esgdive.com/news/federal-agencies-apply-existing-laws-to-corporate-ai-risks/885911/",
         "publishedAt": "2026-12-15T16:47:00.000Z",
         "image": "https://imgproxy.divecdn.com/J0hEqLZY2D-9UAh7h78M-cWAe-fCwx-8umIEuC8n5FM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TRUNibGRnLmpwZw==.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-toolkit-launches-for-responsible-investm-2026-12-15",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Toolkit launches for ‘responsible investment’ in defense-adjacent industries",
-        "excerpt": "As investors sort through potential risks of defense investment, the Eiris Foundation has developed a toolkit to guide investment in the sector, including a range of investment approaches.",
-        "url": "https://www.esgdive.com/news/grid-toolkit-launches-for-responsible-investment-in-defense-adjacent-industries-eiris/877373/",
-        "publishedAt": "2026-12-15T16:28:00.000Z",
-        "image": "https://imgproxy.divecdn.com/gFvVx6_s5PKwW9lekAV8ulcjC4LO5ERwDDInV-pWe9E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk4MDU3MTEzLmpwZw==.webp",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1057,6 +1035,28 @@
         "region": "world"
       },
       {
+        "id": "esg-dive-hsbc-launches-saf-program-to-decarbonize-2026-12-08",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "HSBC launches SAF program to decarbonize business travel",
+        "excerpt": "The London-based bank is partnering with British Airways, Cathay Pacific and Shell Aviation to back sustainable aviation fuel and address emissions associated with its business flights.",
+        "url": "https://www.esgdive.com/news/hsbc-launches-saf-program-to-decarbonize-business-travel/876709/",
+        "publishedAt": "2026-12-08T17:30:01.000Z",
+        "image": "https://imgproxy.divecdn.com/O96mOtRDEWW4WYWhM9ueeIYZvF8RG3ZTvXhst6J7Kto/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MzI1ODM0MTQuanBn.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
         "id": "carbon-brief-explainer-how-climate-change-is-affectin-2026-12-08",
         "source": "carbon-brief",
         "sourceName": "Carbon Brief",
@@ -1291,19 +1291,17 @@
         "tag": "VERRA",
         "accent": "#86efac",
         "title": "Verra and Gold Standard Unveil New Digital Tool for Article 6.2 Reporting - ClearBlue Markets",
-        "excerpt": "Gold Standard and Verra have collaborated to launch a digital calculation tool that assists with Article 6.2 reporting of corresponding adjustments. The tool is designed to provide host governments with a consolidated dataset of corresponding adjustments along with a calculation tool to simplify their 2026 Biennial Transparency Reports. To provide some background as to what this tool is designed to achieve, it is helpful to understand two key concepts: Corresponding Adjustments and the Biennial Transparency Report. Under Article 6.2 of the Paris…",
-        "url": "https://www.clearbluemarkets.com/knowledge-base/verra-and-gold-standard-unveil-new-digital-tool-for-article-6.2-reporting",
+        "excerpt": "Verra and Gold Standard Unveil New Digital Tool for Article 6.2 Reporting ClearBlue Markets",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1YSHJIaUktMzFaMi1Vb3oyUjBxZDBkLUh5VkJXZWhQUGdBSU1ORHcxUUV1aFJKQVBZcEZkWXQtTkdoQ3MtbW05MXdlUFBmclZTUTJnbkhRQjZNcDhoenV0NGxDUC10ZVdFMTNsdW1xbmtTcWRTRWRneWJWT0tSeERQUHBUd2N3MHpiSVRLTTVZSkJGNHh5c05iOFpaQzJzTXh4dGVoMzljSFZvV3hwelRORE1JVkFOekJydlBn0gHOAUFVX3lxTE9USktnVWpFMndLa1ZEMmNfRTJVY3JyNHJxRGo1al9TbHRFOWl1MjhSREx5czFmcFdjdDVQckpmcWE4Yld2clZHQVU1VkNuVHNCNEZ6b1VQRzNfU0pDYzJKcWtONzVIa0ptU1puME50Sjc3OUY3b3BWNE1PZ3BMRnJwVmZjYld1ZThEdWpKY1h2WllOZG1UbGdGeV9DZHRHdmNvakxLWTg0RFo4TUdRYUplTWNFcXR4Nl9uUkJIakNjRWJDMnJaVmpiSDdtZVJn?oc=5",
         "publishedAt": "2026-08-25T07:00:00.000Z",
-        "image": "https://www.clearbluemarkets.com/hubfs/Blog%20images/Blog%20images-Sep-30-2025-08-58-57-1402-PM.png",
+        "image": null,
         "country": null,
         "methodology": null,
         "registryId": null,
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1YSHJIaUktMzFaMi1Vb3oyUjBxZDBkLUh5VkJXZWhQUGdBSU1ORHcxUUV1aFJKQVBZcEZkWXQtTkdoQ3MtbW05MXdlUFBmclZTUTJnbkhRQjZNcDhoenV0NGxDUC10ZVdFMTNsdW1xbmtTcWRTRWRneWJWT0tSeERQUHBUd2N3MHpiSVRLTTVZSkJGNHh5c05iOFpaQzJzTXh4dGVoMzljSFZvV3hwelRORE1JVkFOekJydlBn0gHOAUFVX3lxTE9USktnVWpFMndLa1ZEMmNfRTJVY3JyNHJxRGo1al9TbHRFOWl1MjhSREx5czFmcFdjdDVQckpmcWE4Yld2clZHQVU1VkNuVHNCNEZ6b1VQRzNfU0pDYzJKcWtONzVIa0ptU1puME50Sjc3OUY3b3BWNE1PZ3BMRnJwVmZjYld1ZThEdWpKY1h2WllOZG1UbGdGeV9DZHRHdmNvakxLWTg0RFo4TUdRYUplTWNFcXR4Nl9uUkJIakNjRWJDMnJaVmpiSDdtZVJn?oc=5",
-          "imageSource": "publisher"
+          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en"
         },
         "region": "world"
       },
@@ -1510,28 +1508,6 @@
       "url": "https://www.esgdive.com/news/federal-agencies-apply-existing-laws-to-corporate-ai-risks/885911/",
       "publishedAt": "2026-12-15T16:47:00.000Z",
       "image": "https://imgproxy.divecdn.com/J0hEqLZY2D-9UAh7h78M-cWAe-fCwx-8umIEuC8n5FM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TRUNibGRnLmpwZw==.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-toolkit-launches-for-responsible-investm-2026-12-15",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Toolkit launches for ‘responsible investment’ in defense-adjacent industries",
-      "excerpt": "As investors sort through potential risks of defense investment, the Eiris Foundation has developed a toolkit to guide investment in the sector, including a range of investment approaches.",
-      "url": "https://www.esgdive.com/news/grid-toolkit-launches-for-responsible-investment-in-defense-adjacent-industries-eiris/877373/",
-      "publishedAt": "2026-12-15T16:28:00.000Z",
-      "image": "https://imgproxy.divecdn.com/gFvVx6_s5PKwW9lekAV8ulcjC4LO5ERwDDInV-pWe9E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk4MDU3MTEzLmpwZw==.webp",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2096,6 +2072,28 @@
       "region": "world"
     },
     {
+      "id": "esg-dive-hsbc-launches-saf-program-to-decarbonize-2026-12-08",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "HSBC launches SAF program to decarbonize business travel",
+      "excerpt": "The London-based bank is partnering with British Airways, Cathay Pacific and Shell Aviation to back sustainable aviation fuel and address emissions associated with its business flights.",
+      "url": "https://www.esgdive.com/news/hsbc-launches-saf-program-to-decarbonize-business-travel/876709/",
+      "publishedAt": "2026-12-08T17:30:01.000Z",
+      "image": "https://imgproxy.divecdn.com/O96mOtRDEWW4WYWhM9ueeIYZvF8RG3ZTvXhst6J7Kto/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy02MzI1ODM0MTQuanBn.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
       "id": "carbon-brief-explainer-how-climate-change-is-affectin-2026-12-08",
       "source": "carbon-brief",
       "sourceName": "Carbon Brief",
@@ -2441,6 +2439,30 @@
       "region": "india"
     },
     {
+      "id": "google-india-emissions-trading-and-carbon-credits-in--2026-10-12",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "Emissions Trading And Carbon Credits In India: A Legal Perspective - Legal 500",
+      "excerpt": "India has pledged to reduce its GDP emissions intensity by 45% by 2030 and reach net-zero by 2070. The Carbon Credit Trading Scheme, 2023 establishes a…",
+      "url": "https://www.legal500.com/intelligence/india/environment/emissions-trading-and-carbon-credits-in-india-a-legal-perspective",
+      "publishedAt": "2026-10-12T07:00:00.000Z",
+      "image": "https://www.legal500.com/assets/dynamic/cef4fcec0c5604c4aed61867b418990cbe939525b19119b4c92721e7f3057f88/argus-logo-revised-01.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2IxVWRXbkJzU2FTaVpoSVNfM3BidFJJMmJOOEpYM1NaQXctUzBtQjBZVHZlblhZWFVtRTczaXpNbnRVYXNMV0t5OG5rc2o1UFBJX1A4aGdDMnF5YUVPbDFWWnF0M1ZVZUdmOXFrRHl2ZVdmU2VJajA1cTJmZ1daTnQ5S2pKcjJLVjlsSXhCZE9XcGcxU0NDdEtocXJLLVZVX3lDaDdMbENnSmlRTGtFd183WjZETHBKN1ZqWUJR?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2460,30 +2482,6 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-carbon-credits-enter-the-market-india-s--2026-09-21",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Carbon Credits Enter The Market: India's First Regulatory Framework For Exchange-Traded Carbon Credit Certificate - Legal 500",
-      "excerpt": "The concept emerged from international climate architecture - first under the Kyoto Protocol, 1997, which introduced market-based mechanisms such as the Clean…",
-      "url": "https://www.legal500.com/intelligence/india/energy-and-natural-resources/carbon-credits-enter-the-market-indias-first-regulatory-framework-for-exchange-traded-carbon-credit-certificate",
-      "publishedAt": "2026-09-21T21:09:50.000Z",
-      "image": "https://www.legal500.com/assets/dynamic/d8c82dd4814bad8458725137f6e62e1c7b7e0a57c6ffcb546e8b14b517470b87/31678.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNQmxBYjJLNUpibE9hMTZidUpsWTZTMGxNM2FyQkJtRVRKV2JKX0NtS1VCUWxHNEpOVEMxdjJtaTdaNDdwaXBnVVJFZ3JCel9mdVFfWmhOemJhc1VuNXZJa2d6eFNpZkVGZ3ROM0hSTzR5Y3h6ZGNVOGFDVlB0R1BXRDRiVGNKNlhkaEthc2ZaemdxQ0oyUVpaQlBMNFZOcWhDMmlHUjZFR2hsRGVVd0tLMWdfZzFoNmdPTkVINnk1Y2NDT1E4UlZsdlNLeW1SQWpYVld6bXdjNnk5VldtUDViQlpXbGpKdC1RY003RFRIMFpTZjJZc1RSQkhvbmFjQktmY09VemkzWlNSajJjekhBM01n?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2544,19 +2542,17 @@
       "tag": "VERRA",
       "accent": "#86efac",
       "title": "Verra and Gold Standard Unveil New Digital Tool for Article 6.2 Reporting - ClearBlue Markets",
-      "excerpt": "Gold Standard and Verra have collaborated to launch a digital calculation tool that assists with Article 6.2 reporting of corresponding adjustments. The tool is designed to provide host governments with a consolidated dataset of corresponding adjustments along with a calculation tool to simplify their 2026 Biennial Transparency Reports. To provide some background as to what this tool is designed to achieve, it is helpful to understand two key concepts: Corresponding Adjustments and the Biennial Transparency Report. Under Article 6.2 of the Paris…",
-      "url": "https://www.clearbluemarkets.com/knowledge-base/verra-and-gold-standard-unveil-new-digital-tool-for-article-6.2-reporting",
+      "excerpt": "Verra and Gold Standard Unveil New Digital Tool for Article 6.2 Reporting ClearBlue Markets",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1YSHJIaUktMzFaMi1Vb3oyUjBxZDBkLUh5VkJXZWhQUGdBSU1ORHcxUUV1aFJKQVBZcEZkWXQtTkdoQ3MtbW05MXdlUFBmclZTUTJnbkhRQjZNcDhoenV0NGxDUC10ZVdFMTNsdW1xbmtTcWRTRWRneWJWT0tSeERQUHBUd2N3MHpiSVRLTTVZSkJGNHh5c05iOFpaQzJzTXh4dGVoMzljSFZvV3hwelRORE1JVkFOekJydlBn0gHOAUFVX3lxTE9USktnVWpFMndLa1ZEMmNfRTJVY3JyNHJxRGo1al9TbHRFOWl1MjhSREx5czFmcFdjdDVQckpmcWE4Yld2clZHQVU1VkNuVHNCNEZ6b1VQRzNfU0pDYzJKcWtONzVIa0ptU1puME50Sjc3OUY3b3BWNE1PZ3BMRnJwVmZjYld1ZThEdWpKY1h2WllOZG1UbGdGeV9DZHRHdmNvakxLWTg0RFo4TUdRYUplTWNFcXR4Nl9uUkJIakNjRWJDMnJaVmpiSDdtZVJn?oc=5",
       "publishedAt": "2026-08-25T07:00:00.000Z",
-      "image": "https://www.clearbluemarkets.com/hubfs/Blog%20images/Blog%20images-Sep-30-2025-08-58-57-1402-PM.png",
+      "image": null,
       "country": null,
       "methodology": null,
       "registryId": null,
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbG1YSHJIaUktMzFaMi1Vb3oyUjBxZDBkLUh5VkJXZWhQUGdBSU1ORHcxUUV1aFJKQVBZcEZkWXQtTkdoQ3MtbW05MXdlUFBmclZTUTJnbkhRQjZNcDhoenV0NGxDUC10ZVdFMTNsdW1xbmtTcWRTRWRneWJWT0tSeERQUHBUd2N3MHpiSVRLTTVZSkJGNHh5c05iOFpaQzJzTXh4dGVoMzljSFZvV3hwelRORE1JVkFOekJydlBn0gHOAUFVX3lxTE9USktnVWpFMndLa1ZEMmNfRTJVY3JyNHJxRGo1al9TbHRFOWl1MjhSREx5czFmcFdjdDVQckpmcWE4Yld2clZHQVU1VkNuVHNCNEZ6b1VQRzNfU0pDYzJKcWtONzVIa0ptU1puME50Sjc3OUY3b3BWNE1PZ3BMRnJwVmZjYld1ZThEdWpKY1h2WllOZG1UbGdGeV9DZHRHdmNvakxLWTg0RFo4TUdRYUplTWNFcXR4Nl9uUkJIakNjRWJDMnJaVmpiSDdtZVJn?oc=5",
-        "imageSource": "publisher"
+        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en"
       },
       "region": "world"
     },
