@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-17T06:49:34.261Z",
+  "fetchedAt": "2026-12-17T14:04:05.072Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -44,14 +44,14 @@
     }
   ],
   "stats": {
-    "total": 62,
-    "india": 17,
+    "total": 56,
+    "india": 11,
     "world": 45,
-    "withImages": 57,
-    "avgExcerptLength": 445,
+    "withImages": 51,
+    "avgExcerptLength": 444,
     "verra": 10,
     "registry": 0,
-    "esg": 52
+    "esg": 46
   },
   "sections": {
     "india": [
@@ -109,10 +109,32 @@
         "tag": "INDIA",
         "accent": "#fbbf24",
         "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
-        "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
-        "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
+        "excerpt": "India’s carbon market must not turn marginal farmers into greenwashing suppliers Ideas for India",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
         "publishedAt": "2026-11-19T08:00:00.000Z",
-        "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
+        "image": null,
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-india-s-carbon-market-is-going-live-its--2026-11-19",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "India’s carbon market is going live; its financial system can’t see it - Carbon Copy",
+        "excerpt": "Gaps in accounting, corporate disclosures and regulation could leave lenders and investors unable to assess the financial risks and opportunities the market creates India’s carbon market is about to involve real money. Carbon credit certificates (CCCs) under the Carbon Credit Trading Scheme are expected to begin trading on the power exchanges shortly. Some 490 industrial units now carry binding emission-intensity targets , and draft targets for 255 steel plants are in the pipeline . Abroad, India has signed Article 6 agreements with Japan and South…",
+        "url": "https://carboncopy.info/india-s-carbon-market-is-going-live-its-financial-system-can-t-see-it",
+        "publishedAt": "2026-11-19T08:00:00.000Z",
+        "image": "https://cms.carboncopy.info/assets/1de354bc-e26d-45db-b49b-20f5d86c6499",
         "country": "India",
         "methodology": null,
         "registryId": null,
@@ -120,7 +142,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa003YzJHVTlfN00wN3NmbXYxdlFWYVZLQThWQ1FoZnJjZWthZkN3V1NscElwdXc1OWNFTG12VGdZZFpPeEY0dUVKamFSNjYta3hPVkpfTzFkM2xuMWc1bHZhOTA0eHdxeXNmaVl4MVlyN2IyazVGZDJfRUVEektaNHhIUW9DZjVLUFdYbmRXaUdWTm5RTEVLZQ?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -245,30 +267,6 @@
         "region": "india"
       },
       {
-        "id": "google-h2-towards-sustainable-growth-how-india-s-g-2026-09-17",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Towards Sustainable Growth: How India’s Green Energy Incentives Are Reshaping The Regulatory And Investment Landscape - Legal 500",
-        "excerpt": "India s renewable energy framework combines ambitious climate targets with an evolving regulatory architecture spanning green hydrogen missions, carbon trading…",
-        "url": "https://www.legal500.com/intelligence/india/energy-and-natural-resources/towards-sustainable-growth-how-indias-green-energy-incentives-are-reshaping-the-regulatory-and-investment-landscape",
-        "publishedAt": "2026-09-17T06:48:55.000Z",
-        "image": "https://www.legal500.com/assets/dynamic/2a54f469863cf85968c965949f7daf401ba7fc401194ae0f3749f2114340efad/2-mco-logo-page-0001.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOHkyRVpzekJVSTM0TkxsRzBCa05RNHJwWmQycnZuZ25pMzNDTUNLaGlKQTlGck8takdlM0FOMHc4RzJnSVZWYUVJS19McGVnYlFGRU1JN1RUZnNQWWVSdW5fYkNnQW13UXVsNGxMeWpOS1BrM2VCVDVuMUc4MEw5TEQxTTNFMEY5Z1F4MVY3ODNkRG1yVmVBMWdRTmNJUVZiOFBMSUM1MF9ldzEzWUlKYnl4VUJTZ2prYzlxWVhlYU9venVvaC1SZEFwSjllMmtUSTFNc2lmS210NW9ETTA3TndlZ25Tbk4xYXlqbDM5ZDdZZmQySVN4WkF4Sl9OemJoUEVSbUhDWnNybzlhQS1GWWNadnZrZWM?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-india-brics-backs-carbon-market-cooperation-wh-2026-09-12",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -315,151 +313,97 @@
           "imageSource": "publisher"
         },
         "region": "india"
-      },
-      {
-        "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
-        "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
-        "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
-        "publishedAt": "2026-07-29T07:00:00.000Z",
-        "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "India's green hydrogen plans gain pace, but demand and costs pose hurdles - Business Standard",
-        "excerpt": "India's green hydrogen plans gain pace, but demand and costs pose hurdles Business Standard",
-        "url": "https://www.business-standard.com/industry/news/india-s-green-hydrogen-plans-gain-pace-but-demand-and-costs-pose-hurdles-126072801706_1.html",
-        "publishedAt": "2026-07-28T07:00:00.000Z",
-        "image": null,
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-design-without-discipline-the-role-of-in-2026-07-13",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Design Without Discipline: The Role of Incentives and Enforcement in India’s Carbon Market - orfonline.org",
-        "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
-        "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
-        "publishedAt": "2026-07-13T07:00:00.000Z",
-        "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXRrblpRS2dCRnN1bW1IWGNaS2RyZWttRWJLelIwSXhjOFBRRlBNY1hmaVZ6dUZEUWI1U0NWTDIxd3p0OURjal93STktbUF0X3BRWmxwZ1l6VUpldllzYWh6bmFsZWtPaVozUU1vbjFnMkM1d2VkUVNWMHN2b1IwNnQ5NjFPZVNGaXVBREF4Vk9fOVVRYzNyTU03OUFtNll5XzVJLWpjRXdKNVNlbW40amlWaWdnaTk4WlVyTktNaUQ0UQ?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition - Renewable Watch",
-        "excerpt": "Spotlight Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition Advertisment by Renewable Watch by Renewable Watch 11 Jun 2026 14:43 IST Link copied! Copy failed! By Nidhi Dua Green hydrogen is emerging as a key pillar of India s transition towards a low-carbon economy, with the country increasingly focusing on building a domestic production and manufacturing ecosystem. Backed by India s rapidly expanding renewable energy capacity, the sector is witnessing growing momentum with developments across the entire value chain.…",
-        "url": "https://renewablewatch.in/2026/06/11/gaining-momentum-green-hydrogen-emerges-as-a-key-pillar-of-indias-energy-transition/",
-        "publishedAt": "2026-06-11T07:00:00.000Z",
-        "image": "https://img-cdn.publive.online/fit-in/1200x675/renewable-watch/media/media_files/wp-content/uploads/2026/06/36.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-h2-india-s-green-hydrogen-ambition-millenni-2026-01-21",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "India’s Green Hydrogen Ambition - MillenniumPost",
-        "excerpt": "India’s Green Hydrogen Ambition MillenniumPost",
-        "url": "https://www.millenniumpost.in/opinion/indias-green-hydrogen-ambition-645091",
-        "publishedAt": "2026-01-21T08:00:00.000Z",
-        "image": null,
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSU9yeGs5UE1SYWx5VmtMQnphb2ZqcGlNRFl1elVhbWJfbWdIRG9oNy1oUHpmVnpzNEV1RVk3MWpwT3NqeFdmcEZvRkxPSFltYnV2S0w0Ukt1bGNtQTJjU0U4RzBrSkk4dDgxWVZFVWhkRG8zcjQtYXZwdTRZcEtCN9IBhgFBVV95cUxPQU5RcGpkOGF3Z2pVX3RuN1hldHh4TnR1WF9HVUFNWlp0aHNMdFJ2d1BDcU9kTDFVaXRKbVBITlZlbk9ieS1haHE0MmV4dmhBM0p2aDZ0RXBFZFZQanc5WnRJbVN6MU1zazR2bk9jd2dCRXpXUTdNWEUzRW54NGhvR3JiZ2gyZw?oc=5"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-h2-india-and-japan-ink-pact-to-launch-clean-2025-09-01",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "India and Japan Ink Pact to Launch Clean Hydrogen–Ammonia Corridor with 2030 Targets - Fuel Cells Works",
-        "excerpt": "| svg]:max-w-[theme(spacing.8)] transition-transform-colors-opacity motion-reduce:transition-none data-[hover=true]:opacity-hover hidden md:flex bg-primary rounded font-medium text-white\" type=\"button\" aria-label=\"Login\">Login Hydrogen EV Investors Research Knowledge Contact Clean Hydrogen India and Japan Ink Pact to Launch Clean Hydrogen–Ammonia Corridor with 2030 Targets",
-        "url": "https://fuelcellsworks.com/2025/09/01/clean-hydrogen/india-and-japan-ink-pact-to-launch-clean-hydrogen-ammonia-corridor-with-2030-targets",
-        "publishedAt": "2025-09-01T07:00:00.000Z",
-        "image": "https://s3.ai.fuelcellsworks.com/india-and-japan-ink-pact-to-launch-clean-hydrogen-ammonia-corridor-with-2030-targets-2025-09-01T09%3A10%3A14-05%3A00-image.webp",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUpOMlZEWEF4QnRoOEstdUQxa1c1cEFLMFBpSk1sbHhZOU1RODlLUm1uYlUzTEJBUVZTZHlfNVU1bmlUYXJuakZaWmtJRG85a3pvUGFRNHhwVElWaVJSVGF4YWJiQ2VkSVhZWW1MNHo5S0N1Z2haaEhxU3EtZHc0RDNoTjRoai1hQ2VLMlZ6Y0pqS0tzTnEwWU45ZUZYSUJUNkUyVVFqdWdaNXhlOEJ0cGR1Y0xKNzNGT2tabUpEUEJqbVZHaDJDVkp1NEhTTHFIbndB?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
       }
     ],
     "world": [
+      {
+        "id": "esg-today-octopus-expands-u-s-clean-energy-footpri-2026-12-17",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms",
+        "excerpt": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in California and Illinois, adding 250 MW of renewable energy capacity to its footprint in the United States. The announcement comes 2 years after the company entered the U.S. clean energy market with the acquisition of 100 MW of solar farms in Ohio and Pennsylvania, and follows recent legislation passed by the U.S. Congress recently passed legislation set to speed up permitting of renewables projects. The new investments include a 67 MW California…",
+        "url": "https://www.esgtoday.com/octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms/?utm_source=rss utm_medium=rss utm_campaign=octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms",
+        "publishedAt": "2026-12-17T13:23:38.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Octopus-Energy5.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Companies",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-alcazar-energy-raises-365-million-for-ne-2026-12-17",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund",
+        "excerpt": "Renewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million (USD$365 million) at the first close of its third renewable energy fund, Alcazar Energy Partners III (AEP-III). Alcazar also announced additional conditional commitments of €82 million from existing investors, which would bring the fund halfway to its €850 million fundraising target. Founded in 2014, Alcazar Energy Partners is an independent infrastructure fund manager focused on investing in and developing utility-scale renewable energy…",
+        "url": "https://www.esgtoday.com/alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund/?utm_source=rss utm_medium=rss utm_campaign=alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund",
+        "publishedAt": "2026-12-17T12:00:05.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Alcazar-Energy.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Energy Transition",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-how-tariffs-inflate-the-carbon-emissions-2026-12-17",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "How Tariffs Inflate the Carbon Emissions that Companies Report",
+        "excerpt": "On November 25, Washington proposed new Section 301 tariffs that would lift the average US effective tariff rate from 11.2% to 13.9%, according to Yale’s Budget Lab . But do businesses relying on international supply chains fully understand how this is affecting them? Their immediate concern is the rising cost of importing goods and the pressure this puts on margins, but what they don’t realize is that tariffs are inflating their Scope 3 emissions in plain sight. Tariffs change the reported number. They leave the physical emissions untouched. As…",
+        "url": "https://www.esgtoday.com/how-tariffs-inflate-the-carbon-emissions-that-companies-report/?utm_source=rss utm_medium=rss utm_campaign=how-tariffs-inflate-the-carbon-emissions-that-companies-report",
+        "publishedAt": "2026-12-17T10:54:16.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Sweep-Delacour.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "ESG Tools, Services",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-australia-to-invest-a-1-billion-in-clean-2026-12-17",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Australia to Invest A$1 Billion in Clean Fuel Sector to Decarbonize Hard-to-Electrify Industries",
+        "excerpt": "The Australian Renewable Energy Agency (ARENA) announced the launch of its new Cleaner Fuel Program, and new initiative earmarking more A$1.05 billion (USD$674 million) to back projects that will produce low carbon liquid fuels (LCLF), with a particular focus on sustainable aviation fuel and renewable diesel. According to ARENA, in addition to supporting the development of a local cleaner fuels industry to reduce Australia’s current reliance on imports for most of its liquid fuels, the new initiative will also enable hard-to-electrify sectors to start…",
+        "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/?utm_source=rss utm_medium=rss utm_campaign=australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries",
+        "publishedAt": "2026-12-17T10:14:15.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Australia-ARENA.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Energy Transition",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
       {
         "id": "esg-dive-scope-3-reporting-hits-76-globally-but-u-2026-12-16",
         "source": "esg-dive",
@@ -637,28 +581,6 @@
         "region": "world"
       },
       {
-        "id": "esg-today-eu-commission-launches-circular-economy--2026-12-16",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "EU Commission Launches Circular Economy Act",
-        "excerpt": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA), with the adoption of a series of proposals aimed at significantly boosting the circularity of resources across the European economy to improve competitiveness, reduce reliance on imports for key strategic materials, and support the EU’s sustainability goals. Key objectives of the proposal highlighted by the Commission include harmonizing and simplifying rules and removing barriers to the functioning of the single market for circular products, strengthening…",
-        "url": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/?utm_source=rss utm_medium=rss utm_campaign=eu-commission-launches-circular-economy-act",
-        "publishedAt": "2026-12-16T10:43:26.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-Circular-economy.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Environment",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
         "id": "carbon-brief-q-a-why-china-is-joining-corsia-and-what-2026-12-15",
         "source": "carbon-brief",
         "sourceName": "Carbon Brief",
@@ -721,72 +643,6 @@
         "meta": {
           "category": null,
           "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-measured-not-modeled-why-data-center-sus-2026-12-15",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Measured, Not Modeled: Why Data Center Sustainability Needs Continuous Emissions Data",
-        "excerpt": "The rapid growth of artificial intelligence (AI) is forcing data centers to rethink not only how they secure power, but also how they account for their environmental impact. Data centers could account for nearly 12% of total U.S. electricity consumption by 2030, according to the latest national data center energy report . With grid connections taking years in many markets, developers and hyperscale operators are increasingly turning to on-site power generation, typically gas-fired turbines or reciprocating engines, to bring capacity online faster. This…",
-        "url": "https://www.esgtoday.com/measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data/?utm_source=rss utm_medium=rss utm_campaign=measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data",
-        "publishedAt": "2026-12-15T15:56:44.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Thermo-Fisher-Mullen.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Environment",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-ionkraft-raises-9-million-to-make-plasti-2026-12-15",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "IonKraft Raises €9 Million to Make Plastic Packaging Easier to Recycle",
-        "excerpt": "Sustainable packaging technology developer Ionkraft announced today that it has raised €9 million (USD$9.6 million) in a Series A financing round, aimed at scaling its coating technology designed to make all plastic packaging recyclable. Founded in 2021 by Dr. Montgomery Jaritz and Benedikt Heuer as a spin-off from the Institute for Plastics Processing at RWTH Aachen University, Germany-based IonKraft develops plasma-based barrier coatings as an alternative to conventional multilayer packaging and fluorination, without compromising product protection.…",
-        "url": "https://www.esgtoday.com/ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle/?utm_source=rss utm_medium=rss utm_campaign=ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle",
-        "publishedAt": "2026-12-15T14:57:39.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IonKraft.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Environment",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-gri-calls-for-closer-alignment-of-gri-an-2026-12-15",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
-        "excerpt": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board (ISSB) to more closely align its proposed nature-related corporate reporting requirements with the GRI’s existing standards, in order to help reduce reporting burdens and improve consistency. In its response to the ISSB’s consultation on its proposed Practice Statement, the GRI also called on jurisdictions to develop mandatory nature-related reporting requirements based on both the GRI and ISSB standards, encompassing disclosures on…",
-        "url": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/?utm_source=rss utm_medium=rss utm_campaign=gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements",
-        "publishedAt": "2026-12-15T14:17:00.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Writing2-1.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "ESG Reporting",
-          "feed": "https://www.esgtoday.com/feed/"
         },
         "region": "world"
       },
@@ -1389,7 +1245,7 @@
         "accent": "#86efac",
         "title": "COP30: Singapore, Gold Standard And Verra Unveil Global Carbon Credit Protocol For Article 6.2 - Carbon Herald",
         "excerpt": "COP30: Singapore, Gold Standard And Verra Unveil Global Carbon Credit Protocol For Article 6.2 Carbon Herald",
-        "url": "https://carbonherald.com/cop30-singapore-gold-standard-and-verra-unveil-global-carbon-credit-protocol-for-article-6-2/",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUZLaHJ4OG45R1BqWFk0SjBnRTFaRlMxQkNKdDZ3UjBBamxzdUJPSUxmVC1CU3VwZmZpY0c5cVRUaWQ5eVdDNUF3MkdIb3QwSEo0SUpEMUVlQWdTV0tPalY4NVhhcFIxYVgxb1BrSG9XQ3NBSnNBZ1g5SWtNOEhIeHhONktEZHY5SEVBQTROYnoyb0NIX3FvUlZWMWxRNUIzaWJEbFN2OWRncVJKQjRReUlIUFZ1VEotdmc?oc=5",
         "publishedAt": "2025-11-12T08:00:00.000Z",
         "image": null,
         "country": null,
@@ -1398,8 +1254,7 @@
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUZLaHJ4OG45R1BqWFk0SjBnRTFaRlMxQkNKdDZ3UjBBamxzdUJPSUxmVC1CU3VwZmZpY0c5cVRUaWQ5eVdDNUF3MkdIb3QwSEo0SUpEMUVlQWdTV0tPalY4NVhhcFIxYVgxb1BrSG9XQ3NBSnNBZ1g5SWtNOEhIeHhONktEZHY5SEVBQTROYnoyb0NIX3FvUlZWMWxRNUIzaWJEbFN2OWRncVJKQjRReUlIUFZ1VEotdmc?oc=5"
+          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en"
         },
         "region": "world"
       },
@@ -1459,25 +1314,111 @@
         "tag": "CARBON MARKET",
         "accent": "#a78bfa",
         "title": "The Lifecycle of a Voluntary Carbon Credit - Morrison Foerster",
-        "excerpt": "The Lifecycle of a Voluntary Carbon Credit The burgeoning voluntary carbon credit (“ VCC ”) market presents a clear opportunity for tackling carbon emissions by allowing individuals, countries, and corporates to purchase credits to offset their own emissions and thus support projects that are reducing the overall carbon footprint on our planet. Growing volumes of VCCs are being purchased by the private sector, where the spotlight on corporate social responsibility and industry leadership has increased the commitment to environmental issues. It has been…",
-        "url": "https://www.mofo.com/resources/insights/220826-lifecycle-of-a-voluntary-carbon-credit",
+        "excerpt": "The Lifecycle of a Voluntary Carbon Credit Morrison Foerster",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5",
         "publishedAt": "2022-08-26T07:00:00.000Z",
-        "image": "https://images.contentstack.io/v3/assets/blt5775cc69c999c255/blt9aee27259f4bbab9/6297b0ce36712c4150de0067/mofo_share_image.jpg",
+        "image": null,
         "country": null,
         "methodology": null,
         "registryId": null,
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5",
-          "imageSource": "publisher"
+          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en"
         },
         "region": "world"
       }
     ]
   },
   "articles": [
+    {
+      "id": "esg-today-octopus-expands-u-s-clean-energy-footpri-2026-12-17",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms",
+      "excerpt": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in California and Illinois, adding 250 MW of renewable energy capacity to its footprint in the United States. The announcement comes 2 years after the company entered the U.S. clean energy market with the acquisition of 100 MW of solar farms in Ohio and Pennsylvania, and follows recent legislation passed by the U.S. Congress recently passed legislation set to speed up permitting of renewables projects. The new investments include a 67 MW California…",
+      "url": "https://www.esgtoday.com/octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms/?utm_source=rss utm_medium=rss utm_campaign=octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms",
+      "publishedAt": "2026-12-17T13:23:38.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Octopus-Energy5.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Companies",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-alcazar-energy-raises-365-million-for-ne-2026-12-17",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund",
+      "excerpt": "Renewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million (USD$365 million) at the first close of its third renewable energy fund, Alcazar Energy Partners III (AEP-III). Alcazar also announced additional conditional commitments of €82 million from existing investors, which would bring the fund halfway to its €850 million fundraising target. Founded in 2014, Alcazar Energy Partners is an independent infrastructure fund manager focused on investing in and developing utility-scale renewable energy…",
+      "url": "https://www.esgtoday.com/alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund/?utm_source=rss utm_medium=rss utm_campaign=alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund",
+      "publishedAt": "2026-12-17T12:00:05.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Alcazar-Energy.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Energy Transition",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-how-tariffs-inflate-the-carbon-emissions-2026-12-17",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "How Tariffs Inflate the Carbon Emissions that Companies Report",
+      "excerpt": "On November 25, Washington proposed new Section 301 tariffs that would lift the average US effective tariff rate from 11.2% to 13.9%, according to Yale’s Budget Lab . But do businesses relying on international supply chains fully understand how this is affecting them? Their immediate concern is the rising cost of importing goods and the pressure this puts on margins, but what they don’t realize is that tariffs are inflating their Scope 3 emissions in plain sight. Tariffs change the reported number. They leave the physical emissions untouched. As…",
+      "url": "https://www.esgtoday.com/how-tariffs-inflate-the-carbon-emissions-that-companies-report/?utm_source=rss utm_medium=rss utm_campaign=how-tariffs-inflate-the-carbon-emissions-that-companies-report",
+      "publishedAt": "2026-12-17T10:54:16.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Sweep-Delacour.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "ESG Tools, Services",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-australia-to-invest-a-1-billion-in-clean-2026-12-17",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Australia to Invest A$1 Billion in Clean Fuel Sector to Decarbonize Hard-to-Electrify Industries",
+      "excerpt": "The Australian Renewable Energy Agency (ARENA) announced the launch of its new Cleaner Fuel Program, and new initiative earmarking more A$1.05 billion (USD$674 million) to back projects that will produce low carbon liquid fuels (LCLF), with a particular focus on sustainable aviation fuel and renewable diesel. According to ARENA, in addition to supporting the development of a local cleaner fuels industry to reduce Australia’s current reliance on imports for most of its liquid fuels, the new initiative will also enable hard-to-electrify sectors to start…",
+      "url": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/?utm_source=rss utm_medium=rss utm_campaign=australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries",
+      "publishedAt": "2026-12-17T10:14:15.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Australia-ARENA.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Energy Transition",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
     {
       "id": "carbon-brief-climate-change-will-drive-catastrophic-m-2026-12-16",
       "source": "carbon-brief",
@@ -1701,28 +1642,6 @@
       "region": "world"
     },
     {
-      "id": "esg-today-eu-commission-launches-circular-economy--2026-12-16",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "EU Commission Launches Circular Economy Act",
-      "excerpt": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA), with the adoption of a series of proposals aimed at significantly boosting the circularity of resources across the European economy to improve competitiveness, reduce reliance on imports for key strategic materials, and support the EU’s sustainability goals. Key objectives of the proposal highlighted by the Commission include harmonizing and simplifying rules and removing barriers to the functioning of the single market for circular products, strengthening…",
-      "url": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/?utm_source=rss utm_medium=rss utm_campaign=eu-commission-launches-circular-economy-act",
-      "publishedAt": "2026-12-16T10:43:26.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EU-Circular-economy.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Environment",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
       "id": "carbon-brief-q-a-why-china-is-joining-corsia-and-what-2026-12-15",
       "source": "carbon-brief",
       "sourceName": "Carbon Brief",
@@ -1785,72 +1704,6 @@
       "meta": {
         "category": null,
         "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-measured-not-modeled-why-data-center-sus-2026-12-15",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Measured, Not Modeled: Why Data Center Sustainability Needs Continuous Emissions Data",
-      "excerpt": "The rapid growth of artificial intelligence (AI) is forcing data centers to rethink not only how they secure power, but also how they account for their environmental impact. Data centers could account for nearly 12% of total U.S. electricity consumption by 2030, according to the latest national data center energy report . With grid connections taking years in many markets, developers and hyperscale operators are increasingly turning to on-site power generation, typically gas-fired turbines or reciprocating engines, to bring capacity online faster. This…",
-      "url": "https://www.esgtoday.com/measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data/?utm_source=rss utm_medium=rss utm_campaign=measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data",
-      "publishedAt": "2026-12-15T15:56:44.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Thermo-Fisher-Mullen.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Environment",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-ionkraft-raises-9-million-to-make-plasti-2026-12-15",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "IonKraft Raises €9 Million to Make Plastic Packaging Easier to Recycle",
-      "excerpt": "Sustainable packaging technology developer Ionkraft announced today that it has raised €9 million (USD$9.6 million) in a Series A financing round, aimed at scaling its coating technology designed to make all plastic packaging recyclable. Founded in 2021 by Dr. Montgomery Jaritz and Benedikt Heuer as a spin-off from the Institute for Plastics Processing at RWTH Aachen University, Germany-based IonKraft develops plasma-based barrier coatings as an alternative to conventional multilayer packaging and fluorination, without compromising product protection.…",
-      "url": "https://www.esgtoday.com/ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle/?utm_source=rss utm_medium=rss utm_campaign=ionkraft-raises-e9-million-to-make-plastic-packaging-easier-to-recycle",
-      "publishedAt": "2026-12-15T14:57:39.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/IonKraft.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Environment",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-gri-calls-for-closer-alignment-of-gri-an-2026-12-15",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
-      "excerpt": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board (ISSB) to more closely align its proposed nature-related corporate reporting requirements with the GRI’s existing standards, in order to help reduce reporting burdens and improve consistency. In its response to the ISSB’s consultation on its proposed Practice Statement, the GRI also called on jurisdictions to develop mandatory nature-related reporting requirements based on both the GRI and ISSB standards, encompassing disclosures on…",
-      "url": "https://www.esgtoday.com/gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements/?utm_source=rss utm_medium=rss utm_campaign=gri-calls-for-closer-alignment-of-gri-and-issb-nature-related-reporting-requirements",
-      "publishedAt": "2026-12-15T14:17:00.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Writing2-1.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "ESG Reporting",
-        "feed": "https://www.esgtoday.com/feed/"
       },
       "region": "world"
     },
@@ -2333,10 +2186,32 @@
       "tag": "INDIA",
       "accent": "#fbbf24",
       "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
-      "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
-      "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
+      "excerpt": "India’s carbon market must not turn marginal farmers into greenwashing suppliers Ideas for India",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
       "publishedAt": "2026-11-19T08:00:00.000Z",
-      "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
+      "image": null,
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-india-india-s-carbon-market-is-going-live-its--2026-11-19",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "India’s carbon market is going live; its financial system can’t see it - Carbon Copy",
+      "excerpt": "Gaps in accounting, corporate disclosures and regulation could leave lenders and investors unable to assess the financial risks and opportunities the market creates India’s carbon market is about to involve real money. Carbon credit certificates (CCCs) under the Carbon Credit Trading Scheme are expected to begin trading on the power exchanges shortly. Some 490 industrial units now carry binding emission-intensity targets , and draft targets for 255 steel plants are in the pipeline . Abroad, India has signed Article 6 agreements with Japan and South…",
+      "url": "https://carboncopy.info/india-s-carbon-market-is-going-live-its-financial-system-can-t-see-it",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "image": "https://cms.carboncopy.info/assets/1de354bc-e26d-45db-b49b-20f5d86c6499",
       "country": "India",
       "methodology": null,
       "registryId": null,
@@ -2344,7 +2219,7 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa003YzJHVTlfN00wN3NmbXYxdlFWYVZLQThWQ1FoZnJjZWthZkN3V1NscElwdXc1OWNFTG12VGdZZFpPeEY0dUVKamFSNjYta3hPVkpfTzFkM2xuMWc1bHZhOTA0eHdxeXNmaVl4MVlyN2IyazVGZDJfRUVEektaNHhIUW9DZjVLUFdYbmRXaUdWTm5RTEVLZQ?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2492,30 +2367,6 @@
       "region": "india"
     },
     {
-      "id": "google-h2-towards-sustainable-growth-how-india-s-g-2026-09-17",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Towards Sustainable Growth: How India’s Green Energy Incentives Are Reshaping The Regulatory And Investment Landscape - Legal 500",
-      "excerpt": "India s renewable energy framework combines ambitious climate targets with an evolving regulatory architecture spanning green hydrogen missions, carbon trading…",
-      "url": "https://www.legal500.com/intelligence/india/energy-and-natural-resources/towards-sustainable-growth-how-indias-green-energy-incentives-are-reshaping-the-regulatory-and-investment-landscape",
-      "publishedAt": "2026-09-17T06:48:55.000Z",
-      "image": "https://www.legal500.com/assets/dynamic/2a54f469863cf85968c965949f7daf401ba7fc401194ae0f3749f2114340efad/2-mco-logo-page-0001.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOHkyRVpzekJVSTM0TkxsRzBCa05RNHJwWmQycnZuZ25pMzNDTUNLaGlKQTlGck8takdlM0FOMHc4RzJnSVZWYUVJS19McGVnYlFGRU1JN1RUZnNQWWVSdW5fYkNnQW13UXVsNGxMeWpOS1BrM2VCVDVuMUc4MEw5TEQxTTNFMEY5Z1F4MVY3ODNkRG1yVmVBMWdRTmNJUVZiOFBMSUM1MF9ldzEzWUlKYnl4VUJTZ2prYzlxWVhlYU9venVvaC1SZEFwSjllMmtUSTFNc2lmS210NW9ETTA3TndlZ25Tbk4xYXlqbDM5ZDdZZmQySVN4WkF4Sl9OemJoUEVSbUhDWnNybzlhQS1GWWNadnZrZWM?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-india-brics-backs-carbon-market-cooperation-wh-2026-09-12",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2612,101 +2463,6 @@
       "region": "india"
     },
     {
-      "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
-      "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
-      "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
-      "publishedAt": "2026-07-29T07:00:00.000Z",
-      "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "India's green hydrogen plans gain pace, but demand and costs pose hurdles - Business Standard",
-      "excerpt": "India's green hydrogen plans gain pace, but demand and costs pose hurdles Business Standard",
-      "url": "https://www.business-standard.com/industry/news/india-s-green-hydrogen-plans-gain-pace-but-demand-and-costs-pose-hurdles-126072801706_1.html",
-      "publishedAt": "2026-07-28T07:00:00.000Z",
-      "image": null,
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-design-without-discipline-the-role-of-in-2026-07-13",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Design Without Discipline: The Role of Incentives and Enforcement in India’s Carbon Market - orfonline.org",
-      "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
-      "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
-      "publishedAt": "2026-07-13T07:00:00.000Z",
-      "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXRrblpRS2dCRnN1bW1IWGNaS2RyZWttRWJLelIwSXhjOFBRRlBNY1hmaVZ6dUZEUWI1U0NWTDIxd3p0OURjal93STktbUF0X3BRWmxwZ1l6VUpldllzYWh6bmFsZWtPaVozUU1vbjFnMkM1d2VkUVNWMHN2b1IwNnQ5NjFPZVNGaXVBREF4Vk9fOVVRYzNyTU03OUFtNll5XzVJLWpjRXdKNVNlbW40amlWaWdnaTk4WlVyTktNaUQ0UQ?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition - Renewable Watch",
-      "excerpt": "Spotlight Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition Advertisment by Renewable Watch by Renewable Watch 11 Jun 2026 14:43 IST Link copied! Copy failed! By Nidhi Dua Green hydrogen is emerging as a key pillar of India s transition towards a low-carbon economy, with the country increasingly focusing on building a domestic production and manufacturing ecosystem. Backed by India s rapidly expanding renewable energy capacity, the sector is witnessing growing momentum with developments across the entire value chain.…",
-      "url": "https://renewablewatch.in/2026/06/11/gaining-momentum-green-hydrogen-emerges-as-a-key-pillar-of-indias-energy-transition/",
-      "publishedAt": "2026-06-11T07:00:00.000Z",
-      "image": "https://img-cdn.publive.online/fit-in/1200x675/renewable-watch/media/media_files/wp-content/uploads/2026/06/36.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-carbon-verra-gains-icvcm-approval-for-renewable-2026-05-12",
       "source": "google-carbon",
       "sourceName": "Carbon Markets",
@@ -2755,29 +2511,6 @@
       "region": "world"
     },
     {
-      "id": "google-h2-india-s-green-hydrogen-ambition-millenni-2026-01-21",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "India’s Green Hydrogen Ambition - MillenniumPost",
-      "excerpt": "India’s Green Hydrogen Ambition MillenniumPost",
-      "url": "https://www.millenniumpost.in/opinion/indias-green-hydrogen-ambition-645091",
-      "publishedAt": "2026-01-21T08:00:00.000Z",
-      "image": null,
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSU9yeGs5UE1SYWx5VmtMQnphb2ZqcGlNRFl1elVhbWJfbWdIRG9oNy1oUHpmVnpzNEV1RVk3MWpwT3NqeFdmcEZvRkxPSFltYnV2S0w0Ukt1bGNtQTJjU0U4RzBrSkk4dDgxWVZFVWhkRG8zcjQtYXZwdTRZcEtCN9IBhgFBVV95cUxPQU5RcGpkOGF3Z2pVX3RuN1hldHh4TnR1WF9HVUFNWlp0aHNMdFJ2d1BDcU9kTDFVaXRKbVBITlZlbk9ieS1haHE0MmV4dmhBM0p2aDZ0RXBFZFZQanc5WnRJbVN6MU1zazR2bk9jd2dCRXpXUTdNWEUzRW54NGhvR3JiZ2gyZw?oc=5"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-carbon-cop30-singapore-gold-standard-and-verra--2025-11-12",
       "source": "google-carbon",
       "sourceName": "Carbon Markets",
@@ -2786,7 +2519,7 @@
       "accent": "#86efac",
       "title": "COP30: Singapore, Gold Standard And Verra Unveil Global Carbon Credit Protocol For Article 6.2 - Carbon Herald",
       "excerpt": "COP30: Singapore, Gold Standard And Verra Unveil Global Carbon Credit Protocol For Article 6.2 Carbon Herald",
-      "url": "https://carbonherald.com/cop30-singapore-gold-standard-and-verra-unveil-global-carbon-credit-protocol-for-article-6-2/",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUZLaHJ4OG45R1BqWFk0SjBnRTFaRlMxQkNKdDZ3UjBBamxzdUJPSUxmVC1CU3VwZmZpY0c5cVRUaWQ5eVdDNUF3MkdIb3QwSEo0SUpEMUVlQWdTV0tPalY4NVhhcFIxYVgxb1BrSG9XQ3NBSnNBZ1g5SWtNOEhIeHhONktEZHY5SEVBQTROYnoyb0NIX3FvUlZWMWxRNUIzaWJEbFN2OWRncVJKQjRReUlIUFZ1VEotdmc?oc=5",
       "publishedAt": "2025-11-12T08:00:00.000Z",
       "image": null,
       "country": null,
@@ -2795,34 +2528,9 @@
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUZLaHJ4OG45R1BqWFk0SjBnRTFaRlMxQkNKdDZ3UjBBamxzdUJPSUxmVC1CU3VwZmZpY0c5cVRUaWQ5eVdDNUF3MkdIb3QwSEo0SUpEMUVlQWdTV0tPalY4NVhhcFIxYVgxb1BrSG9XQ3NBSnNBZ1g5SWtNOEhIeHhONktEZHY5SEVBQTROYnoyb0NIX3FvUlZWMWxRNUIzaWJEbFN2OWRncVJKQjRReUlIUFZ1VEotdmc?oc=5"
+        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en"
       },
       "region": "world"
-    },
-    {
-      "id": "google-h2-india-and-japan-ink-pact-to-launch-clean-2025-09-01",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "India and Japan Ink Pact to Launch Clean Hydrogen–Ammonia Corridor with 2030 Targets - Fuel Cells Works",
-      "excerpt": "| svg]:max-w-[theme(spacing.8)] transition-transform-colors-opacity motion-reduce:transition-none data-[hover=true]:opacity-hover hidden md:flex bg-primary rounded font-medium text-white\" type=\"button\" aria-label=\"Login\">Login Hydrogen EV Investors Research Knowledge Contact Clean Hydrogen India and Japan Ink Pact to Launch Clean Hydrogen–Ammonia Corridor with 2030 Targets",
-      "url": "https://fuelcellsworks.com/2025/09/01/clean-hydrogen/india-and-japan-ink-pact-to-launch-clean-hydrogen-ammonia-corridor-with-2030-targets",
-      "publishedAt": "2025-09-01T07:00:00.000Z",
-      "image": "https://s3.ai.fuelcellsworks.com/india-and-japan-ink-pact-to-launch-clean-hydrogen-ammonia-corridor-with-2030-targets-2025-09-01T09%3A10%3A14-05%3A00-image.webp",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUpOMlZEWEF4QnRoOEstdUQxa1c1cEFLMFBpSk1sbHhZOU1RODlLUm1uYlUzTEJBUVZTZHlfNVU1bmlUYXJuakZaWmtJRG85a3pvUGFRNHhwVElWaVJSVGF4YWJiQ2VkSVhZWW1MNHo5S0N1Z2haaEhxU3EtZHc0RDNoTjRoai1hQ2VLMlZ6Y0pqS0tzTnEwWU45ZUZYSUJUNkUyVVFqdWdaNXhlOEJ0cGR1Y0xKNzNGT2tabUpEUEJqbVZHaDJDVkp1NEhTTHFIbndB?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
     },
     {
       "id": "google-carbon-beyond-price-rethinking-carbon-credit-va-2024-11-27",
@@ -2880,19 +2588,17 @@
       "tag": "CARBON MARKET",
       "accent": "#a78bfa",
       "title": "The Lifecycle of a Voluntary Carbon Credit - Morrison Foerster",
-      "excerpt": "The Lifecycle of a Voluntary Carbon Credit The burgeoning voluntary carbon credit (“ VCC ”) market presents a clear opportunity for tackling carbon emissions by allowing individuals, countries, and corporates to purchase credits to offset their own emissions and thus support projects that are reducing the overall carbon footprint on our planet. Growing volumes of VCCs are being purchased by the private sector, where the spotlight on corporate social responsibility and industry leadership has increased the commitment to environmental issues. It has been…",
-      "url": "https://www.mofo.com/resources/insights/220826-lifecycle-of-a-voluntary-carbon-credit",
+      "excerpt": "The Lifecycle of a Voluntary Carbon Credit Morrison Foerster",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5",
       "publishedAt": "2022-08-26T07:00:00.000Z",
-      "image": "https://images.contentstack.io/v3/assets/blt5775cc69c999c255/blt9aee27259f4bbab9/6297b0ce36712c4150de0067/mofo_share_image.jpg",
+      "image": null,
       "country": null,
       "methodology": null,
       "registryId": null,
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5",
-        "imageSource": "publisher"
+        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en"
       },
       "region": "world"
     }
