@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-17T18:11:52.711Z",
+  "fetchedAt": "2026-12-17T22:38:52.501Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -47,8 +47,8 @@
     "total": 62,
     "india": 17,
     "world": 45,
-    "withImages": 57,
-    "avgExcerptLength": 437,
+    "withImages": 58,
+    "avgExcerptLength": 445,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -324,17 +324,43 @@
         "tag": "INDIA",
         "accent": "#fbbf24",
         "title": "India's Carbon Credit Programmes Must Be Designed for Smallholder Farmers - The Policy Edge",
-        "excerpt": "India's Carbon Credit Programmes Must Be Designed for Smallholder Farmers The Policy Edge",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllBSkVCQ0QyS3VlaTU0ZDA1TDJlZW1DUm8tUldya2R5emw2YUpHLUVzWHI0QmM5cXc5Ri1PVHJwWW1xUnVxV1c0aFFpZzFJb1VTQTlLczZTcFlrNURmUXhYTy1yTkc1T2JNSlQ3aFgzNnYtZjBVWFFUdEpPTVRsb3ROMFBfZlJXTmlLNDcwNlZ0dUVnV0lDV3NxTm82dmE0dXc?oc=5",
+        "excerpt": "New evidence from Bihar shows how programme design shapes the scalability of voluntary carbon credit programmes across India s smallholder agriculture Banda Sainath is a Scientist (Agricultural Economics) at ICAR Research Complex for Eastern Region , Patna. SDG 13: Climate Action | SDG 2: Zero Hunger Ministry of Environment, Forest and Climate Change MoEFCC | Ministry of Agriculture and Farmers Welfare MoAFW Listen to the article Current time 00 / 00 00 / 00 The discussion in this article is based on the author’s research published in Journal of…",
+        "url": "https://www.policyedge.in/p/indias-carbon-credit-programmes-must-be-designed-for-smallholder-farmers",
         "publishedAt": "2026-08-18T07:00:00.000Z",
-        "image": null,
+        "image": "https://my-strapi-buckets.s3.eu-north-1.amazonaws.com/uploads/India_s_Carbon_Credit_Programmes_Must_Be_Designed_for_Smallholder_Farmers_0f454323e9.png",
         "country": "India",
         "methodology": null,
         "registryId": null,
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllBSkVCQ0QyS3VlaTU0ZDA1TDJlZW1DUm8tUldya2R5emw2YUpHLUVzWHI0QmM5cXc5Ri1PVHJwWW1xUnVxV1c0aFFpZzFJb1VTQTlLczZTcFlrNURmUXhYTy1yTkc1T2JNSlQ3aFgzNnYtZjBVWFFUdEpPTVRsb3ROMFBfZlJXTmlLNDcwNlZ0dUVnV0lDV3NxTm82dmE0dXc?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
+        "source": "google-h2",
+        "sourceName": "Green Hydrogen",
+        "type": "esg",
+        "tag": "GREEN HYDROGEN",
+        "accent": "#5eead4",
+        "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
+        "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
+        "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
+        "publishedAt": "2026-07-29T07:00:00.000Z",
+        "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
+          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -347,7 +373,7 @@
         "accent": "#5eead4",
         "title": "India's green hydrogen plans gain pace, but demand and costs pose hurdles - Business Standard",
         "excerpt": "India's green hydrogen plans gain pace, but demand and costs pose hurdles Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5",
+        "url": "https://www.business-standard.com/industry/news/india-s-green-hydrogen-plans-gain-pace-but-demand-and-costs-pose-hurdles-126072801706_1.html",
         "publishedAt": "2026-07-28T07:00:00.000Z",
         "image": null,
         "country": "India",
@@ -356,31 +382,8 @@
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition - Renewable Watch",
-        "excerpt": "Spotlight Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition Advertisment by Renewable Watch by Renewable Watch 11 Jun 2026 14:43 IST Link copied! Copy failed! By Nidhi Dua Green hydrogen is emerging as a key pillar of India s transition towards a low-carbon economy, with the country increasingly focusing on building a domestic production and manufacturing ecosystem. Backed by India s rapidly expanding renewable energy capacity, the sector is witnessing growing momentum with developments across the entire value chain.…",
-        "url": "https://renewablewatch.in/2026/06/11/gaining-momentum-green-hydrogen-emerges-as-a-key-pillar-of-indias-energy-transition/",
-        "publishedAt": "2026-06-11T07:00:00.000Z",
-        "image": "https://img-cdn.publive.online/fit-in/1200x675/renewable-watch/media/media_files/wp-content/uploads/2026/06/36.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
           "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
-          "imageSource": "publisher"
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
         },
         "region": "india"
       },
@@ -457,6 +460,51 @@
       }
     ],
     "world": [
+      {
+        "id": "verra-december-2026-newsletter-2026-12-17",
+        "source": "verra",
+        "sourceName": "Verra",
+        "type": "announcement",
+        "tag": "VERRA",
+        "accent": "#86efac",
+        "title": "December 2026 Newsletter",
+        "excerpt": "The year s end invites us to look back and reflect. In this last newsletter of 2026, we want to share several new thought pieces from our Verra Views series that consider broader trends in the carbon and other environmental markets: Beyond that, we have a few updates on methodologies in the Verified Carbon Standard (VCS) Program: Did you know you can support the development and updates of methodologies and modules like VM0045 and VMD0055? To learn more, see the “Support Us section below. As 2026 draws to a close, we are also looking forward to the next…",
+        "url": "https://verra.org/december-2026-newsletter/",
+        "publishedAt": "2026-12-17T21:58:11.000Z",
+        "image": "https://verra.org/wp-content/uploads/2024/10/Katingan-Peatland-Restoration-and-Conservation-Project-1477-Katingan-Mentaya-Project-Central-Kalimantan-Indonesia-Working-in-field-with-equipment-scaled.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Announcements",
+          "feed": "https://verra.org/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "verra-consultation-revision-to-arr-methodology-2026-12-17",
+        "source": "verra",
+        "sourceName": "Verra",
+        "type": "announcement",
+        "tag": "VERRA",
+        "accent": "#86efac",
+        "title": "Consultation: Revision to ARR Methodology (VM0047)",
+        "excerpt": "Verra is launching a public consultation on a minor revision (methodology development ID #M0431) to VM0047 Afforestation, Reforestation, and Revegetation, v1.1 and VMD0054 Estimating Leakage from the Displacement of Agricultural Activities, v1.1 in the Verified Carbon Standard (VCS) Program . The revised methodology and module would both be published as v1.2. The consultation will run from December 17, 2026, through January 29, 2027 . VM0047 quantifies carbon removals from activities that establish, increase, or restore vegetative cover in non-forest…",
+        "url": "https://verra.org/consultation-revision-to-arr-methodology-vm0047/",
+        "publishedAt": "2026-12-17T20:33:16.000Z",
+        "image": "https://verra.org/wp-content/uploads/2026/12/pexels-armando-avelar-2150951494-32209937-scaled-e1797520017422.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Announcements",
+          "feed": "https://verra.org/feed/",
+          "imageSource": "publisher"
+        },
+        "region": "world"
+      },
       {
         "id": "carbon-brief-q-a-what-andy-burnham-s-uk-10-year-plan--2026-12-17",
         "source": "carbon-brief",
@@ -1236,52 +1284,6 @@
         "region": "world"
       },
       {
-        "id": "verra-consultation-new-improved-forest-managem-2026-11-19",
-        "source": "verra",
-        "sourceName": "Verra",
-        "type": "announcement",
-        "tag": "VERRA",
-        "accent": "#86efac",
-        "title": "Consultation: New Improved Forest Management Leakage Tool",
-        "excerpt": "Verra has opened a public consultation on a new tool for estimating carbon leakage from improved forest management (IFM) methodologies in the Verified Carbon Standard (VCS) Program . The draft Tool for Estimating Carbon Leakage from IFM (methodology development ID #M0404) is intended for use under certain IFM methodologies. The consultation runs from November 19 through December 21, 2026 . The proposed tool provides a globally applicable approach to estimating carbon leakage when improved forest management activities reduce timber harvesting within a…",
-        "url": "https://verra.org/consultation-new-improved-forest-management-leakage-tool/",
-        "publishedAt": "2026-11-19T19:22:21.000Z",
-        "image": "https://verra.org/wp-content/uploads/2026/11/leonhard_niederwimmer-trees-8062673-scaled-e1795109169303.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Announcements",
-          "feed": "https://verra.org/feed/",
-          "imageSource": "publisher"
-        },
-        "region": "world"
-      },
-      {
-        "id": "verra-consultation-long-term-average-tool-for--2026-11-18",
-        "source": "verra",
-        "sourceName": "Verra",
-        "type": "announcement",
-        "tag": "VERRA",
-        "accent": "#86efac",
-        "title": "Consultation: Long-Term Average Tool for ARR and IFM Projects",
-        "excerpt": "Verra has opened a consultation on the draft Long-term Average Tool (methodology development ID #M0405) for certain forest carbon methodologies in the Verified Carbon Standard (VCS) Program . The consultation will run from November 18 through December 18, 2026 . The tool is intended for use by projects that use an afforestation, reforestation, and revegetation (ARR) or improved forest management (IFM) methodology and that include harvesting. The long-term average (LTA) is a calculation that estimates the average carbon storage at the end of the…",
-        "url": "https://verra.org/consultation-on-long-term-average-tool-for-arr-and-ifm-projects/",
-        "publishedAt": "2026-11-18T17:30:37.000Z",
-        "image": "https://verra.org/wp-content/uploads/imported/news/jeremy-bezanger-tropical-forest-unsplash-cropped-scaled-jpg.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Announcements",
-          "feed": "https://verra.org/feed/",
-          "imageSource": "publisher"
-        },
-        "region": "world"
-      },
-      {
         "id": "google-carbon-verra-wins-icvcm-approval-for-vcs-versio-2026-09-03",
         "source": "google-carbon",
         "sourceName": "Carbon Markets",
@@ -1475,6 +1477,51 @@
     ]
   },
   "articles": [
+    {
+      "id": "verra-december-2026-newsletter-2026-12-17",
+      "source": "verra",
+      "sourceName": "Verra",
+      "type": "announcement",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "December 2026 Newsletter",
+      "excerpt": "The year s end invites us to look back and reflect. In this last newsletter of 2026, we want to share several new thought pieces from our Verra Views series that consider broader trends in the carbon and other environmental markets: Beyond that, we have a few updates on methodologies in the Verified Carbon Standard (VCS) Program: Did you know you can support the development and updates of methodologies and modules like VM0045 and VMD0055? To learn more, see the “Support Us section below. As 2026 draws to a close, we are also looking forward to the next…",
+      "url": "https://verra.org/december-2026-newsletter/",
+      "publishedAt": "2026-12-17T21:58:11.000Z",
+      "image": "https://verra.org/wp-content/uploads/2024/10/Katingan-Peatland-Restoration-and-Conservation-Project-1477-Katingan-Mentaya-Project-Central-Kalimantan-Indonesia-Working-in-field-with-equipment-scaled.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Announcements",
+        "feed": "https://verra.org/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "verra-consultation-revision-to-arr-methodology-2026-12-17",
+      "source": "verra",
+      "sourceName": "Verra",
+      "type": "announcement",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "Consultation: Revision to ARR Methodology (VM0047)",
+      "excerpt": "Verra is launching a public consultation on a minor revision (methodology development ID #M0431) to VM0047 Afforestation, Reforestation, and Revegetation, v1.1 and VMD0054 Estimating Leakage from the Displacement of Agricultural Activities, v1.1 in the Verified Carbon Standard (VCS) Program . The revised methodology and module would both be published as v1.2. The consultation will run from December 17, 2026, through January 29, 2027 . VM0047 quantifies carbon removals from activities that establish, increase, or restore vegetative cover in non-forest…",
+      "url": "https://verra.org/consultation-revision-to-arr-methodology-vm0047/",
+      "publishedAt": "2026-12-17T20:33:16.000Z",
+      "image": "https://verra.org/wp-content/uploads/2026/12/pexels-armando-avelar-2150951494-32209937-scaled-e1797520017422.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Announcements",
+        "feed": "https://verra.org/feed/",
+        "imageSource": "publisher"
+      },
+      "region": "world"
+    },
     {
       "id": "carbon-brief-q-a-what-andy-burnham-s-uk-10-year-plan--2026-12-17",
       "source": "carbon-brief",
@@ -2300,29 +2347,6 @@
       "region": "world"
     },
     {
-      "id": "verra-consultation-new-improved-forest-managem-2026-11-19",
-      "source": "verra",
-      "sourceName": "Verra",
-      "type": "announcement",
-      "tag": "VERRA",
-      "accent": "#86efac",
-      "title": "Consultation: New Improved Forest Management Leakage Tool",
-      "excerpt": "Verra has opened a public consultation on a new tool for estimating carbon leakage from improved forest management (IFM) methodologies in the Verified Carbon Standard (VCS) Program . The draft Tool for Estimating Carbon Leakage from IFM (methodology development ID #M0404) is intended for use under certain IFM methodologies. The consultation runs from November 19 through December 21, 2026 . The proposed tool provides a globally applicable approach to estimating carbon leakage when improved forest management activities reduce timber harvesting within a…",
-      "url": "https://verra.org/consultation-new-improved-forest-management-leakage-tool/",
-      "publishedAt": "2026-11-19T19:22:21.000Z",
-      "image": "https://verra.org/wp-content/uploads/2026/11/leonhard_niederwimmer-trees-8062673-scaled-e1795109169303.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Announcements",
-        "feed": "https://verra.org/feed/",
-        "imageSource": "publisher"
-      },
-      "region": "world"
-    },
-    {
       "id": "google-india-india-s-carbon-market-must-not-turn-marg-2026-11-19",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2345,29 +2369,6 @@
         "imageSource": "publisher"
       },
       "region": "india"
-    },
-    {
-      "id": "verra-consultation-long-term-average-tool-for--2026-11-18",
-      "source": "verra",
-      "sourceName": "Verra",
-      "type": "announcement",
-      "tag": "VERRA",
-      "accent": "#86efac",
-      "title": "Consultation: Long-Term Average Tool for ARR and IFM Projects",
-      "excerpt": "Verra has opened a consultation on the draft Long-term Average Tool (methodology development ID #M0405) for certain forest carbon methodologies in the Verified Carbon Standard (VCS) Program . The consultation will run from November 18 through December 18, 2026 . The tool is intended for use by projects that use an afforestation, reforestation, and revegetation (ARR) or improved forest management (IFM) methodology and that include harvesting. The long-term average (LTA) is a calculation that estimates the average carbon storage at the end of the…",
-      "url": "https://verra.org/consultation-on-long-term-average-tool-for-arr-and-ifm-projects/",
-      "publishedAt": "2026-11-18T17:30:37.000Z",
-      "image": "https://verra.org/wp-content/uploads/imported/news/jeremy-bezanger-tropical-forest-unsplash-cropped-scaled-jpg.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Announcements",
-        "feed": "https://verra.org/feed/",
-        "imageSource": "publisher"
-      },
-      "region": "world"
     },
     {
       "id": "google-india-carbon-markets-and-india-s-green-transit-2026-11-07",
@@ -2616,17 +2617,43 @@
       "tag": "INDIA",
       "accent": "#fbbf24",
       "title": "India's Carbon Credit Programmes Must Be Designed for Smallholder Farmers - The Policy Edge",
-      "excerpt": "India's Carbon Credit Programmes Must Be Designed for Smallholder Farmers The Policy Edge",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllBSkVCQ0QyS3VlaTU0ZDA1TDJlZW1DUm8tUldya2R5emw2YUpHLUVzWHI0QmM5cXc5Ri1PVHJwWW1xUnVxV1c0aFFpZzFJb1VTQTlLczZTcFlrNURmUXhYTy1yTkc1T2JNSlQ3aFgzNnYtZjBVWFFUdEpPTVRsb3ROMFBfZlJXTmlLNDcwNlZ0dUVnV0lDV3NxTm82dmE0dXc?oc=5",
+      "excerpt": "New evidence from Bihar shows how programme design shapes the scalability of voluntary carbon credit programmes across India s smallholder agriculture Banda Sainath is a Scientist (Agricultural Economics) at ICAR Research Complex for Eastern Region , Patna. SDG 13: Climate Action | SDG 2: Zero Hunger Ministry of Environment, Forest and Climate Change MoEFCC | Ministry of Agriculture and Farmers Welfare MoAFW Listen to the article Current time 00 / 00 00 / 00 The discussion in this article is based on the author’s research published in Journal of…",
+      "url": "https://www.policyedge.in/p/indias-carbon-credit-programmes-must-be-designed-for-smallholder-farmers",
       "publishedAt": "2026-08-18T07:00:00.000Z",
-      "image": null,
+      "image": "https://my-strapi-buckets.s3.eu-north-1.amazonaws.com/uploads/India_s_Carbon_Credit_Programmes_Must_Be_Designed_for_Smallholder_Farmers_0f454323e9.png",
       "country": "India",
       "methodology": null,
       "registryId": null,
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllBSkVCQ0QyS3VlaTU0ZDA1TDJlZW1DUm8tUldya2R5emw2YUpHLUVzWHI0QmM5cXc5Ri1PVHJwWW1xUnVxV1c0aFFpZzFJb1VTQTlLczZTcFlrNURmUXhYTy1yTkc1T2JNSlQ3aFgzNnYtZjBVWFFUdEpPTVRsb3ROMFBfZlJXTmlLNDcwNlZ0dUVnV0lDV3NxTm82dmE0dXc?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
+      "source": "google-h2",
+      "sourceName": "Green Hydrogen",
+      "type": "esg",
+      "tag": "GREEN HYDROGEN",
+      "accent": "#5eead4",
+      "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
+      "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
+      "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
+      "publishedAt": "2026-07-29T07:00:00.000Z",
+      "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
+        "imageSource": "publisher"
       },
       "region": "india"
     },
@@ -2639,7 +2666,7 @@
       "accent": "#5eead4",
       "title": "India's green hydrogen plans gain pace, but demand and costs pose hurdles - Business Standard",
       "excerpt": "India's green hydrogen plans gain pace, but demand and costs pose hurdles Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5",
+      "url": "https://www.business-standard.com/industry/news/india-s-green-hydrogen-plans-gain-pace-but-demand-and-costs-pose-hurdles-126072801706_1.html",
       "publishedAt": "2026-07-28T07:00:00.000Z",
       "image": null,
       "country": "India",
@@ -2648,31 +2675,8 @@
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition - Renewable Watch",
-      "excerpt": "Spotlight Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition Advertisment by Renewable Watch by Renewable Watch 11 Jun 2026 14:43 IST Link copied! Copy failed! By Nidhi Dua Green hydrogen is emerging as a key pillar of India s transition towards a low-carbon economy, with the country increasingly focusing on building a domestic production and manufacturing ecosystem. Backed by India s rapidly expanding renewable energy capacity, the sector is witnessing growing momentum with developments across the entire value chain.…",
-      "url": "https://renewablewatch.in/2026/06/11/gaining-momentum-green-hydrogen-emerges-as-a-key-pillar-of-indias-energy-transition/",
-      "publishedAt": "2026-06-11T07:00:00.000Z",
-      "image": "https://img-cdn.publive.online/fit-in/1200x675/renewable-watch/media/media_files/wp-content/uploads/2026/06/36.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
         "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
-        "imageSource": "publisher"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
       },
       "region": "india"
     },
