@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-17T22:38:52.501Z",
+  "fetchedAt": "2026-12-18T06:07:02.483Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -47,8 +47,8 @@
     "total": 62,
     "india": 17,
     "world": 45,
-    "withImages": 58,
-    "avgExcerptLength": 445,
+    "withImages": 57,
+    "avgExcerptLength": 446,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -173,6 +173,29 @@
         "region": "india"
       },
       {
+        "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "CLIMATE",
+        "accent": "#34d399",
+        "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
+        "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
+        "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
+        "publishedAt": "2026-11-03T08:00:00.000Z",
+        "image": null,
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -197,17 +220,17 @@
         "region": "india"
       },
       {
-        "id": "google-india-india-eu-deepen-carbon-market-talks-as-c-2026-10-16",
+        "id": "google-india-india-s-carbon-market-enters-the-trading-2026-10-19",
         "source": "google-india",
         "sourceName": "India Climate Policy",
         "type": "esg",
         "tag": "INDIA",
         "accent": "#fbbf24",
-        "title": "India, EU deepen carbon market talks as CBAM concerns move to centre stage - climate.economictimes.indiatimes.com",
-        "excerpt": "India and the European Union have opened a technical dialogue on carbon markets, emissions accounting and CBAM, with senior officials meeting in New Delhi. The discussion highlighted India’s Carbon Credit Trading Scheme, its expanding non-fossil power base and the growing trade implications of carbon pricing for exporters.",
-        "url": "https://climate.economictimes.indiatimes.com/news/climate-policy-regulations/india-eu-deepen-carbon-market-talks-as-cbam-concerns-move-to-centre-stage/134961666",
-        "publishedAt": "2026-10-16T07:00:00.000Z",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-134961666,imgsize-270722,width-1200,height=627,overlay-etclimate,resizemode-75/news/climate-policy-regulations/india-eu-deepen-carbon-market-talks-as-cbam-concerns-move-to-centre-stage.jpg",
+        "title": "India's carbon market enters the trading floor, but questions remain - climate.economictimes.indiatimes.com",
+        "excerpt": "India is preparing to launch carbon credit trading for industrial units, with credits due to be issued this month and trading set to begin between November and January. The scheme, rooted in the Energy Conservation Act and reported by Bar and Bench, could reward cleaner factories and support India’s climate targets, but its success will depend on strict enforcement.",
+        "url": "https://climate.economictimes.indiatimes.com/news/climate-finance-esg/indias-carbon-market-enters-the-trading-floor-but-questions-remain/135029562",
+        "publishedAt": "2026-10-19T07:00:00.000Z",
+        "image": "https://etimg.etb2bimg.com/thumb/msid-135029562,imgsize-129628,width-1200,height=627,overlay-etclimate,resizemode-75/news/climate-finance-esg/indias-carbon-market-enters-the-trading-floor-but-questions-remain.jpg",
         "country": "India",
         "methodology": null,
         "registryId": null,
@@ -215,7 +238,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZXVvWmpnQUt2RDhsamc0dXEtMW51TlNQTWtjQUtVVHo1UjFEck5YQ2NZczc4aEJsWldIWFRPbzJzZkxiMW41YWRIODYzZ2xzVFNIa2VEWDU4WVBQVHpTcGd0TzY3WXdud2k3VkVOclZNVVhFZmxYSmRLbmliNHFpWEh6dGMzbTkxZFFzMFFiLUx3QWFMRFkxZnZ5Szh6VFNBTmZ5OXFrejU3ejBTdG1VdE9MNmdvVWhOWnlMRlNPOW1wcFFPdUNCcEI5WGptQ21HTm85c0Z4dkR5R0FSb1QxRmw2djhuY09aS2t5WjMtOTdQZw?oc=5",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUgtcW9lUkpROEhZYlptTm5GQW9lRlQyZ0IxeTZZNWZEbmk2dGdydUxZalR5NTljWUJxaXQtYWZHRjhmNGhlM0QyQVBIakFMcFRDVWg5TGJheFZjVXc1ajNUNC14a3lXWm1pbFFqdHhRaGFXTTdYOWFwY3FKRmI1TlU4OFFLOWZJVTFGMzBrNEw4SkFnTnZaSnJIZ3NaU0pDY1l3RGtIdTJJSDd1b0JWZy0wRm5XTFFTbUQwMmtqUHpFeFF4VUJ0eDg2YXBuMmgwQXNHMFNfUmxBT0RWS2JV?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -317,54 +340,6 @@
         "region": "india"
       },
       {
-        "id": "google-india-india-s-carbon-credit-programmes-must-be-2026-08-18",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "India's Carbon Credit Programmes Must Be Designed for Smallholder Farmers - The Policy Edge",
-        "excerpt": "New evidence from Bihar shows how programme design shapes the scalability of voluntary carbon credit programmes across India s smallholder agriculture Banda Sainath is a Scientist (Agricultural Economics) at ICAR Research Complex for Eastern Region , Patna. SDG 13: Climate Action | SDG 2: Zero Hunger Ministry of Environment, Forest and Climate Change MoEFCC | Ministry of Agriculture and Farmers Welfare MoAFW Listen to the article Current time 00 / 00 00 / 00 The discussion in this article is based on the author’s research published in Journal of…",
-        "url": "https://www.policyedge.in/p/indias-carbon-credit-programmes-must-be-designed-for-smallholder-farmers",
-        "publishedAt": "2026-08-18T07:00:00.000Z",
-        "image": "https://my-strapi-buckets.s3.eu-north-1.amazonaws.com/uploads/India_s_Carbon_Credit_Programmes_Must_Be_Designed_for_Smallholder_Farmers_0f454323e9.png",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllBSkVCQ0QyS3VlaTU0ZDA1TDJlZW1DUm8tUldya2R5emw2YUpHLUVzWHI0QmM5cXc5Ri1PVHJwWW1xUnVxV1c0aFFpZzFJb1VTQTlLczZTcFlrNURmUXhYTy1yTkc1T2JNSlQ3aFgzNnYtZjBVWFFUdEpPTVRsb3ROMFBfZlJXTmlLNDcwNlZ0dUVnV0lDV3NxTm82dmE0dXc?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
-        "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
-        "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
-        "publishedAt": "2026-07-29T07:00:00.000Z",
-        "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -384,6 +359,30 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
+        "source": "google-h2",
+        "sourceName": "Green Hydrogen",
+        "type": "esg",
+        "tag": "GREEN HYDROGEN",
+        "accent": "#5eead4",
+        "title": "Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition - Renewable Watch",
+        "excerpt": "Spotlight Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition Advertisment by Renewable Watch by Renewable Watch 11 Jun 2026 14:43 IST Link copied! Copy failed! By Nidhi Dua Green hydrogen is emerging as a key pillar of India s transition towards a low-carbon economy, with the country increasingly focusing on building a domestic production and manufacturing ecosystem. Backed by India s rapidly expanding renewable energy capacity, the sector is witnessing growing momentum with developments across the entire value chain.…",
+        "url": "https://renewablewatch.in/2026/06/11/gaining-momentum-green-hydrogen-emerges-as-a-key-pillar-of-indias-energy-transition/",
+        "publishedAt": "2026-06-11T07:00:00.000Z",
+        "image": "https://img-cdn.publive.online/fit-in/1200x675/renewable-watch/media/media_files/wp-content/uploads/2026/06/36.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
+          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -538,7 +537,7 @@
         "excerpt": "The private investment firm will buy sustainable aviation fuel credits worth around 5,000 metric tons of carbon dioxide equivalent in annual emissions reductions to cut its corporate travel footprint.",
         "url": "https://www.esgdive.com/news/bain-capital-inks-saf-deal-with-delta-to-curb-business-travel-emissions/886191/",
         "publishedAt": "2026-12-17T17:25:02.000Z",
-        "image": "https://imgproxy.divecdn.com/bz1LSJsPVca47RLtY_qxrmFQKSyF8JaHwfnN2l1Zygc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Cb3N0b25fTG9nYW5fcmVzaXplZC5qcGc=.webp",
+        "image": "https://imgproxy.divecdn.com/aRrodbXPqpzws_8EEPWqMaKcbBBpqC8kWQJRewPgtZ4/g:nowe:0:283/c:2066:1167/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTkzOTk1MzEwLmpwZw==.webp",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1555,7 +1554,7 @@
       "excerpt": "The private investment firm will buy sustainable aviation fuel credits worth around 5,000 metric tons of carbon dioxide equivalent in annual emissions reductions to cut its corporate travel footprint.",
       "url": "https://www.esgdive.com/news/bain-capital-inks-saf-deal-with-delta-to-curb-business-travel-emissions/886191/",
       "publishedAt": "2026-12-17T17:25:02.000Z",
-      "image": "https://imgproxy.divecdn.com/bz1LSJsPVca47RLtY_qxrmFQKSyF8JaHwfnN2l1Zygc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Cb3N0b25fTG9nYW5fcmVzaXplZC5qcGc=.webp",
+      "image": "https://imgproxy.divecdn.com/aRrodbXPqpzws_8EEPWqMaKcbBBpqC8kWQJRewPgtZ4/g:nowe:0:283/c:2066:1167/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTkzOTk1MzEwLmpwZw==.webp",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2418,6 +2417,29 @@
       "region": "india"
     },
     {
+      "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "CLIMATE",
+      "accent": "#34d399",
+      "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
+      "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
+      "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "image": null,
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2442,17 +2464,17 @@
       "region": "india"
     },
     {
-      "id": "google-india-india-eu-deepen-carbon-market-talks-as-c-2026-10-16",
+      "id": "google-india-india-s-carbon-market-enters-the-trading-2026-10-19",
       "source": "google-india",
       "sourceName": "India Climate Policy",
       "type": "esg",
       "tag": "INDIA",
       "accent": "#fbbf24",
-      "title": "India, EU deepen carbon market talks as CBAM concerns move to centre stage - climate.economictimes.indiatimes.com",
-      "excerpt": "India and the European Union have opened a technical dialogue on carbon markets, emissions accounting and CBAM, with senior officials meeting in New Delhi. The discussion highlighted India’s Carbon Credit Trading Scheme, its expanding non-fossil power base and the growing trade implications of carbon pricing for exporters.",
-      "url": "https://climate.economictimes.indiatimes.com/news/climate-policy-regulations/india-eu-deepen-carbon-market-talks-as-cbam-concerns-move-to-centre-stage/134961666",
-      "publishedAt": "2026-10-16T07:00:00.000Z",
-      "image": "https://etimg.etb2bimg.com/thumb/msid-134961666,imgsize-270722,width-1200,height=627,overlay-etclimate,resizemode-75/news/climate-policy-regulations/india-eu-deepen-carbon-market-talks-as-cbam-concerns-move-to-centre-stage.jpg",
+      "title": "India's carbon market enters the trading floor, but questions remain - climate.economictimes.indiatimes.com",
+      "excerpt": "India is preparing to launch carbon credit trading for industrial units, with credits due to be issued this month and trading set to begin between November and January. The scheme, rooted in the Energy Conservation Act and reported by Bar and Bench, could reward cleaner factories and support India’s climate targets, but its success will depend on strict enforcement.",
+      "url": "https://climate.economictimes.indiatimes.com/news/climate-finance-esg/indias-carbon-market-enters-the-trading-floor-but-questions-remain/135029562",
+      "publishedAt": "2026-10-19T07:00:00.000Z",
+      "image": "https://etimg.etb2bimg.com/thumb/msid-135029562,imgsize-129628,width-1200,height=627,overlay-etclimate,resizemode-75/news/climate-finance-esg/indias-carbon-market-enters-the-trading-floor-but-questions-remain.jpg",
       "country": "India",
       "methodology": null,
       "registryId": null,
@@ -2460,7 +2482,7 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZXVvWmpnQUt2RDhsamc0dXEtMW51TlNQTWtjQUtVVHo1UjFEck5YQ2NZczc4aEJsWldIWFRPbzJzZkxiMW41YWRIODYzZ2xzVFNIa2VEWDU4WVBQVHpTcGd0TzY3WXdud2k3VkVOclZNVVhFZmxYSmRLbmliNHFpWEh6dGMzbTkxZFFzMFFiLUx3QWFMRFkxZnZ5Szh6VFNBTmZ5OXFrejU3ejBTdG1VdE9MNmdvVWhOWnlMRlNPOW1wcFFPdUNCcEI5WGptQ21HTm85c0Z4dkR5R0FSb1QxRmw2djhuY09aS2t5WjMtOTdQZw?oc=5",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUgtcW9lUkpROEhZYlptTm5GQW9lRlQyZ0IxeTZZNWZEbmk2dGdydUxZalR5NTljWUJxaXQtYWZHRjhmNGhlM0QyQVBIakFMcFRDVWg5TGJheFZjVXc1ajNUNC14a3lXWm1pbFFqdHhRaGFXTTdYOWFwY3FKRmI1TlU4OFFLOWZJVTFGMzBrNEw4SkFnTnZaSnJIZ3NaU0pDY1l3RGtIdTJJSDd1b0JWZy0wRm5XTFFTbUQwMmtqUHpFeFF4VUJ0eDg2YXBuMmgwQXNHMFNfUmxBT0RWS2JV?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2610,54 +2632,6 @@
       "region": "world"
     },
     {
-      "id": "google-india-india-s-carbon-credit-programmes-must-be-2026-08-18",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "India's Carbon Credit Programmes Must Be Designed for Smallholder Farmers - The Policy Edge",
-      "excerpt": "New evidence from Bihar shows how programme design shapes the scalability of voluntary carbon credit programmes across India s smallholder agriculture Banda Sainath is a Scientist (Agricultural Economics) at ICAR Research Complex for Eastern Region , Patna. SDG 13: Climate Action | SDG 2: Zero Hunger Ministry of Environment, Forest and Climate Change MoEFCC | Ministry of Agriculture and Farmers Welfare MoAFW Listen to the article Current time 00 / 00 00 / 00 The discussion in this article is based on the author’s research published in Journal of…",
-      "url": "https://www.policyedge.in/p/indias-carbon-credit-programmes-must-be-designed-for-smallholder-farmers",
-      "publishedAt": "2026-08-18T07:00:00.000Z",
-      "image": "https://my-strapi-buckets.s3.eu-north-1.amazonaws.com/uploads/India_s_Carbon_Credit_Programmes_Must_Be_Designed_for_Smallholder_Farmers_0f454323e9.png",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRllBSkVCQ0QyS3VlaTU0ZDA1TDJlZW1DUm8tUldya2R5emw2YUpHLUVzWHI0QmM5cXc5Ri1PVHJwWW1xUnVxV1c0aFFpZzFJb1VTQTlLczZTcFlrNURmUXhYTy1yTkc1T2JNSlQ3aFgzNnYtZjBVWFFUdEpPTVRsb3ROMFBfZlJXTmlLNDcwNlZ0dUVnV0lDV3NxTm82dmE0dXc?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
-      "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
-      "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
-      "publishedAt": "2026-07-29T07:00:00.000Z",
-      "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2677,6 +2651,30 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0Y0SVVQT0RlRzdVcWZSZ0lRUGdIWFg3QU5mNTRfdGhIMURWWE10SnFmUFlGeExHTFhqamdLQ3dGcHNJZkFQb2RidF9ZZDA5MDQyQVVkXzNhRXZsTXdnSEJVdzNQWDhweTZUV3YxVGRCVXg4M2VLQWVOY25FZlhYMXVLNDJKUFEybGxObVcxaFFMczRpNEZJTmpqcHdCbnpTS3Z2SDBqa2ZkQVNvamhqWnNZWVRsRGN4MGx2eUR4ZlNZdHBibUd5Y1A4WVB1bzhtME54TDJXSdIB3AFBVV95cUxPbXhyQTVva1A2anpSN2xzbmFUOVlmYUpnTmlrR2UycnRBV1BfUnlKclBUcnBUZVptOHpPYmZSZDRHeTVHOC10U3JEWHBaQTlhSHg0YnVaMjZIZHJWZ2hJUzliMUx3bE9LZWpWRVVLN21aNndqbTJ5dGV2dXNRSXVDbE1fLUI2WTNEWUlJMlc4Q2ZMN01hRjA0b3MyN0QxaC1uWTRkWUdzMm9JVl9RQURIY3VVcnFDWFZ1UXB0cFFNTlJNR2dNLW9fZzktczE1cWlxTU1kV1VuS3B6d3R5?oc=5"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
+      "source": "google-h2",
+      "sourceName": "Green Hydrogen",
+      "type": "esg",
+      "tag": "GREEN HYDROGEN",
+      "accent": "#5eead4",
+      "title": "Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition - Renewable Watch",
+      "excerpt": "Spotlight Gaining Momentum: Green hydrogen emerges as a key pillar of India’s energy transition Advertisment by Renewable Watch by Renewable Watch 11 Jun 2026 14:43 IST Link copied! Copy failed! By Nidhi Dua Green hydrogen is emerging as a key pillar of India s transition towards a low-carbon economy, with the country increasingly focusing on building a domestic production and manufacturing ecosystem. Backed by India s rapidly expanding renewable energy capacity, the sector is witnessing growing momentum with developments across the entire value chain.…",
+      "url": "https://renewablewatch.in/2026/06/11/gaining-momentum-green-hydrogen-emerges-as-a-key-pillar-of-indias-energy-transition/",
+      "publishedAt": "2026-06-11T07:00:00.000Z",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/renewable-watch/media/media_files/wp-content/uploads/2026/06/36.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
+        "imageSource": "publisher"
       },
       "region": "india"
     },
