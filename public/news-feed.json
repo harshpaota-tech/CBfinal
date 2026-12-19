@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-19T05:52:50.003Z",
+  "fetchedAt": "2026-12-19T13:00:33.653Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -47,8 +47,8 @@
     "total": 62,
     "india": 17,
     "world": 45,
-    "withImages": 58,
-    "avgExcerptLength": 447,
+    "withImages": 57,
+    "avgExcerptLength": 439,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -341,6 +341,30 @@
         "region": "india"
       },
       {
+        "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
+        "source": "google-h2",
+        "sourceName": "Green Hydrogen",
+        "type": "esg",
+        "tag": "GREEN HYDROGEN",
+        "accent": "#5eead4",
+        "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
+        "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
+        "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
+        "publishedAt": "2026-07-29T07:00:00.000Z",
+        "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -433,30 +457,6 @@
           "imageSource": "publisher"
         },
         "region": "india"
-      },
-      {
-        "id": "google-h2-financing-green-hydrogen-in-india-ceew-2024-06-18",
-        "source": "google-h2",
-        "sourceName": "Green Hydrogen",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "Financing Green Hydrogen in India - CEEW",
-        "excerpt": "Suggested Citation: CFLI India and CEEW. 2024. Financing Green Hydrogen in India: Private Sector Considerations to Strengthen India’s Enabling Environment for a Competitive Green Hydrogen Economy. New Delhi: Council on Energy, Environment and Water (CEEW) This report presents actionable private sector considerations for Indian policymakers at both the national and state levels to strengthen the enabling environment for green hydrogen uptake in India while also catalysing investment into the industry. These considerations align with the MNRE's mission…",
-        "url": "https://www.ceew.in/publications/how-can-indian-policymakers-boost-investments-for-domestic-green-hydrogen-financing",
-        "publishedAt": "2024-06-18T07:56:44.000Z",
-        "image": "https://www.ceew.in/sites/default/files/how-can-indian-policymakers-boost-investments-for-domestic-green-hydrogen-financing.png",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRl9DX0pMc092cjI1eUdtOFNfLWpjVGZrbzZpaWt5ZlBRek1ieDFEZmJtQzRWcW1PNXJRVmRVUEZoc1lzZzlpclFiVGhSRjdkRS1KckpPdlh4U2ZmalpzR3dFRHo2VmxpZWdpYWlfdjA2cm9ReVZrcm1EZjNMb0dDZWRLZlpwLUJ3X0IyUG4zbE5vVzRUUkpCQXROZ3JoeWlhNlhVNTAxM0RoeTZ4VnFuOWdtN290dEE?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
       }
     ],
     "world": [
@@ -472,6 +472,28 @@
         "url": "https://www.esgdive.com/news/meta-gets-7-louisiana-gas-plants-approved-for-data-centers/886310/",
         "publishedAt": "2026-12-18T16:28:00.000Z",
         "image": "https://imgproxy.divecdn.com/FaIX_khtWJEYCcmSe0LwyHz3zrg8xtMg0m1aE06BN20/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg3MzYwNjA2LmpwZw==.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-new-york-other-states-sue-trump-administ-2026-12-18",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+        "excerpt": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration s deals with energy companies to cancel such projects.",
+        "url": "https://www.esgdive.com/news/new-york-other-states-sue-trump-admin-over-offshore-wind-buyback/886309/",
+        "publishedAt": "2026-12-18T16:12:41.000Z",
+        "image": "https://imgproxy.divecdn.com/TcM6uhDZ6m_FmNwiMGgqu7kvHyaCa_Lq6x4gH1WnTUc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgyODEwNzc5LmpwZw==.webp",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1012,28 +1034,6 @@
         "region": "world"
       },
       {
-        "id": "esg-dive-funding-shortage-severely-limits-epa-eff-2026-12-14",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Funding shortage severely limits EPA efforts to boost water cybersecurity",
-        "excerpt": "The agency established a grant program but failed to meet most of its obligations, underscoring persistent challenges in the resource-constrained sector.",
-        "url": "https://www.esgdive.com/news/funding-shortage-severely-limits-epa-efforts-to-boost-water-cybersecurity/877226/",
-        "publishedAt": "2026-12-14T17:04:00.000Z",
-        "image": "https://imgproxy.divecdn.com/7rxomGffbQniWYGl2YPsoSRbcklCxLW_JSRQTGg8NNs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUEszRlRLLmpwZw==.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
         "id": "verra-projects-open-for-public-comment-decembe-2026-12-14",
         "source": "verra",
         "sourceName": "Verra",
@@ -1331,30 +1331,6 @@
         "region": "world"
       },
       {
-        "id": "google-carbon-verra-gains-icvcm-approval-for-renewable-2026-05-12",
-        "source": "google-carbon",
-        "sourceName": "Carbon Markets",
-        "type": "esg",
-        "tag": "VERRA",
-        "accent": "#86efac",
-        "title": "Verra Gains ICVCM Approval for Renewable Energy and Mine Methane Credits - ESG News",
-        "excerpt": "Verra has secured approval from the Integrity Council for the Voluntary Carbon Market for two methodologies that meet the Core Carbon Principles, giving buyers another route into credits backed by independent integrity standards. The approved methodologies cover grid-connected renewable energy and coal mine methane abatement. Together, they widen the pool of credits that may qualify for the CCP label, a marker designed to help companies identify carbon credits that meet stronger standards for governance, emissions accounting, and additionality. For…",
-        "url": "https://esgnews.com/verra-gains-icvcm-approval-for-renewable-energy-and-mine-methane-credits/",
-        "publishedAt": "2026-05-12T07:00:00.000Z",
-        "image": "https://esgnews.com/wp-content/uploads/2026/05/Verra-Gains-ICVCM-Approval-for-Renewable-Energy-and-Mine-Methane-Credits.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjhqcWwwN3RjZ0JWTS12WVNYdUZHZjF4RzN4TWI0UmFSWFRwMFRBWGJRUklpdkRBSTJud1FRdkx1ZUtPMGR1TXFpNTR4ekNNajlBLXpnWXZfTGZhY0p2aWhBNDQ0anNhVHZuNHNWbXJVZWxaakhReVM0TDZQcld1V0UyYU5TMnBPTjhtcTJSR3FpSjRxRjdwUQ?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "world"
-      },
-      {
         "id": "google-carbon-how-to-navigate-all-those-certifications-2026-04-20",
         "source": "google-carbon",
         "sourceName": "Carbon Markets",
@@ -1398,6 +1374,29 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUZLaHJ4OG45R1BqWFk0SjBnRTFaRlMxQkNKdDZ3UjBBamxzdUJPSUxmVC1CU3VwZmZpY0c5cVRUaWQ5eVdDNUF3MkdIb3QwSEo0SUpEMUVlQWdTV0tPalY4NVhhcFIxYVgxb1BrSG9XQ3NBSnNBZ1g5SWtNOEhIeHhONktEZHY5SEVBQTROYnoyb0NIX3FvUlZWMWxRNUIzaWJEbFN2OWRncVJKQjRReUlIUFZ1VEotdmc?oc=5"
+        },
+        "region": "world"
+      },
+      {
+        "id": "google-carbon-carbon-markets-are-incomplete-without-nu-2025-09-23",
+        "source": "google-carbon",
+        "sourceName": "Carbon Markets",
+        "type": "esg",
+        "tag": "CARBON MARKET",
+        "accent": "#a78bfa",
+        "title": "Carbon markets are incomplete without nuclear - Utility Dive",
+        "excerpt": "Carbon markets are incomplete without nuclear Utility Dive",
+        "url": "https://www.utilitydive.com/news/carbon-markets-nuclear-power/759559/",
+        "publishedAt": "2025-09-23T07:00:00.000Z",
+        "image": null,
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tRWIzX2xqc3d1V183ODhNNFJPS3dBaU9WNnRaSTB1el80RTAtMHVpOWVQRTRtOVQxSU1McHVHX1lHcTlENDIxUVFUVzB5UnFQYmwxWmxnMG1JM2gtQVVtcUZPQS1xVjVtS2RTYng3QTRCVXhmRnRHLQ?oc=5"
         },
         "region": "world"
       },
@@ -1488,6 +1487,28 @@
       "url": "https://www.esgdive.com/news/meta-gets-7-louisiana-gas-plants-approved-for-data-centers/886310/",
       "publishedAt": "2026-12-18T16:28:00.000Z",
       "image": "https://imgproxy.divecdn.com/FaIX_khtWJEYCcmSe0LwyHz3zrg8xtMg0m1aE06BN20/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg3MzYwNjA2LmpwZw==.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-new-york-other-states-sue-trump-administ-2026-12-18",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+      "excerpt": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration s deals with energy companies to cancel such projects.",
+      "url": "https://www.esgdive.com/news/new-york-other-states-sue-trump-admin-over-offshore-wind-buyback/886309/",
+      "publishedAt": "2026-12-18T16:12:41.000Z",
+      "image": "https://imgproxy.divecdn.com/TcM6uhDZ6m_FmNwiMGgqu7kvHyaCa_Lq6x4gH1WnTUc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgyODEwNzc5LmpwZw==.webp",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2074,28 +2095,6 @@
       "region": "world"
     },
     {
-      "id": "esg-dive-funding-shortage-severely-limits-epa-eff-2026-12-14",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Funding shortage severely limits EPA efforts to boost water cybersecurity",
-      "excerpt": "The agency established a grant program but failed to meet most of its obligations, underscoring persistent challenges in the resource-constrained sector.",
-      "url": "https://www.esgdive.com/news/funding-shortage-severely-limits-epa-efforts-to-boost-water-cybersecurity/877226/",
-      "publishedAt": "2026-12-14T17:04:00.000Z",
-      "image": "https://imgproxy.divecdn.com/7rxomGffbQniWYGl2YPsoSRbcklCxLW_JSRQTGg8NNs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUEszRlRLLmpwZw==.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
       "id": "verra-projects-open-for-public-comment-decembe-2026-12-14",
       "source": "verra",
       "sourceName": "Verra",
@@ -2632,6 +2631,30 @@
       "region": "india"
     },
     {
+      "id": "google-h2-india-s-green-hydrogen-push-gathers-pace-2026-07-29",
+      "source": "google-h2",
+      "sourceName": "Green Hydrogen",
+      "type": "esg",
+      "tag": "GREEN HYDROGEN",
+      "accent": "#5eead4",
+      "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
+      "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
+      "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
+      "publishedAt": "2026-07-29T07:00:00.000Z",
+      "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2677,30 +2700,6 @@
         "imageSource": "publisher"
       },
       "region": "india"
-    },
-    {
-      "id": "google-carbon-verra-gains-icvcm-approval-for-renewable-2026-05-12",
-      "source": "google-carbon",
-      "sourceName": "Carbon Markets",
-      "type": "esg",
-      "tag": "VERRA",
-      "accent": "#86efac",
-      "title": "Verra Gains ICVCM Approval for Renewable Energy and Mine Methane Credits - ESG News",
-      "excerpt": "Verra has secured approval from the Integrity Council for the Voluntary Carbon Market for two methodologies that meet the Core Carbon Principles, giving buyers another route into credits backed by independent integrity standards. The approved methodologies cover grid-connected renewable energy and coal mine methane abatement. Together, they widen the pool of credits that may qualify for the CCP label, a marker designed to help companies identify carbon credits that meet stronger standards for governance, emissions accounting, and additionality. For…",
-      "url": "https://esgnews.com/verra-gains-icvcm-approval-for-renewable-energy-and-mine-methane-credits/",
-      "publishedAt": "2026-05-12T07:00:00.000Z",
-      "image": "https://esgnews.com/wp-content/uploads/2026/05/Verra-Gains-ICVCM-Approval-for-Renewable-Energy-and-Mine-Methane-Credits.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjhqcWwwN3RjZ0JWTS12WVNYdUZHZjF4RzN4TWI0UmFSWFRwMFRBWGJRUklpdkRBSTJud1FRdkx1ZUtPMGR1TXFpNTR4ekNNajlBLXpnWXZfTGZhY0p2aWhBNDQ0anNhVHZuNHNWbXJVZWxaakhReVM0TDZQcld1V0UyYU5TMnBPTjhtcTJSR3FpSjRxRjdwUQ?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "world"
     },
     {
       "id": "google-carbon-how-to-navigate-all-those-certifications-2026-04-20",
@@ -2773,6 +2772,29 @@
       "region": "world"
     },
     {
+      "id": "google-carbon-carbon-markets-are-incomplete-without-nu-2025-09-23",
+      "source": "google-carbon",
+      "sourceName": "Carbon Markets",
+      "type": "esg",
+      "tag": "CARBON MARKET",
+      "accent": "#a78bfa",
+      "title": "Carbon markets are incomplete without nuclear - Utility Dive",
+      "excerpt": "Carbon markets are incomplete without nuclear Utility Dive",
+      "url": "https://www.utilitydive.com/news/carbon-markets-nuclear-power/759559/",
+      "publishedAt": "2025-09-23T07:00:00.000Z",
+      "image": null,
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tRWIzX2xqc3d1V183ODhNNFJPS3dBaU9WNnRaSTB1el80RTAtMHVpOWVQRTRtOVQxSU1McHVHX1lHcTlENDIxUVFUVzB5UnFQYmwxWmxnMG1JM2gtQVVtcUZPQS1xVjVtS2RTYng3QTRCVXhmRnRHLQ?oc=5"
+      },
+      "region": "world"
+    },
+    {
       "id": "google-h2-india-and-japan-ink-pact-to-launch-clean-2025-09-01",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2819,30 +2841,6 @@
         "imageSource": "publisher"
       },
       "region": "world"
-    },
-    {
-      "id": "google-h2-financing-green-hydrogen-in-india-ceew-2024-06-18",
-      "source": "google-h2",
-      "sourceName": "Green Hydrogen",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "Financing Green Hydrogen in India - CEEW",
-      "excerpt": "Suggested Citation: CFLI India and CEEW. 2024. Financing Green Hydrogen in India: Private Sector Considerations to Strengthen India’s Enabling Environment for a Competitive Green Hydrogen Economy. New Delhi: Council on Energy, Environment and Water (CEEW) This report presents actionable private sector considerations for Indian policymakers at both the national and state levels to strengthen the enabling environment for green hydrogen uptake in India while also catalysing investment into the industry. These considerations align with the MNRE's mission…",
-      "url": "https://www.ceew.in/publications/how-can-indian-policymakers-boost-investments-for-domestic-green-hydrogen-financing",
-      "publishedAt": "2024-06-18T07:56:44.000Z",
-      "image": "https://www.ceew.in/sites/default/files/how-can-indian-policymakers-boost-investments-for-domestic-green-hydrogen-financing.png",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRl9DX0pMc092cjI1eUdtOFNfLWpjVGZrbzZpaWt5ZlBRek1ieDFEZmJtQzRWcW1PNXJRVmRVUEZoc1lzZzlpclFiVGhSRjdkRS1KckpPdlh4U2ZmalpzR3dFRHo2VmxpZWdpYWlfdjA2cm9ReVZrcm1EZjNMb0dDZWRLZlpwLUJ3X0IyUG4zbE5vVzRUUkpCQXROZ3JoeWlhNlhVNTAxM0RoeTZ4VnFuOWdtN290dEE?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
     },
     {
       "id": "google-carbon-revealed-more-than-90-of-rainforest-carb-2023-01-18",
