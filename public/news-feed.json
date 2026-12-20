@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-20T13:07:43.461Z",
+  "fetchedAt": "2026-12-20T17:35:49.035Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -48,7 +48,7 @@
     "india": 17,
     "world": 45,
     "withImages": 57,
-    "avgExcerptLength": 447,
+    "avgExcerptLength": 440,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -126,6 +126,30 @@
         "region": "india"
       },
       {
+        "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-11-08",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+        "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+        "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+        "publishedAt": "2026-11-08T04:43:05.000Z",
+        "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-india-carbon-markets-and-india-s-green-transit-2026-11-07",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -169,30 +193,6 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanJ6dlRIRGx3NElSNG1HaERvWVVjYm1lQ05mSVJhSjhVSldIS1pvWVkzVVdCeVBoT3hlY2pjSHZaWnV1VzlsVDVuMVl1bFJfVjh2d2E2SEx5c19vLS1aMkVkZFNpX3FUdlB3YUtsRnYzMVpHX1hJU09Kc1ZDRGlNYmNsUE5xREdlX200?oc=5"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
-        "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
-        "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
-        "publishedAt": "2026-10-23T07:00:00.000Z",
-        "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
-          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -494,6 +494,28 @@
         "url": "https://www.esgdive.com/news/meta-gets-7-louisiana-gas-plants-approved-for-data-centers/886310/",
         "publishedAt": "2026-12-18T16:28:00.000Z",
         "image": "https://imgproxy.divecdn.com/FaIX_khtWJEYCcmSe0LwyHz3zrg8xtMg0m1aE06BN20/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg3MzYwNjA2LmpwZw==.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-new-york-other-states-sue-trump-administ-2026-12-18",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+        "excerpt": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration s deals with energy companies to cancel such projects.",
+        "url": "https://www.esgdive.com/news/new-york-other-states-sue-trump-admin-over-offshore-wind-buyback/886309/",
+        "publishedAt": "2026-12-18T16:12:41.000Z",
+        "image": "https://imgproxy.divecdn.com/TcM6uhDZ6m_FmNwiMGgqu7kvHyaCa_Lq6x4gH1WnTUc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgyODEwNzc5LmpwZw==.webp",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1012,28 +1034,6 @@
         "region": "world"
       },
       {
-        "id": "esg-dive-funding-shortage-severely-limits-epa-eff-2026-12-14",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Funding shortage severely limits EPA efforts to boost water cybersecurity",
-        "excerpt": "The agency established a grant program but failed to meet most of its obligations, underscoring persistent challenges in the resource-constrained sector.",
-        "url": "https://www.esgdive.com/news/funding-shortage-severely-limits-epa-efforts-to-boost-water-cybersecurity/877226/",
-        "publishedAt": "2026-12-14T17:04:00.000Z",
-        "image": "https://imgproxy.divecdn.com/7rxomGffbQniWYGl2YPsoSRbcklCxLW_JSRQTGg8NNs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUEszRlRLLmpwZw==.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
         "id": "verra-projects-open-for-public-comment-decembe-2026-12-14",
         "source": "verra",
         "sourceName": "Verra",
@@ -1290,10 +1290,10 @@
         "tag": "VERRA",
         "accent": "#86efac",
         "title": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens - CarbonCredits.com",
-        "excerpt": "Verra has gained key backing for its Verified Carbon Standard (VCS) Version 5. The Integrity Council for the Voluntary Carbon Market (ICVCM) recognized VCS Version 5 as CCP-Eligible on September 2, 2026. The decision shows that the latest version of Verra s program meets the ICVCM s Core Carbon Principles (CCPs). These principles set a global standard for trustworthy carbon markets. The decision is important. Verra runs the world s largest voluntary carbon credit program. It has issued about 1.3 billion Verified Carbon Units (VCUs) across 2,579 VCS…",
+        "excerpt": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens CarbonCredits.com",
         "url": "https://carboncredits.com/verra-vcs-version-5-icvcm-approval/",
         "publishedAt": "2026-09-03T07:00:00.000Z",
-        "image": "https://carboncredits.com/wp-content/uploads/2026/09/shutterstock_2291283739.jpg",
+        "image": null,
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1301,8 +1301,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5",
-          "imageSource": "publisher"
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5"
         },
         "region": "world"
       },
@@ -1460,7 +1459,7 @@
         "excerpt": "The Lifecycle of a Voluntary Carbon Credit The burgeoning voluntary carbon credit (“ VCC ”) market presents a clear opportunity for tackling carbon emissions by allowing individuals, countries, and corporates to purchase credits to offset their own emissions and thus support projects that are reducing the overall carbon footprint on our planet. Growing volumes of VCCs are being purchased by the private sector, where the spotlight on corporate social responsibility and industry leadership has increased the commitment to environmental issues. It has been…",
         "url": "https://www.mofo.com/resources/insights/220826-lifecycle-of-a-voluntary-carbon-credit",
         "publishedAt": "2022-08-26T07:00:00.000Z",
-        "image": null,
+        "image": "https://images.contentstack.io/v3/assets/blt5775cc69c999c255/blt9aee27259f4bbab9/6297b0ce36712c4150de0067/mofo_share_image.jpg",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1468,7 +1467,8 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5"
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5",
+          "imageSource": "publisher"
         },
         "region": "world"
       }
@@ -1509,6 +1509,28 @@
       "url": "https://www.esgdive.com/news/meta-gets-7-louisiana-gas-plants-approved-for-data-centers/886310/",
       "publishedAt": "2026-12-18T16:28:00.000Z",
       "image": "https://imgproxy.divecdn.com/FaIX_khtWJEYCcmSe0LwyHz3zrg8xtMg0m1aE06BN20/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjg3MzYwNjA2LmpwZw==.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-new-york-other-states-sue-trump-administ-2026-12-18",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+      "excerpt": "The lawsuit, over a 2.8 GW project, is the fourth filed by New York State contesting the legality of the administration s deals with energy companies to cancel such projects.",
+      "url": "https://www.esgdive.com/news/new-york-other-states-sue-trump-admin-over-offshore-wind-buyback/886309/",
+      "publishedAt": "2026-12-18T16:12:41.000Z",
+      "image": "https://imgproxy.divecdn.com/TcM6uhDZ6m_FmNwiMGgqu7kvHyaCa_Lq6x4gH1WnTUc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDgyODEwNzc5LmpwZw==.webp",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2073,28 +2095,6 @@
       "region": "world"
     },
     {
-      "id": "esg-dive-funding-shortage-severely-limits-epa-eff-2026-12-14",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Funding shortage severely limits EPA efforts to boost water cybersecurity",
-      "excerpt": "The agency established a grant program but failed to meet most of its obligations, underscoring persistent challenges in the resource-constrained sector.",
-      "url": "https://www.esgdive.com/news/funding-shortage-severely-limits-epa-efforts-to-boost-water-cybersecurity/877226/",
-      "publishedAt": "2026-12-14T17:04:00.000Z",
-      "image": "https://imgproxy.divecdn.com/7rxomGffbQniWYGl2YPsoSRbcklCxLW_JSRQTGg8NNs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUEszRlRLLmpwZw==.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
       "id": "verra-projects-open-for-public-comment-decembe-2026-12-14",
       "source": "verra",
       "sourceName": "Verra",
@@ -2368,6 +2368,30 @@
       "region": "india"
     },
     {
+      "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-11-08",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+      "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+      "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+      "publishedAt": "2026-11-08T04:43:05.000Z",
+      "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-india-carbon-markets-and-india-s-green-transit-2026-11-07",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2411,30 +2435,6 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanJ6dlRIRGx3NElSNG1HaERvWVVjYm1lQ05mSVJhSjhVSldIS1pvWVkzVVdCeVBoT3hlY2pjSHZaWnV1VzlsVDVuMVl1bFJfVjh2d2E2SEx5c19vLS1aMkVkZFNpX3FUdlB3YUtsRnYzMVpHX1hJU09Kc1ZDRGlNYmNsUE5xREdlX200?oc=5"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-10-23",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
-      "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
-      "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
-      "publishedAt": "2026-10-23T07:00:00.000Z",
-      "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
-        "imageSource": "publisher"
       },
       "region": "india"
     },
@@ -2566,10 +2566,10 @@
       "tag": "VERRA",
       "accent": "#86efac",
       "title": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens - CarbonCredits.com",
-      "excerpt": "Verra has gained key backing for its Verified Carbon Standard (VCS) Version 5. The Integrity Council for the Voluntary Carbon Market (ICVCM) recognized VCS Version 5 as CCP-Eligible on September 2, 2026. The decision shows that the latest version of Verra s program meets the ICVCM s Core Carbon Principles (CCPs). These principles set a global standard for trustworthy carbon markets. The decision is important. Verra runs the world s largest voluntary carbon credit program. It has issued about 1.3 billion Verified Carbon Units (VCUs) across 2,579 VCS…",
+      "excerpt": "Verra Wins ICVCM Approval for VCS Version 5 as Carbon Market Integrity Tightens CarbonCredits.com",
       "url": "https://carboncredits.com/verra-vcs-version-5-icvcm-approval/",
       "publishedAt": "2026-09-03T07:00:00.000Z",
-      "image": "https://carboncredits.com/wp-content/uploads/2026/09/shutterstock_2291283739.jpg",
+      "image": null,
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2577,8 +2577,7 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5",
-        "imageSource": "publisher"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYi1mdW5OcVA3MUl2b1A4VXFsSXlNN1ZiN1JDeEFQSkE1eWEySHNfNXM5TTNuaW14VWtoeHo4U0tJMDJTYVFzM1lJTXNvSVF2MDdPb3ZiR3JHODdlTTdqTzF2U3pKSzR0b2RzRHlB?oc=5"
       },
       "region": "world"
     },
@@ -2878,7 +2877,7 @@
       "excerpt": "The Lifecycle of a Voluntary Carbon Credit The burgeoning voluntary carbon credit (“ VCC ”) market presents a clear opportunity for tackling carbon emissions by allowing individuals, countries, and corporates to purchase credits to offset their own emissions and thus support projects that are reducing the overall carbon footprint on our planet. Growing volumes of VCCs are being purchased by the private sector, where the spotlight on corporate social responsibility and industry leadership has increased the commitment to environmental issues. It has been…",
       "url": "https://www.mofo.com/resources/insights/220826-lifecycle-of-a-voluntary-carbon-credit",
       "publishedAt": "2022-08-26T07:00:00.000Z",
-      "image": null,
+      "image": "https://images.contentstack.io/v3/assets/blt5775cc69c999c255/blt9aee27259f4bbab9/6297b0ce36712c4150de0067/mofo_share_image.jpg",
       "country": null,
       "methodology": null,
       "registryId": null,
@@ -2886,7 +2885,8 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXJLNnZyc3NCaDZnWjA0Z3ExblFrMUxYUlRLUlRXcm9MUUFsWkpEdUFKU29iV3ZoV1RCX2lmdExJcERLYThrRFk2aGttdWVvZGNiUEoydm9SSmVZOHltejhDTm00c0E3OTk5MHNwNnR4eS0wTXZHcGZRcmhKXzd4ZGNzaDNhcDdUd2dZNnFB?oc=5",
+        "imageSource": "publisher"
       },
       "region": "world"
     }
