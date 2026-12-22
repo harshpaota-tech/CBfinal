@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-22T14:51:58.392Z",
+  "fetchedAt": "2026-12-22T19:47:58.063Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -48,7 +48,7 @@
     "india": 18,
     "world": 44,
     "withImages": 56,
-    "avgExcerptLength": 433,
+    "avgExcerptLength": 436,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -109,7 +109,7 @@
         "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
         "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
         "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
-        "publishedAt": "2026-11-19T03:28:10.000Z",
+        "publishedAt": "2026-11-19T08:00:00.000Z",
         "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
         "country": "India",
         "methodology": null,
@@ -481,6 +481,73 @@
       }
     ],
     "world": [
+      {
+        "id": "esg-dive-amazon-inks-agreements-to-support-new-nu-2026-12-22",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
+        "excerpt": "The tech giant signed a joint agreement with utility company Vistra and nuclear developer X-energy to add 960-MW of advanced reactors to a Pennsylvania facility. Amazon also inked a PPA with the utility for existing nuclear capacity.",
+        "url": "https://www.esgdive.com/news/amazon-vistra-x-energy-agreement-ppa-new-nuclear-development-beaver-valley-pa/886592/",
+        "publishedAt": "2026-12-22T17:48:00.000Z",
+        "image": "https://imgproxy.divecdn.com/j0lD7kzZkAwu88l-aruC2Z-ryi_Jnbmv7EPYa6vOPV8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CZWF2ZXJfVmFsbGV5X051Y2xlYXJfUG93ZXJfUGxhbnRfWXdmVm42Uy5qcGc=.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-dive-construction-begins-on-google-backed-lar-2026-12-22",
+        "source": "esg-dive",
+        "sourceName": "ESG Dive",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Construction begins on Google-backed large gas plant with carbon capture",
+        "excerpt": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Also backed by ADM, it may be a U.S. first and has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+        "url": "https://www.esgdive.com/news/construction-begins-on-google-backed-large-gas-plant-with-carbon-capture/886337/",
+        "publishedAt": "2026-12-22T16:16:00.000Z",
+        "image": "https://imgproxy.divecdn.com/aiovwBcfrMa2KgS1soPIgqDFAEg2kEEwqO9IwIxfmQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTURfRGVjYXR1ci5qcGc=.webp",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://www.esgdive.com/feeds/news/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "verra-projects-open-for-public-comment-decembe-2026-12-22",
+        "source": "verra",
+        "sourceName": "Verra",
+        "type": "announcement",
+        "tag": "VERRA",
+        "accent": "#86efac",
+        "title": "Projects Open for Public Comment: December 21, 2026",
+        "excerpt": "To ensure the transparency and rigor of our standards programs, Verra invites comments from the public on whether projects seeking to register in one or more of Verra’s standards programs meet the requirements of that program. Comments received by Verra will be published to the project record on the Verra Registry and must be considered by the project proponent. Note: Project descriptions and other documents of projects undergoing public comment have not been reviewed by Verra. The public comment periods for the following projects opened during the week…",
+        "url": "https://verra.org/projects-open-for-public-comment-december-21-2026/",
+        "publishedAt": "2026-12-22T15:09:04.000Z",
+        "image": "https://verra.org/wp-content/uploads/2026/12/fietzfotos-sugarcane-5525004_1920.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Announcements",
+          "feed": "https://verra.org/feed/",
+          "imageSource": "publisher"
+        },
+        "region": "world"
+      },
       {
         "id": "esg-today-apollo-to-acquire-1-5-billion-stake-in-c-2026-12-22",
         "source": "esg-today",
@@ -967,28 +1034,6 @@
         "region": "world"
       },
       {
-        "id": "esg-dive-most-people-say-they-want-to-work-at-com-2026-12-16",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Most people say they want to work at companies that prioritize DEI",
-        "excerpt": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
-        "url": "https://www.esgdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886034/",
-        "publishedAt": "2026-12-16T16:27:00.000Z",
-        "image": "https://imgproxy.divecdn.com/mQHrKOpNearm_MoROMmpvlF5AMl819W6BvcPvlGGJUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDc0MTU5MjYxLmpwZw==.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
         "id": "carbon-brief-q-a-why-china-is-joining-corsia-and-what-2026-12-15",
         "source": "carbon-brief",
         "sourceName": "Carbon Brief",
@@ -1007,28 +1052,6 @@
         "meta": {
           "category": "Uncategorized",
           "feed": "https://www.carbonbrief.org/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-dive-federal-agencies-apply-existing-laws-to--2026-12-15",
-        "source": "esg-dive",
-        "sourceName": "ESG Dive",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Federal agencies apply existing laws to corporate AI risks",
-        "excerpt": "SEC and DOJ guidelines, plus an FTC proposal, clarify how existing laws apply to artificial intelligence in areas such as financial reporting and consumer protection.",
-        "url": "https://www.esgdive.com/news/federal-agencies-apply-existing-laws-to-corporate-ai-risks/885911/",
-        "publishedAt": "2026-12-15T16:47:00.000Z",
-        "image": "https://imgproxy.divecdn.com/J0hEqLZY2D-9UAh7h78M-cWAe-fCwx-8umIEuC8n5FM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TRUNibGRnLmpwZw==.webp",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://www.esgdive.com/feeds/news/"
         },
         "region": "world"
       },
@@ -1260,28 +1283,6 @@
         "region": "world"
       },
       {
-        "id": "verra-november-2026-newsletter-2026-11-20",
-        "source": "verra",
-        "sourceName": "Verra",
-        "type": "announcement",
-        "tag": "VERRA",
-        "accent": "#86efac",
-        "title": "November 2026 Newsletter",
-        "excerpt": "It was good to connect with many of you at COP31 in Antalya. While onsite, we participated in multiple discussions, strengthened partnerships, and developed new initiatives that we believe will positively impact the carbon markets, boosting them as a compelling and practical tool to help governments reach their climate goals. After the team returns from Antalya, Verra will keep working with governments, project developers, and other market stakeholders on the decisions that matter in practice, from how host countries authorize credits to where those…",
-        "url": "https://verra.org/november-2026-newsletter/",
-        "publishedAt": "2026-11-20T17:22:22.000Z",
-        "image": "https://verra.org/wp-content/uploads/2026/11/photo-by-artur-nyk-via-shutterstock-heaps-of-coal-514.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Announcements",
-          "feed": "https://verra.org/feed/"
-        },
-        "region": "world"
-      },
-      {
         "id": "google-carbon-verra-and-gold-standard-unveil-new-digit-2026-08-25",
         "source": "google-carbon",
         "sourceName": "Carbon Markets",
@@ -1474,6 +1475,73 @@
     ]
   },
   "articles": [
+    {
+      "id": "esg-dive-amazon-inks-agreements-to-support-new-nu-2026-12-22",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
+      "excerpt": "The tech giant signed a joint agreement with utility company Vistra and nuclear developer X-energy to add 960-MW of advanced reactors to a Pennsylvania facility. Amazon also inked a PPA with the utility for existing nuclear capacity.",
+      "url": "https://www.esgdive.com/news/amazon-vistra-x-energy-agreement-ppa-new-nuclear-development-beaver-valley-pa/886592/",
+      "publishedAt": "2026-12-22T17:48:00.000Z",
+      "image": "https://imgproxy.divecdn.com/j0lD7kzZkAwu88l-aruC2Z-ryi_Jnbmv7EPYa6vOPV8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CZWF2ZXJfVmFsbGV5X051Y2xlYXJfUG93ZXJfUGxhbnRfWXdmVm42Uy5qcGc=.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-dive-construction-begins-on-google-backed-lar-2026-12-22",
+      "source": "esg-dive",
+      "sourceName": "ESG Dive",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Construction begins on Google-backed large gas plant with carbon capture",
+      "excerpt": "The 400-MW Broadwing Energy Center outside Decatur, Illinois, is designed to store more than 2 million tons of CO2 annually on site. Also backed by ADM, it may be a U.S. first and has a build cost of more than $7,000/kW, according to a Jefferies analysis.",
+      "url": "https://www.esgdive.com/news/construction-begins-on-google-backed-large-gas-plant-with-carbon-capture/886337/",
+      "publishedAt": "2026-12-22T16:16:00.000Z",
+      "image": "https://imgproxy.divecdn.com/aiovwBcfrMa2KgS1soPIgqDFAEg2kEEwqO9IwIxfmQU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BTURfRGVjYXR1ci5qcGc=.webp",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://www.esgdive.com/feeds/news/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "verra-projects-open-for-public-comment-decembe-2026-12-22",
+      "source": "verra",
+      "sourceName": "Verra",
+      "type": "announcement",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "Projects Open for Public Comment: December 21, 2026",
+      "excerpt": "To ensure the transparency and rigor of our standards programs, Verra invites comments from the public on whether projects seeking to register in one or more of Verra’s standards programs meet the requirements of that program. Comments received by Verra will be published to the project record on the Verra Registry and must be considered by the project proponent. Note: Project descriptions and other documents of projects undergoing public comment have not been reviewed by Verra. The public comment periods for the following projects opened during the week…",
+      "url": "https://verra.org/projects-open-for-public-comment-december-21-2026/",
+      "publishedAt": "2026-12-22T15:09:04.000Z",
+      "image": "https://verra.org/wp-content/uploads/2026/12/fietzfotos-sugarcane-5525004_1920.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Announcements",
+        "feed": "https://verra.org/feed/",
+        "imageSource": "publisher"
+      },
+      "region": "world"
+    },
     {
       "id": "esg-today-metafin-raises-16-million-to-help-india--2026-12-22",
       "source": "esg-today",
@@ -2004,28 +2072,6 @@
       "region": "world"
     },
     {
-      "id": "esg-dive-most-people-say-they-want-to-work-at-com-2026-12-16",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Most people say they want to work at companies that prioritize DEI",
-      "excerpt": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
-      "url": "https://www.esgdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886034/",
-      "publishedAt": "2026-12-16T16:27:00.000Z",
-      "image": "https://imgproxy.divecdn.com/mQHrKOpNearm_MoROMmpvlF5AMl819W6BvcPvlGGJUM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDc0MTU5MjYxLmpwZw==.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
       "id": "carbon-brief-q-a-why-china-is-joining-corsia-and-what-2026-12-15",
       "source": "carbon-brief",
       "sourceName": "Carbon Brief",
@@ -2044,28 +2090,6 @@
       "meta": {
         "category": "Uncategorized",
         "feed": "https://www.carbonbrief.org/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-dive-federal-agencies-apply-existing-laws-to--2026-12-15",
-      "source": "esg-dive",
-      "sourceName": "ESG Dive",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Federal agencies apply existing laws to corporate AI risks",
-      "excerpt": "SEC and DOJ guidelines, plus an FTC proposal, clarify how existing laws apply to artificial intelligence in areas such as financial reporting and consumer protection.",
-      "url": "https://www.esgdive.com/news/federal-agencies-apply-existing-laws-to-corporate-ai-risks/885911/",
-      "publishedAt": "2026-12-15T16:47:00.000Z",
-      "image": "https://imgproxy.divecdn.com/J0hEqLZY2D-9UAh7h78M-cWAe-fCwx-8umIEuC8n5FM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TRUNibGRnLmpwZw==.webp",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://www.esgdive.com/feeds/news/"
       },
       "region": "world"
     },
@@ -2297,28 +2321,6 @@
       "region": "world"
     },
     {
-      "id": "verra-november-2026-newsletter-2026-11-20",
-      "source": "verra",
-      "sourceName": "Verra",
-      "type": "announcement",
-      "tag": "VERRA",
-      "accent": "#86efac",
-      "title": "November 2026 Newsletter",
-      "excerpt": "It was good to connect with many of you at COP31 in Antalya. While onsite, we participated in multiple discussions, strengthened partnerships, and developed new initiatives that we believe will positively impact the carbon markets, boosting them as a compelling and practical tool to help governments reach their climate goals. After the team returns from Antalya, Verra will keep working with governments, project developers, and other market stakeholders on the decisions that matter in practice, from how host countries authorize credits to where those…",
-      "url": "https://verra.org/november-2026-newsletter/",
-      "publishedAt": "2026-11-20T17:22:22.000Z",
-      "image": "https://verra.org/wp-content/uploads/2026/11/photo-by-artur-nyk-via-shutterstock-heaps-of-coal-514.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Announcements",
-        "feed": "https://verra.org/feed/"
-      },
-      "region": "world"
-    },
-    {
       "id": "google-india-india-s-carbon-market-must-not-turn-marg-2026-11-19",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2328,7 +2330,7 @@
       "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
       "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
       "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
-      "publishedAt": "2026-11-19T03:28:10.000Z",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
       "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
       "country": "India",
       "methodology": null,
