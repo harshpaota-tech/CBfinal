@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-22T01:10:28.760Z",
+  "fetchedAt": "2026-12-22T07:14:42.486Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -47,8 +47,8 @@
     "total": 62,
     "india": 17,
     "world": 45,
-    "withImages": 56,
-    "avgExcerptLength": 433,
+    "withImages": 57,
+    "avgExcerptLength": 440,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -102,6 +102,30 @@
         "region": "india"
       },
       {
+        "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-11-08",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+        "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+        "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+        "publishedAt": "2026-11-08T04:43:05.000Z",
+        "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-india-carbon-markets-and-india-s-green-transit-2026-11-07",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -149,6 +173,30 @@
         "region": "india"
       },
       {
+        "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "CLIMATE",
+        "accent": "#34d399",
+        "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
+        "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
+        "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
+        "publishedAt": "2026-11-03T08:00:00.000Z",
+        "image": "https://www.lpu.in/blog/wp-content/uploads/2026/11/Carbon-Farming-and-Soil-Carbon-Sequestration-Turning-Farmland-into-a-Climate-Solution.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-india-india-s-carbon-market-enters-the-trading-2026-10-19",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -192,6 +240,30 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2IxVWRXbkJzU2FTaVpoSVNfM3BidFJJMmJOOEpYM1NaQXctUzBtQjBZVHZlblhZWFVtRTczaXpNbnRVYXNMV0t5OG5rc2o1UFBJX1A4aGdDMnF5YUVPbDFWWnF0M1ZVZUdmOXFrRHl2ZVdmU2VJajA1cTJmZ1daTnQ5S2pKcjJLVjlsSXhCZE9XcGcxU0NDdEtocXJLLVZVX3lDaDdMbENnSmlRTGtFd183WjZETHBKN1ZqWUJR?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "GREEN HYDROGEN",
+        "accent": "#5eead4",
+        "title": "Workshop: Modelling insights and design choices for a credible Indian carbon market - Institute for Energy Economics and Financial Analysis (IEEFA)",
+        "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Event…",
+        "url": "https://ieefa.org/events/workshop-modelling-insights-and-design-choices-credible-indian-carbon-market",
+        "publishedAt": "2026-09-25T11:13:53.000Z",
+        "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-09/DSC02738_optimized_1000.jpg?itok=gdtRUNGG",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -316,54 +388,6 @@
         "region": "india"
       },
       {
-        "id": "google-india-the-road-ahead-for-india-s-carbon-credit-2026-07-14",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "The road ahead for India’s Carbon Credit Trading Scheme - Institute for Energy Economics and Financial Analysis (IEEFA)",
-        "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Report…",
-        "url": "https://ieefa.org/resources/road-ahead-indias-carbon-credit-trading-scheme",
-        "publishedAt": "2026-07-14T07:00:00.000Z",
-        "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-07/hero%20graphic%20%282%29.jpg?itok=ndbztcZ7",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vd210Z0lYcEl0RUVyU2FzZVM5WE9QVFJUNTgxMVFaTDNocFRmVmdLbnpUeFJfSWhVMEZDSUxpaG9SNjFyZ2xpNWFIVjEyT3FieHdzUjdoZmg4SEo4WnhjRlVpV2Q0c3J2UEk4Qmw4QzB3UW5pMThTNjJsQkpFNWM?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-design-without-discipline-the-role-of-in-2026-07-13",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Design Without Discipline: The Role of Incentives and Enforcement in India’s Carbon Market - orfonline.org",
-        "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
-        "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
-        "publishedAt": "2026-07-13T07:00:00.000Z",
-        "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXRrblpRS2dCRnN1bW1IWGNaS2RyZWttRWJLelIwSXhjOFBRRlBNY1hmaVZ6dUZEUWI1U0NWTDIxd3p0OURjal93STktbUF0X3BRWmxwZ1l6VUpldllzYWh6bmFsZWtPaVozUU1vbjFnMkM1d2VkUVNWMHN2b1IwNnQ5NjFPZVNGaXVBREF4Vk9fOVVRYzNyTU03OUFtNll5XzVJLWpjRXdKNVNlbW40amlWaWdnaTk4WlVyTktNaUQ0UQ?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -384,29 +408,6 @@
           "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
           "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - Press Information Bureau",
-        "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments Press Information Bureau",
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
-        "publishedAt": "2026-03-21T07:00:00.000Z",
-        "image": null,
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
         },
         "region": "india"
       },
@@ -2343,6 +2344,30 @@
       "region": "india"
     },
     {
+      "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-11-08",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
+      "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
+      "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
+      "publishedAt": "2026-11-08T04:43:05.000Z",
+      "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-india-carbon-markets-and-india-s-green-transit-2026-11-07",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2390,6 +2415,30 @@
       "region": "india"
     },
     {
+      "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "CLIMATE",
+      "accent": "#34d399",
+      "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
+      "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
+      "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "image": "https://www.lpu.in/blog/wp-content/uploads/2026/11/Carbon-Farming-and-Soil-Carbon-Sequestration-Turning-Farmland-into-a-Climate-Solution.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-india-india-s-carbon-market-enters-the-trading-2026-10-19",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2433,6 +2482,30 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2IxVWRXbkJzU2FTaVpoSVNfM3BidFJJMmJOOEpYM1NaQXctUzBtQjBZVHZlblhZWFVtRTczaXpNbnRVYXNMV0t5OG5rc2o1UFBJX1A4aGdDMnF5YUVPbDFWWnF0M1ZVZUdmOXFrRHl2ZVdmU2VJajA1cTJmZ1daTnQ5S2pKcjJLVjlsSXhCZE9XcGcxU0NDdEtocXJLLVZVX3lDaDdMbENnSmlRTGtFd183WjZETHBKN1ZqWUJR?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "GREEN HYDROGEN",
+      "accent": "#5eead4",
+      "title": "Workshop: Modelling insights and design choices for a credible Indian carbon market - Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Event…",
+      "url": "https://ieefa.org/events/workshop-modelling-insights-and-design-choices-credible-indian-carbon-market",
+      "publishedAt": "2026-09-25T11:13:53.000Z",
+      "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-09/DSC02738_optimized_1000.jpg?itok=gdtRUNGG",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2581,54 +2654,6 @@
       "region": "india"
     },
     {
-      "id": "google-india-the-road-ahead-for-india-s-carbon-credit-2026-07-14",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "The road ahead for India’s Carbon Credit Trading Scheme - Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Report…",
-      "url": "https://ieefa.org/resources/road-ahead-indias-carbon-credit-trading-scheme",
-      "publishedAt": "2026-07-14T07:00:00.000Z",
-      "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-07/hero%20graphic%20%282%29.jpg?itok=ndbztcZ7",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vd210Z0lYcEl0RUVyU2FzZVM5WE9QVFJUNTgxMVFaTDNocFRmVmdLbnpUeFJfSWhVMEZDSUxpaG9SNjFyZ2xpNWFIVjEyT3FieHdzUjdoZmg4SEo4WnhjRlVpV2Q0c3J2UEk4Qmw4QzB3UW5pMThTNjJsQkpFNWM?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-design-without-discipline-the-role-of-in-2026-07-13",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Design Without Discipline: The Role of Incentives and Enforcement in India’s Carbon Market - orfonline.org",
-      "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
-      "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
-      "publishedAt": "2026-07-13T07:00:00.000Z",
-      "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXRrblpRS2dCRnN1bW1IWGNaS2RyZWttRWJLelIwSXhjOFBRRlBNY1hmaVZ6dUZEUWI1U0NWTDIxd3p0OURjal93STktbUF0X3BRWmxwZ1l6VUpldllzYWh6bmFsZWtPaVozUU1vbjFnMkM1d2VkUVNWMHN2b1IwNnQ5NjFPZVNGaXVBREF4Vk9fOVVRYzNyTU03OUFtNll5XzVJLWpjRXdKNVNlbW40amlWaWdnaTk4WlVyTktNaUQ0UQ?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2675,29 +2700,6 @@
         "imageSource": "publisher"
       },
       "region": "world"
-    },
-    {
-      "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - Press Information Bureau",
-      "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments Press Information Bureau",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
-      "publishedAt": "2026-03-21T07:00:00.000Z",
-      "image": null,
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
-      },
-      "region": "india"
     },
     {
       "id": "google-carbon-verra-issues-first-corsia-label-for-4-7--2026-02-03",
