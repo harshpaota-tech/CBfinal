@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-22T07:14:42.486Z",
+  "fetchedAt": "2026-12-22T14:51:58.392Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -45,16 +45,38 @@
   ],
   "stats": {
     "total": 62,
-    "india": 17,
-    "world": 45,
-    "withImages": 57,
-    "avgExcerptLength": 440,
+    "india": 18,
+    "world": 44,
+    "withImages": 56,
+    "avgExcerptLength": 433,
     "verra": 10,
     "registry": 0,
     "esg": 52
   },
   "sections": {
     "india": [
+      {
+        "id": "esg-today-metafin-raises-16-million-to-help-india--2026-12-22",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
+        "excerpt": "Solar financing platform Metafin announced today that it has raised INR 150 crore (USD$16 million) in a Series B funding round, aimed at expanding access to solar energy in rural India. Founded in 2018 by Sandeep Chopra and Aditya Shah, India-based Metafin is a non-banking financial company (NBFC) specializing in financing off-grid solar projects for underserved households and micro, small and medium-sized enterprises (MSMEs). The company combines digital lending, a network of local solar installers and real-time energy monitoring to enable customers to…",
+        "url": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/?utm_source=rss utm_medium=rss utm_campaign=metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy",
+        "publishedAt": "2026-12-22T14:16:30.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Metafin.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Energy Transition",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "india"
+      },
       {
         "id": "carbon-brief-climate-change-will-drive-catastrophic-m-2026-12-16",
         "source": "carbon-brief",
@@ -87,7 +109,7 @@
         "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
         "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
         "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
-        "publishedAt": "2026-11-19T08:00:00.000Z",
+        "publishedAt": "2026-11-19T03:28:10.000Z",
         "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
         "country": "India",
         "methodology": null,
@@ -97,30 +119,6 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-11-08",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
-        "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
-        "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
-        "publishedAt": "2026-11-08T04:43:05.000Z",
-        "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -173,30 +171,6 @@
         "region": "india"
       },
       {
-        "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "CLIMATE",
-        "accent": "#34d399",
-        "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
-        "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
-        "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
-        "publishedAt": "2026-11-03T08:00:00.000Z",
-        "image": "https://www.lpu.in/blog/wp-content/uploads/2026/11/Carbon-Farming-and-Soil-Carbon-Sequestration-Turning-Farmland-into-a-Climate-Solution.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
         "id": "google-india-india-s-carbon-market-enters-the-trading-2026-10-19",
         "source": "google-india",
         "sourceName": "India Climate Policy",
@@ -215,7 +189,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUgtcW9lUkpROEhZYlptTm5GQW9lRlQyZ0IxeTZZNWZEbmk2dGdydUxZalR5NTljWUJxaXQtYWZHRjhmNGhlM0QyQVBIakFMcFRDVWg5TGJheFZjVXc1ajNUNC14a3lXWm1pbFFqdHhRaGFXTTdYOWFwY3FKRmI1TlU4OFFLOWZJVTFGMzBrNEw4SkFnTnZaSnJIZ3NaU0pDY1l3RGtIdTJJSDd1b0JWZy0wRm5XTFFTbUQwMmtqUHpFeFF4VUJ0eDg2YXBuMmgwQXNHMFNfUmxBT0RWS2JV?oc=5",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUgtcW9lUkpROEhZYlptTm5GQW9lRlQyZ0IxeTZZNWZEbmk2dGdydUxZalR5NTljWUJxaXQtYWZHRjhmNGhlM0QyQVBIakFMcFRDVWg5TGJheFZjVXc1ajNUNC14a3lXWm1pbFFqdHhRaGFXTTdYOWFwY3FKRmI1TlU4OFFLOWZJVTFGMzBrNEw4SkFnTnZaSnJIZ3NaU0pDY1l3RGtIdTJJSDd1b0JWZy0wRm5XTFFTbUQwMmtqUHpFeFF4VUJ0eDg2YXBuMmgwQXNHMFNfUmxBT0RWS2JV0gHkAUFVX3lxTFBJbzhDVll3MmNCdFByeHFIb0VKNlRUSDEwM0NDclo1eWF3WVdUQnZWT2FPUk5wOHBUZjBjU1JETFRsemNHTnc1ZXo3RTRKQkk5aHFGbGFGZ3BFaWxLcVozT1hZeXB1VWlVNnl1bC1qdEhqUzhDX2Z6Ui13V2lZU2dpQ3JGeGFZcGRrUTE1X3dSZnc2U29CQ0RMdWhKNEhxMEt2eUpCQTBWMmVRMkJmSlQxYm9vYXBBU2tNOWU3c2o3cDUxTkY5eHhua3k2UmFSa25zOUlJMkhvaGNEVnlfcEE2WllQOQ?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -240,30 +214,6 @@
           "category": null,
           "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2IxVWRXbkJzU2FTaVpoSVNfM3BidFJJMmJOOEpYM1NaQXctUzBtQjBZVHZlblhZWFVtRTczaXpNbnRVYXNMV0t5OG5rc2o1UFBJX1A4aGdDMnF5YUVPbDFWWnF0M1ZVZUdmOXFrRHl2ZVdmU2VJajA1cTJmZ1daTnQ5S2pKcjJLVjlsSXhCZE9XcGcxU0NDdEtocXJLLVZVX3lDaDdMbENnSmlRTGtFd183WjZETHBKN1ZqWUJR?oc=5",
-          "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "GREEN HYDROGEN",
-        "accent": "#5eead4",
-        "title": "Workshop: Modelling insights and design choices for a credible Indian carbon market - Institute for Energy Economics and Financial Analysis (IEEFA)",
-        "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Event…",
-        "url": "https://ieefa.org/events/workshop-modelling-insights-and-design-choices-credible-indian-carbon-market",
-        "publishedAt": "2026-09-25T11:13:53.000Z",
-        "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-09/DSC02738_optimized_1000.jpg?itok=gdtRUNGG",
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
           "imageSource": "publisher"
         },
         "region": "india"
@@ -388,6 +338,54 @@
         "region": "india"
       },
       {
+        "id": "google-india-the-road-ahead-for-india-s-carbon-credit-2026-07-14",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "The road ahead for India’s Carbon Credit Trading Scheme - Institute for Energy Economics and Financial Analysis (IEEFA)",
+        "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Report…",
+        "url": "https://ieefa.org/resources/road-ahead-indias-carbon-credit-trading-scheme",
+        "publishedAt": "2026-07-14T07:00:00.000Z",
+        "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-07/hero%20graphic%20%282%29.jpg?itok=ndbztcZ7",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vd210Z0lYcEl0RUVyU2FzZVM5WE9QVFJUNTgxMVFaTDNocFRmVmdLbnpUeFJfSWhVMEZDSUxpaG9SNjFyZ2xpNWFIVjEyT3FieHdzUjdoZmg4SEo4WnhjRlVpV2Q0c3J2UEk4Qmw4QzB3UW5pMThTNjJsQkpFNWM?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-design-without-discipline-the-role-of-in-2026-07-13",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "Design Without Discipline: The Role of Incentives and Enforcement in India’s Carbon Market - orfonline.org",
+        "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
+        "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
+        "publishedAt": "2026-07-13T07:00:00.000Z",
+        "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXRrblpRS2dCRnN1bW1IWGNaS2RyZWttRWJLelIwSXhjOFBRRlBNY1hmaVZ6dUZEUWI1U0NWTDIxd3p0OURjal93STktbUF0X3BRWmxwZ1l6VUpldllzYWh6bmFsZWtPaVozUU1vbjFnMkM1d2VkUVNWMHN2b1IwNnQ5NjFPZVNGaXVBREF4Vk9fOVVRYzNyTU03OUFtNll5XzVJLWpjRXdKNVNlbW40amlWaWdnaTk4WlVyTktNaUQ0UQ?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
         "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
         "source": "google-h2",
         "sourceName": "Green Hydrogen",
@@ -408,6 +406,29 @@
           "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
           "imageSource": "publisher"
+        },
+        "region": "india"
+      },
+      {
+        "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - Press Information Bureau",
+        "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments Press Information Bureau",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
+        "publishedAt": "2026-03-21T07:00:00.000Z",
+        "image": null,
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
         },
         "region": "india"
       },
@@ -460,6 +481,94 @@
       }
     ],
     "world": [
+      {
+        "id": "esg-today-apollo-to-acquire-1-5-billion-stake-in-c-2026-12-22",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell",
+        "excerpt": "Global alternative investment manager Apollo announced an agreement by Apollo-managed funds to acquire Shell’s interest in U.S.-based renewable energy, carbon, and battery storage solutions provider Silicon Ranch, with the transaction valued at $1.46 billion. Founded in 2011, Nashville, Tennessee-based Silicon Ranch is one of the largest independent power producers (IPP) in the U.S. The company owns and operates utility-scale solar and battery storage projects, with an 8.5 GW portfolio, including 4.5 GW operating and 4 GW contracted or under…",
+        "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/?utm_source=rss utm_medium=rss utm_campaign=apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell",
+        "publishedAt": "2026-12-22T13:50:34.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Apollo5.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Energy Transition",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-omv-wien-energie-to-build-200-million-ge-2026-12-22",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "OMV, Wien Energie to Build $200 Million Geothermal Plant to Supply Vienna with Renewable Heat",
+        "excerpt": "Integrated chemicals, fuels and energy company OMV and Austrian energy utility Wien Energie announced today plans to build a second deep geothermal plant in Vienna through their joint venture deeep, with a total investment of approximately €190 million (USD$203 million). The new project, located at the site of the Donaustadt power plant, will have a capacity of up to 70 MW and is expected to meet the heating needs of up to 70,000 households, making it Austria’s largest deep geothermal plant. The announcement follows successful production tests at the…",
+        "url": "https://www.esgtoday.com/omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat/?utm_source=rss utm_medium=rss utm_campaign=omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat",
+        "publishedAt": "2026-12-22T12:22:28.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/OMV3.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Companies",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-cip-acquires-50-stake-in-1-4-gw-scottish-2026-12-22",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "CIP Acquires 50% Stake in 1.4 GW Scottish Offshore Wind Project from SSE",
+        "excerpt": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today an agreement to acquire a 50% stake in a new offshore wind project in Scotland through its sixth flagship renewable energy fund, Copenhagen Infrastructure VI (CI VI). Located in the UK North Sea, approximately 38 kilometers from shore, Berwick Bank B forms part of the wider 4.3 GW Berwick Bank offshore wind development. The project has secured development consent for 90 turbine positions and, once operational, is expected to generate enough electricity to…",
+        "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/?utm_source=rss utm_medium=rss utm_campaign=cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse",
+        "publishedAt": "2026-12-22T11:39:03.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-offshore-SSE.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Energy Transition",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
+      {
+        "id": "esg-today-h-m-exits-investment-600-million-supply--2026-12-22",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "H M Exits Investment, $600 Million Supply Agreement with Textile Recycling Startup Syre",
+        "excerpt": "ESG Today has confirmed that H&M Group has decided to sell its stake in textile recycling startup Syre, a company that it helped co-found, and to end its commercial partnership with the company, which included a $600 million offtake agreement for recycled polyester. H&M Group helped launch Syre in 2024 alongside impact-focused venture investor Vargas, to support the decarbonization and waste reduction efforts of the textile industry through the mass production of textile-to-textile recycling, starting with polyester, which accounts for up to 40% of the…",
+        "url": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/?utm_source=rss utm_medium=rss utm_campaign=hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre",
+        "publishedAt": "2026-12-22T11:10:58.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/HM3.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Companies",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
       {
         "id": "esg-today-catharos-launches-with-68-million-to-cut-2026-12-21",
         "source": "esg-today",
@@ -615,28 +724,6 @@
         "region": "world"
       },
       {
-        "id": "esg-today-esg-today-week-in-review-2026-12-20",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "ESG Today: Week in Review",
-        "excerpt": "This week in ESG news: Goldman Sachs hits $750 billion sustainable finance goal 4 years early, and heads for $1 trillion; EU Commission launches Circular Economy Act; ESMA finds widespread gaps in corporate net zero, climate transition disclosures; GRI calls for closer alignment of GRI and ISSB nature-related reporting requirements; ESG M&A picks up with acquisitions by Bureau Veritas, SLR, Integrum ESG; EU states fail to reach deal on Emissions Trading System reforms; carbon removal agreements by Google, Anthropic, Bain, BCG; coalition of U.S. states…",
-        "url": "https://www.esgtoday.com/esg-today-week-in-review-288/?utm_source=rss utm_medium=rss utm_campaign=esg-today-week-in-review-288",
-        "publishedAt": "2026-12-20T10:18:24.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "ESG News",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
         "id": "esg-dive-meta-gets-7-louisiana-gas-plants-approve-2026-12-18",
         "source": "esg-dive",
         "sourceName": "ESG Dive",
@@ -721,72 +808,6 @@
         "meta": {
           "category": "Uncategorized",
           "feed": "https://www.carbonbrief.org/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-google-anthropic-join-84-million-deal-to-2026-12-18",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste",
-        "excerpt": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based Arca to remove CO2 from the air and store it using waste rock left over from the mining industry. Under the new agreements, Frontier buyers including Stripe, Shopify, H&M Group, McKinsey Sustainability, Workday, and Anthropic will pay $84 million to remove 170,771 tons of CO2 between 2031 and 2039, and Google supporting the offtake with a carbon removal prepurchase to provide catalytic front-loaded funding to help accelerate Arca’s…",
-        "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss utm_medium=rss utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
-        "publishedAt": "2026-12-18T10:37:39.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Arca2.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Companies",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-iberdrola-acquires-more-than-400-mw-of-w-2026-12-18",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
-        "excerpt": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in Greece from European renewable energy development and operating company Aer Soléir. Encompassing 403 MW of assets, including 360 MW already in operation and 43 MW under construction, the new acquisition will nearly double Iberdrola’s capacity in Greece to 847 MW, and position the company as the country’s second-largest wind power producer by installed capacity. Under Iberdrola’s Strategic Plan 2025-2028, the company anticipates allocating €21…",
-        "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/?utm_source=rss utm_medium=rss utm_campaign=iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece",
-        "publishedAt": "2026-12-18T09:38:46.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Iberdrola.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Companies",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-nbcuniversal-promotes-audrey-vinant-tang-2026-12-18",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "NBCUniversal Promotes Audrey Vinant-Tang to SVP Sustainability",
-        "excerpt": "Media and entertainment giant NBCUniversal has appointed Audrey Vinant-Tang as SVP, Sustainability, responsible for leading sustainability at the company. The appointment comes as NBCUniversal prepares to become a standalone public company, after an announcement earlier this year by parent Comcast to spin off its media divisions, NBCUniversal and Sky into an independent company. In a post announcing the appointment, Vinant-Tang said that the NBCUniversal and Universal Destinations & Experiences sustainability teams will be brought together under her…",
-        "url": "https://www.esgtoday.com/nbcuniversal-promotes-audrey-vinant-tang-to-svp-sustainability/?utm_source=rss utm_medium=rss utm_campaign=nbcuniversal-promotes-audrey-vinant-tang-to-svp-sustainability",
-        "publishedAt": "2026-12-18T08:59:04.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/NBCUniversal-Vinant-Tang.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "Companies",
-          "feed": "https://www.esgtoday.com/feed/"
         },
         "region": "world"
       },
@@ -920,28 +941,6 @@
         "meta": {
           "category": null,
           "feed": "https://www.esgdive.com/feeds/news/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-esma-finds-widespread-gaps-in-corporate--2026-12-17",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
-        "excerpt": "More than half of companies disclosing net zero targets under the European Sustainability Reporting Standards (ESRS) failed to fully align their disclosures of the targets with the ESRS definition, according to a new study released by EU markets regulator the European Securities and Markets Authority (ESMA). The study identified a series of gaps in companies’ climate transition disclosures in their ESRS reporting in areas including emissions reduction targets, climate transition plans, and transition implementation. ESMA noted that European regulators…",
-        "url": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/?utm_source=rss utm_medium=rss utm_campaign=esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures",
-        "publishedAt": "2026-12-17T15:39:56.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/ESMA3.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "ESG Reporting",
-          "feed": "https://www.esgtoday.com/feed/"
         },
         "region": "world"
       },
@@ -1476,6 +1475,116 @@
   },
   "articles": [
     {
+      "id": "esg-today-metafin-raises-16-million-to-help-india--2026-12-22",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "Metafin Raises $16 Million to Help India Homes, Businesses Transition to Clean Energy",
+      "excerpt": "Solar financing platform Metafin announced today that it has raised INR 150 crore (USD$16 million) in a Series B funding round, aimed at expanding access to solar energy in rural India. Founded in 2018 by Sandeep Chopra and Aditya Shah, India-based Metafin is a non-banking financial company (NBFC) specializing in financing off-grid solar projects for underserved households and micro, small and medium-sized enterprises (MSMEs). The company combines digital lending, a network of local solar installers and real-time energy monitoring to enable customers to…",
+      "url": "https://www.esgtoday.com/metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy/?utm_source=rss utm_medium=rss utm_campaign=metafin-raises-16-million-to-help-india-homes-businesses-transition-to-clean-energy",
+      "publishedAt": "2026-12-22T14:16:30.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Metafin.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Energy Transition",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "india"
+    },
+    {
+      "id": "esg-today-apollo-to-acquire-1-5-billion-stake-in-c-2026-12-22",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "Apollo to Acquire $1.5 Billion Stake in Clean Energy Producer Silicon Ranch from Shell",
+      "excerpt": "Global alternative investment manager Apollo announced an agreement by Apollo-managed funds to acquire Shell’s interest in U.S.-based renewable energy, carbon, and battery storage solutions provider Silicon Ranch, with the transaction valued at $1.46 billion. Founded in 2011, Nashville, Tennessee-based Silicon Ranch is one of the largest independent power producers (IPP) in the U.S. The company owns and operates utility-scale solar and battery storage projects, with an 8.5 GW portfolio, including 4.5 GW operating and 4 GW contracted or under…",
+      "url": "https://www.esgtoday.com/apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell/?utm_source=rss utm_medium=rss utm_campaign=apollo-to-acquire-1-5-billion-stake-in-clean-energy-producer-silicon-ranch-from-shell",
+      "publishedAt": "2026-12-22T13:50:34.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Apollo5.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Energy Transition",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-omv-wien-energie-to-build-200-million-ge-2026-12-22",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "OMV, Wien Energie to Build $200 Million Geothermal Plant to Supply Vienna with Renewable Heat",
+      "excerpt": "Integrated chemicals, fuels and energy company OMV and Austrian energy utility Wien Energie announced today plans to build a second deep geothermal plant in Vienna through their joint venture deeep, with a total investment of approximately €190 million (USD$203 million). The new project, located at the site of the Donaustadt power plant, will have a capacity of up to 70 MW and is expected to meet the heating needs of up to 70,000 households, making it Austria’s largest deep geothermal plant. The announcement follows successful production tests at the…",
+      "url": "https://www.esgtoday.com/omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat/?utm_source=rss utm_medium=rss utm_campaign=omv-wien-energie-to-build-200-million-geothermal-plant-to-supply-vienna-with-renewable-heat",
+      "publishedAt": "2026-12-22T12:22:28.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/OMV3.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Companies",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-cip-acquires-50-stake-in-1-4-gw-scottish-2026-12-22",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "CIP Acquires 50% Stake in 1.4 GW Scottish Offshore Wind Project from SSE",
+      "excerpt": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced today an agreement to acquire a 50% stake in a new offshore wind project in Scotland through its sixth flagship renewable energy fund, Copenhagen Infrastructure VI (CI VI). Located in the UK North Sea, approximately 38 kilometers from shore, Berwick Bank B forms part of the wider 4.3 GW Berwick Bank offshore wind development. The project has secured development consent for 90 turbine positions and, once operational, is expected to generate enough electricity to…",
+      "url": "https://www.esgtoday.com/cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse/?utm_source=rss utm_medium=rss utm_campaign=cip-acquires-50-stake-in-1-4-gw-scottish-offshore-wind-project-from-sse",
+      "publishedAt": "2026-12-22T11:39:03.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Wind-offshore-SSE.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Energy Transition",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
+      "id": "esg-today-h-m-exits-investment-600-million-supply--2026-12-22",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "H M Exits Investment, $600 Million Supply Agreement with Textile Recycling Startup Syre",
+      "excerpt": "ESG Today has confirmed that H&M Group has decided to sell its stake in textile recycling startup Syre, a company that it helped co-found, and to end its commercial partnership with the company, which included a $600 million offtake agreement for recycled polyester. H&M Group helped launch Syre in 2024 alongside impact-focused venture investor Vargas, to support the decarbonization and waste reduction efforts of the textile industry through the mass production of textile-to-textile recycling, starting with polyester, which accounts for up to 40% of the…",
+      "url": "https://www.esgtoday.com/hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre/?utm_source=rss utm_medium=rss utm_campaign=hm-exits-investment-600-million-supply-agreement-with-textile-recycling-startup-syre",
+      "publishedAt": "2026-12-22T11:10:58.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/HM3.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Companies",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
       "id": "esg-today-catharos-launches-with-68-million-to-cut-2026-12-21",
       "source": "esg-today",
       "sourceName": "ESG Today",
@@ -1630,28 +1739,6 @@
       "region": "world"
     },
     {
-      "id": "esg-today-esg-today-week-in-review-2026-12-20",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "ESG Today: Week in Review",
-      "excerpt": "This week in ESG news: Goldman Sachs hits $750 billion sustainable finance goal 4 years early, and heads for $1 trillion; EU Commission launches Circular Economy Act; ESMA finds widespread gaps in corporate net zero, climate transition disclosures; GRI calls for closer alignment of GRI and ISSB nature-related reporting requirements; ESG M&A picks up with acquisitions by Bureau Veritas, SLR, Integrum ESG; EU states fail to reach deal on Emissions Trading System reforms; carbon removal agreements by Google, Anthropic, Bain, BCG; coalition of U.S. states…",
-      "url": "https://www.esgtoday.com/esg-today-week-in-review-288/?utm_source=rss utm_medium=rss utm_campaign=esg-today-week-in-review-288",
-      "publishedAt": "2026-12-20T10:18:24.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/11/Wind-Austria-1.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "ESG News",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
       "id": "esg-dive-meta-gets-7-louisiana-gas-plants-approve-2026-12-18",
       "source": "esg-dive",
       "sourceName": "ESG Dive",
@@ -1736,72 +1823,6 @@
       "meta": {
         "category": "Uncategorized",
         "feed": "https://www.carbonbrief.org/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-google-anthropic-join-84-million-deal-to-2026-12-18",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste",
-      "excerpt": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based Arca to remove CO2 from the air and store it using waste rock left over from the mining industry. Under the new agreements, Frontier buyers including Stripe, Shopify, H&M Group, McKinsey Sustainability, Workday, and Anthropic will pay $84 million to remove 170,771 tons of CO2 between 2031 and 2039, and Google supporting the offtake with a carbon removal prepurchase to provide catalytic front-loaded funding to help accelerate Arca’s…",
-      "url": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss utm_medium=rss utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
-      "publishedAt": "2026-12-18T10:37:39.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Arca2.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Companies",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-iberdrola-acquires-more-than-400-mw-of-w-2026-12-18",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
-      "excerpt": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in Greece from European renewable energy development and operating company Aer Soléir. Encompassing 403 MW of assets, including 360 MW already in operation and 43 MW under construction, the new acquisition will nearly double Iberdrola’s capacity in Greece to 847 MW, and position the company as the country’s second-largest wind power producer by installed capacity. Under Iberdrola’s Strategic Plan 2025-2028, the company anticipates allocating €21…",
-      "url": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/?utm_source=rss utm_medium=rss utm_campaign=iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece",
-      "publishedAt": "2026-12-18T09:38:46.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Iberdrola.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Companies",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-nbcuniversal-promotes-audrey-vinant-tang-2026-12-18",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "NBCUniversal Promotes Audrey Vinant-Tang to SVP Sustainability",
-      "excerpt": "Media and entertainment giant NBCUniversal has appointed Audrey Vinant-Tang as SVP, Sustainability, responsible for leading sustainability at the company. The appointment comes as NBCUniversal prepares to become a standalone public company, after an announcement earlier this year by parent Comcast to spin off its media divisions, NBCUniversal and Sky into an independent company. In a post announcing the appointment, Vinant-Tang said that the NBCUniversal and Universal Destinations & Experiences sustainability teams will be brought together under her…",
-      "url": "https://www.esgtoday.com/nbcuniversal-promotes-audrey-vinant-tang-to-svp-sustainability/?utm_source=rss utm_medium=rss utm_campaign=nbcuniversal-promotes-audrey-vinant-tang-to-svp-sustainability",
-      "publishedAt": "2026-12-18T08:59:04.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/NBCUniversal-Vinant-Tang.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "Companies",
-        "feed": "https://www.esgtoday.com/feed/"
       },
       "region": "world"
     },
@@ -1935,28 +1956,6 @@
       "meta": {
         "category": null,
         "feed": "https://www.esgdive.com/feeds/news/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-esma-finds-widespread-gaps-in-corporate--2026-12-17",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
-      "excerpt": "More than half of companies disclosing net zero targets under the European Sustainability Reporting Standards (ESRS) failed to fully align their disclosures of the targets with the ESRS definition, according to a new study released by EU markets regulator the European Securities and Markets Authority (ESMA). The study identified a series of gaps in companies’ climate transition disclosures in their ESRS reporting in areas including emissions reduction targets, climate transition plans, and transition implementation. ESMA noted that European regulators…",
-      "url": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/?utm_source=rss utm_medium=rss utm_campaign=esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures",
-      "publishedAt": "2026-12-17T15:39:56.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/ESMA3.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "ESG Reporting",
-        "feed": "https://www.esgtoday.com/feed/"
       },
       "region": "world"
     },
@@ -2329,7 +2328,7 @@
       "title": "India’s carbon market must not turn marginal farmers into greenwashing suppliers - Ideas for India",
       "excerpt": "India is building its domestic carbon market under which agricultural carbon credits can finance climate-friendly farming. In this post, Suthar and Jangra highlight the importance of transparent prices, timely payments, data rights, and strict limits on corporate offset claims – without which there is a risk of greenwashing and transfer of climate risk from large polluters to the country’s smallest cultivators. A carbon-credit pilot involving 3,500 mango farmers in Karnataka’s Koppal district appeared to offer a useful bargain. Farmers would plant trees…",
       "url": "https://www.ideasforindia.in/topics/environment/indias-carbon-market-must-not-turn-marginal-farmers-into-greenwashing-suppliers",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedAt": "2026-11-19T03:28:10.000Z",
       "image": "https://cdn.prod.website-files.com/67f3913067a711c244440894/6afd4eff6748fac50e50a3ba_images.jpeg",
       "country": "India",
       "methodology": null,
@@ -2339,30 +2338,6 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVF5eGtQRm04Y0YyZGRYTTJucHdRSzV1NHVrVGRsX2kwY0QxbEtuOEZybXEwa0RqUXVwUElZTV9nWXhueWxQLW02YURkTTdQWldBVW1wbVRQVTVtTk5EdW9NWEwxbml0UnNtS2hOMmpkYXpiaDY3OXlxVkF5NTd0Qm9Bemd2NFFzM2t6VGplTWRYaElGTUxSazJRVVFMaDlHcWtEQW9WdmR1X3R0eXpkM0t1Z3JDNWZYdWMwMVdzWXJfMy1IcFE?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-the-real-test-of-india-s-carbon-market-i-2026-11-08",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "The real test of India’s carbon market is getting the price right - Carbon Copy",
-      "excerpt": "In today s geopolitical and trade landscape, a credible domestic carbon price is not just climate policy, but an industrial strategy as well India is putting a national price on industrial carbon for the first time. Under the Carbon Credit Trading Scheme (CCTS) , baselines and final targets have been notified for seven energy-intensive sectors covering roughly 490 industrial emitters. The world’s sixth largest economy is joining a global shift: emissions trading systems now cover about 28% of the world s emissions and have raised more than $100 billion…",
-      "url": "https://carboncopy.info/the-real-test-of-india-s-carbon-market-is-getting-the-price-right",
-      "publishedAt": "2026-11-08T04:43:05.000Z",
-      "image": "https://cms.carboncopy.info/assets/4781a960-69d0-4272-aa19-00b42c3c276c",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2wtUjdMcVo0Y25MNVdBOE0wUlNLLXlWLTI2UnlJSDRVdzFKcGtqT3EzV2lwQkJaN1JUeUpZMWUzWThHWlZja1FXVGQyRDZSSGpnWjFxM3NpejdIQlQ1ZWx1Z1phRzRya2NXMGpiSmFrMjJtRVg4anRuSW5DdGFsQlAtTmx3aEVEcmM0Y0tOTFpNYkE?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2415,30 +2390,6 @@
       "region": "india"
     },
     {
-      "id": "google-india-carbon-farming-and-soil-carbon-sequestra-2026-11-03",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "CLIMATE",
-      "accent": "#34d399",
-      "title": "Carbon Farming and Soil Carbon Sequestration: Turning Farmland into a Climate Solution - LPU",
-      "excerpt": "India s agricultural sector faces a paradox that defines our era. On one hand, farming is a victim of climate change — erratic monsoons, rising temperatures, prolonged droughts, and shifting pest pressures are undermining the livelihoods of millions of farmers across the country. On the other hand, agriculture itself is a significant contributor to the problem, responsible for roughly 14% of India s greenhouse gas emissions through methane from rice paddies, nitrous oxide from synthetic fertilisers, and carbon dioxide released by soil tillage and…",
-      "url": "https://www.lpu.in/blog/carbon-farming-and-soil-carbon-sequestration-turning-farmland-into-a-climate-solution/",
-      "publishedAt": "2026-11-03T08:00:00.000Z",
-      "image": "https://www.lpu.in/blog/wp-content/uploads/2026/11/Carbon-Farming-and-Soil-Carbon-Sequestration-Turning-Farmland-into-a-Climate-Solution.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUUhPYmEtNXRfZXRPUjlhbnItY2I4OXdMUVE5MmNlQTh5OHFhZlhDSzZWMzJFakJ6WHJreTIzUnctamlFcU1VZW4zS1VWOG81UG9tNDFqbFVMdF9HdWxTbFFPME1RejZYR1ZLeHhsWFZyTVZIakhpX3RZN1hFVGhQX3dBVmtRQ1JOQzF5SmVsTm9IaVg0dDFUbDlWU0pIby1waXlJMmUyaFJYdTlYMW5j?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
       "id": "google-india-india-s-carbon-market-enters-the-trading-2026-10-19",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -2457,7 +2408,7 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUgtcW9lUkpROEhZYlptTm5GQW9lRlQyZ0IxeTZZNWZEbmk2dGdydUxZalR5NTljWUJxaXQtYWZHRjhmNGhlM0QyQVBIakFMcFRDVWg5TGJheFZjVXc1ajNUNC14a3lXWm1pbFFqdHhRaGFXTTdYOWFwY3FKRmI1TlU4OFFLOWZJVTFGMzBrNEw4SkFnTnZaSnJIZ3NaU0pDY1l3RGtIdTJJSDd1b0JWZy0wRm5XTFFTbUQwMmtqUHpFeFF4VUJ0eDg2YXBuMmgwQXNHMFNfUmxBT0RWS2JV?oc=5",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLUgtcW9lUkpROEhZYlptTm5GQW9lRlQyZ0IxeTZZNWZEbmk2dGdydUxZalR5NTljWUJxaXQtYWZHRjhmNGhlM0QyQVBIakFMcFRDVWg5TGJheFZjVXc1ajNUNC14a3lXWm1pbFFqdHhRaGFXTTdYOWFwY3FKRmI1TlU4OFFLOWZJVTFGMzBrNEw4SkFnTnZaSnJIZ3NaU0pDY1l3RGtIdTJJSDd1b0JWZy0wRm5XTFFTbUQwMmtqUHpFeFF4VUJ0eDg2YXBuMmgwQXNHMFNfUmxBT0RWS2JV0gHkAUFVX3lxTFBJbzhDVll3MmNCdFByeHFIb0VKNlRUSDEwM0NDclo1eWF3WVdUQnZWT2FPUk5wOHBUZjBjU1JETFRsemNHTnc1ZXo3RTRKQkk5aHFGbGFGZ3BFaWxLcVozT1hZeXB1VWlVNnl1bC1qdEhqUzhDX2Z6Ui13V2lZU2dpQ3JGeGFZcGRrUTE1X3dSZnc2U29CQ0RMdWhKNEhxMEt2eUpCQTBWMmVRMkJmSlQxYm9vYXBBU2tNOWU3c2o3cDUxTkY5eHhua3k2UmFSa25zOUlJMkhvaGNEVnlfcEE2WllQOQ?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2482,30 +2433,6 @@
         "category": null,
         "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
         "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM2IxVWRXbkJzU2FTaVpoSVNfM3BidFJJMmJOOEpYM1NaQXctUzBtQjBZVHZlblhZWFVtRTczaXpNbnRVYXNMV0t5OG5rc2o1UFBJX1A4aGdDMnF5YUVPbDFWWnF0M1ZVZUdmOXFrRHl2ZVdmU2VJajA1cTJmZ1daTnQ5S2pKcjJLVjlsSXhCZE9XcGcxU0NDdEtocXJLLVZVX3lDaDdMbENnSmlRTGtFd183WjZETHBKN1ZqWUJR?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "india"
-    },
-    {
-      "id": "google-india-workshop-modelling-insights-and-design-c-2026-09-25",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "GREEN HYDROGEN",
-      "accent": "#5eead4",
-      "title": "Workshop: Modelling insights and design choices for a credible Indian carbon market - Institute for Energy Economics and Financial Analysis (IEEFA)",
-      "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Event…",
-      "url": "https://ieefa.org/events/workshop-modelling-insights-and-design-choices-credible-indian-carbon-market",
-      "publishedAt": "2026-09-25T11:13:53.000Z",
-      "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-09/DSC02738_optimized_1000.jpg?itok=gdtRUNGG",
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1MzM2llR1JhblpzWU9MZFpCMl9QYWZCcnBHTzg4dE45Wk9qOHFlc1VDLW1WRENGclUzVUR3N1JpcFFYRER1ZFR3YUlhS0tMeFJiMWFkbkVnVmVOTktrdUdEZXdsQ2R2RzlCNkxUbVZsZTVDZG5xbFRIbl9tcDIwUEtkTmM2blYtWDNZaEg3UVlUNHJraVV5X2pVOHY2YXQ4TzhF?oc=5",
         "imageSource": "publisher"
       },
       "region": "india"
@@ -2654,6 +2581,54 @@
       "region": "india"
     },
     {
+      "id": "google-india-the-road-ahead-for-india-s-carbon-credit-2026-07-14",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "The road ahead for India’s Carbon Credit Trading Scheme - Institute for Energy Economics and Financial Analysis (IEEFA)",
+      "excerpt": "Search  Subscribe Donate  Language Research Research Hub Explore all IEEFA research & analysis Carbon Capture & Storage Climate Finance Coal Energy Transition & Policy Oil/Gas & LNG Petrochemicals Power & Utilities Renewables & Storage Steel Where we work Global Asia Australia Europe North America South Asia Media & events View the IEEFA Newsroom Press releases Media inquiries Events In the media About What we do Our team Careers Contact us Search  Subscribe Donate  Language Search  Subscribe Donate  Language  About the Authors Report…",
+      "url": "https://ieefa.org/resources/road-ahead-indias-carbon-credit-trading-scheme",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "image": "https://ieefa.org/sites/default/files/styles/wide/public/2026-07/hero%20graphic%20%282%29.jpg?itok=ndbztcZ7",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vd210Z0lYcEl0RUVyU2FzZVM5WE9QVFJUNTgxMVFaTDNocFRmVmdLbnpUeFJfSWhVMEZDSUxpaG9SNjFyZ2xpNWFIVjEyT3FieHdzUjdoZmg4SEo4WnhjRlVpV2Q0c3J2UEk4Qmw4QzB3UW5pMThTNjJsQkpFNWM?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
+      "id": "google-india-design-without-discipline-the-role-of-in-2026-07-13",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "Design Without Discipline: The Role of Incentives and Enforcement in India’s Carbon Market - orfonline.org",
+      "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
+      "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
+      "publishedAt": "2026-07-13T07:00:00.000Z",
+      "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXRrblpRS2dCRnN1bW1IWGNaS2RyZWttRWJLelIwSXhjOFBRRlBNY1hmaVZ6dUZEUWI1U0NWTDIxd3p0OURjal93STktbUF0X3BRWmxwZ1l6VUpldllzYWh6bmFsZWtPaVozUU1vbjFnMkM1d2VkUVNWMHN2b1IwNnQ5NjFPZVNGaXVBREF4Vk9fOVVRYzNyTU03OUFtNll5XzVJLWpjRXdKNVNlbW40amlWaWdnaTk4WlVyTktNaUQ0UQ?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
+    {
       "id": "google-h2-gaining-momentum-green-hydrogen-emerges--2026-06-11",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2700,6 +2675,29 @@
         "imageSource": "publisher"
       },
       "region": "world"
+    },
+    {
+      "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - Press Information Bureau",
+      "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
+      "publishedAt": "2026-03-21T07:00:00.000Z",
+      "image": null,
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
+      },
+      "region": "india"
     },
     {
       "id": "google-carbon-verra-issues-first-corsia-label-for-4-7--2026-02-03",
