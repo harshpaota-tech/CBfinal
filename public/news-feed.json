@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-23T06:49:24.779Z",
+  "fetchedAt": "2026-12-23T14:43:33.225Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -45,16 +45,38 @@
   ],
   "stats": {
     "total": 62,
-    "india": 18,
-    "world": 44,
-    "withImages": 57,
-    "avgExcerptLength": 442,
+    "india": 19,
+    "world": 43,
+    "withImages": 56,
+    "avgExcerptLength": 434,
     "verra": 10,
     "registry": 0,
     "esg": 52
   },
   "sections": {
     "india": [
+      {
+        "id": "esg-today-india-releases-adaptation-first-climate--2026-12-23",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
+        "excerpt": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate Finance Taxonomy, its classification system for identifying sustainable economic activities for financiers and investors, aimed at enabling the facilitation of major capital flows required to support India’s climate goals and green transition. Notably, the new framework adopts an “Adaptation First” approach, integrating adaptation and resilience consideration across the taxonomy’s categories of activities, and requiring mitigation activities classified…",
+        "url": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss utm_medium=rss utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
+        "publishedAt": "2026-12-23T12:55:25.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/India-ministry-of-finance.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Government",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "india"
+      },
       {
         "id": "google-india-carbon-markets-article-6-and-india-s-car-2026-12-23",
         "source": "google-india",
@@ -155,19 +177,17 @@
         "tag": "INDIA",
         "accent": "#fbbf24",
         "title": "Carbon Markets and India’s Green Transition - Drishti IAS",
-        "excerpt": "This editorial is based on \" What the BRICS carbon market partnership needs \" published in The Hindu on 05/11/2026. The article highlights that carbon markets can finance India s green transition, but require credible verification, transparent accounting, predictable pricing and equitable benefit-sharing to ensure environmental integrity and effective decarbonisation. For Prelims: 18 th BRICS Summit , Carbon Markets , Carbon Credit , Article 6 of the Paris Agreement , Carbon Credit Trading Scheme 2023 , Energy Conservation Act, 2001 , Green Hydrogen ,…",
-        "url": "https://www.drishtiias.com/daily-updates/daily-news-editorials/carbon-markets-and-indias-green-transition",
+        "excerpt": "Carbon Markets and India’s Green Transition Drishti IAS",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlRDNmxsOF9sS1lyenNLaG1ZMHIydTVPSTJnMVEyMnF6Wlh0SzFLV3BYcEFReGFRamZ1RkZIcDNOZC1hTWZqWEpxazJqQnJmdkpHVm9PLWctWWFYMF9tVy0xdTFORm0tMWtKUnZSYW5Ta0JqX05nenFvNGpES0NfT1BVNFdRWW1BVFVqVGVTTjhsb3c2ZnNzaHYwMU5OYXAxNTZYZEwwMUs?oc=5",
         "publishedAt": "2026-11-07T08:00:00.000Z",
-        "image": "https://www.drishtiias.com/drishti/img/drishti-dual-logo.jpg",
+        "image": null,
         "country": "India",
         "methodology": null,
         "registryId": null,
         "status": null,
         "meta": {
           "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlRDNmxsOF9sS1lyenNLaG1ZMHIydTVPSTJnMVEyMnF6Wlh0SzFLV3BYcEFReGFRamZ1RkZIcDNOZC1hTWZqWEpxazJqQnJmdkpHVm9PLWctWWFYMF9tVy0xdTFORm0tMWtKUnZSYW5Ta0JqX05nenFvNGpES0NfT1BVNFdRWW1BVFVqVGVTTjhsb3c2ZnNzaHYwMU5OYXAxNTZYZEwwMUs?oc=5",
-          "imageSource": "publisher"
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
         },
         "region": "india"
       },
@@ -396,7 +416,7 @@
         "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
         "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
         "publishedAt": "2026-07-13T07:00:00.000Z",
-        "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
+        "image": "https://www.orfonline.org/public/uploads/seo/20260713090055.jpg",
         "country": "India",
         "methodology": null,
         "registryId": null,
@@ -482,6 +502,28 @@
       }
     ],
     "world": [
+      {
+        "id": "esg-today-dhl-to-purchase-over-600-million-liters--2026-12-23",
+        "source": "esg-today",
+        "sourceName": "ESG Today",
+        "type": "esg",
+        "tag": "ESG",
+        "accent": "#60a5fa",
+        "title": "DHL to Purchase Over 600 Million Liters of Sustainable Aviation Fuel in Expanded Deal with SAF One",
+        "excerpt": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel (SAF) producer SAF One for the purchase of 500,000 metric tons (approximately 625 million liters) of SAF to be delivered to DHL over 10 years. Under the agreement, SAF One will supply DHL with 50,000 metric tons of unblended SAF annually, up from 25,000 metric under the initial commitment announced in March 2026. Deliveries are expected to begin in 2029. DHL said that the total contracted volume is expected to reduce lifecycle…",
+        "url": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss utm_medium=rss utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
+        "publishedAt": "2026-12-23T10:50:27.000Z",
+        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DHL-plane6.jpg",
+        "country": null,
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": "Companies",
+          "feed": "https://www.esgtoday.com/feed/"
+        },
+        "region": "world"
+      },
       {
         "id": "esg-dive-amazon-inks-agreements-to-support-new-nu-2026-12-22",
         "source": "esg-dive",
@@ -743,50 +785,6 @@
         "status": null,
         "meta": {
           "category": "Companies",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-greenly-acquires-food-sector-carbon-acco-2026-12-21",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "Greenly Acquires Food Sector Carbon Accounting Platform Foodsteps",
-        "excerpt": "Carbon accounting and management solutions provider Greenly announced the acquisition of food industry-focused sustainability data company Foodsteps, in a move aimed at adding sector depth to its platform. Founded in 2019 by Anya Doherty, out of research at the University of Cambridge, UK-based Foodsteps provides sustainability data and software solutions enabling food manufacturers, retailers and foodservice companies to measure, manage and reduce their environmental impact. The company has developed a database of more than 45,000 emission factors…",
-        "url": "https://www.esgtoday.com/greenly-acquires-food-sector-carbon-accounting-platform-foodsteps/?utm_source=rss utm_medium=rss utm_campaign=greenly-acquires-food-sector-carbon-accounting-platform-foodsteps",
-        "publishedAt": "2026-12-21T14:22:22.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Foodsteps-Doherty.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "ESG Tools, Services",
-          "feed": "https://www.esgtoday.com/feed/"
-        },
-        "region": "world"
-      },
-      {
-        "id": "esg-today-eba-expands-esg-reporting-simplification-2026-12-21",
-        "source": "esg-today",
-        "sourceName": "ESG Today",
-        "type": "esg",
-        "tag": "ESG",
-        "accent": "#60a5fa",
-        "title": "EBA Expands ESG Reporting Simplification Measures for Banks",
-        "excerpt": "EU banking supervisor the European Banking Authority (EBA) announced the publication of its final proposed update to its ESG supervisory reporting framework, adding a series of measures aimed at simplifying ESG-related supervisory reporting requirements for banks, including the elimination of proposed reporting requirements related to environmental risks beyond climate change, and the removal of several categories of reporting data. The final report follows feedback provided to the EBA on its initial set of simplification proposals earlier this year,…",
-        "url": "https://www.esgtoday.com/eba-expands-esg-reporting-simplification-measures-for-banks/?utm_source=rss utm_medium=rss utm_campaign=eba-expands-esg-reporting-simplification-measures-for-banks",
-        "publishedAt": "2026-12-21T10:45:36.000Z",
-        "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EBA2.jpg",
-        "country": null,
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": "ESG Reporting",
           "feed": "https://www.esgtoday.com/feed/"
         },
         "region": "world"
@@ -1477,6 +1475,50 @@
   },
   "articles": [
     {
+      "id": "esg-today-india-releases-adaptation-first-climate--2026-12-23",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
+      "excerpt": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate Finance Taxonomy, its classification system for identifying sustainable economic activities for financiers and investors, aimed at enabling the facilitation of major capital flows required to support India’s climate goals and green transition. Notably, the new framework adopts an “Adaptation First” approach, integrating adaptation and resilience consideration across the taxonomy’s categories of activities, and requiring mitigation activities classified…",
+      "url": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss utm_medium=rss utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
+      "publishedAt": "2026-12-23T12:55:25.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/India-ministry-of-finance.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Government",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "india"
+    },
+    {
+      "id": "esg-today-dhl-to-purchase-over-600-million-liters--2026-12-23",
+      "source": "esg-today",
+      "sourceName": "ESG Today",
+      "type": "esg",
+      "tag": "ESG",
+      "accent": "#60a5fa",
+      "title": "DHL to Purchase Over 600 Million Liters of Sustainable Aviation Fuel in Expanded Deal with SAF One",
+      "excerpt": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel (SAF) producer SAF One for the purchase of 500,000 metric tons (approximately 625 million liters) of SAF to be delivered to DHL over 10 years. Under the agreement, SAF One will supply DHL with 50,000 metric tons of unblended SAF annually, up from 25,000 metric under the initial commitment announced in March 2026. Deliveries are expected to begin in 2029. DHL said that the total contracted volume is expected to reduce lifecycle…",
+      "url": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss utm_medium=rss utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
+      "publishedAt": "2026-12-23T10:50:27.000Z",
+      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/DHL-plane6.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": "Companies",
+        "feed": "https://www.esgtoday.com/feed/"
+      },
+      "region": "world"
+    },
+    {
       "id": "google-india-carbon-markets-article-6-and-india-s-car-2026-12-23",
       "source": "google-india",
       "sourceName": "India Climate Policy",
@@ -1783,50 +1825,6 @@
       "status": null,
       "meta": {
         "category": "Companies",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-greenly-acquires-food-sector-carbon-acco-2026-12-21",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "Greenly Acquires Food Sector Carbon Accounting Platform Foodsteps",
-      "excerpt": "Carbon accounting and management solutions provider Greenly announced the acquisition of food industry-focused sustainability data company Foodsteps, in a move aimed at adding sector depth to its platform. Founded in 2019 by Anya Doherty, out of research at the University of Cambridge, UK-based Foodsteps provides sustainability data and software solutions enabling food manufacturers, retailers and foodservice companies to measure, manage and reduce their environmental impact. The company has developed a database of more than 45,000 emission factors…",
-      "url": "https://www.esgtoday.com/greenly-acquires-food-sector-carbon-accounting-platform-foodsteps/?utm_source=rss utm_medium=rss utm_campaign=greenly-acquires-food-sector-carbon-accounting-platform-foodsteps",
-      "publishedAt": "2026-12-21T14:22:22.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/Foodsteps-Doherty.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "ESG Tools, Services",
-        "feed": "https://www.esgtoday.com/feed/"
-      },
-      "region": "world"
-    },
-    {
-      "id": "esg-today-eba-expands-esg-reporting-simplification-2026-12-21",
-      "source": "esg-today",
-      "sourceName": "ESG Today",
-      "type": "esg",
-      "tag": "ESG",
-      "accent": "#60a5fa",
-      "title": "EBA Expands ESG Reporting Simplification Measures for Banks",
-      "excerpt": "EU banking supervisor the European Banking Authority (EBA) announced the publication of its final proposed update to its ESG supervisory reporting framework, adding a series of measures aimed at simplifying ESG-related supervisory reporting requirements for banks, including the elimination of proposed reporting requirements related to environmental risks beyond climate change, and the removal of several categories of reporting data. The final report follows feedback provided to the EBA on its initial set of simplification proposals earlier this year,…",
-      "url": "https://www.esgtoday.com/eba-expands-esg-reporting-simplification-measures-for-banks/?utm_source=rss utm_medium=rss utm_campaign=eba-expands-esg-reporting-simplification-measures-for-banks",
-      "publishedAt": "2026-12-21T10:45:36.000Z",
-      "image": "https://www.esgtoday.com/wp-content/uploads/2026/12/EBA2.jpg",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": "ESG Reporting",
         "feed": "https://www.esgtoday.com/feed/"
       },
       "region": "world"
@@ -2377,19 +2375,17 @@
       "tag": "INDIA",
       "accent": "#fbbf24",
       "title": "Carbon Markets and India’s Green Transition - Drishti IAS",
-      "excerpt": "This editorial is based on \" What the BRICS carbon market partnership needs \" published in The Hindu on 05/11/2026. The article highlights that carbon markets can finance India s green transition, but require credible verification, transparent accounting, predictable pricing and equitable benefit-sharing to ensure environmental integrity and effective decarbonisation. For Prelims: 18 th BRICS Summit , Carbon Markets , Carbon Credit , Article 6 of the Paris Agreement , Carbon Credit Trading Scheme 2023 , Energy Conservation Act, 2001 , Green Hydrogen ,…",
-      "url": "https://www.drishtiias.com/daily-updates/daily-news-editorials/carbon-markets-and-indias-green-transition",
+      "excerpt": "Carbon Markets and India’s Green Transition Drishti IAS",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlRDNmxsOF9sS1lyenNLaG1ZMHIydTVPSTJnMVEyMnF6Wlh0SzFLV3BYcEFReGFRamZ1RkZIcDNOZC1hTWZqWEpxazJqQnJmdkpHVm9PLWctWWFYMF9tVy0xdTFORm0tMWtKUnZSYW5Ta0JqX05nenFvNGpES0NfT1BVNFdRWW1BVFVqVGVTTjhsb3c2ZnNzaHYwMU5OYXAxNTZYZEwwMUs?oc=5",
       "publishedAt": "2026-11-07T08:00:00.000Z",
-      "image": "https://www.drishtiias.com/drishti/img/drishti-dual-logo.jpg",
+      "image": null,
       "country": "India",
       "methodology": null,
       "registryId": null,
       "status": null,
       "meta": {
         "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlRDNmxsOF9sS1lyenNLaG1ZMHIydTVPSTJnMVEyMnF6Wlh0SzFLV3BYcEFReGFRamZ1RkZIcDNOZC1hTWZqWEpxazJqQnJmdkpHVm9PLWctWWFYMF9tVy0xdTFORm0tMWtKUnZSYW5Ta0JqX05nenFvNGpES0NfT1BVNFdRWW1BVFVqVGVTTjhsb3c2ZnNzaHYwMU5OYXAxNTZYZEwwMUs?oc=5",
-        "imageSource": "publisher"
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en"
       },
       "region": "india"
     },
@@ -2642,7 +2638,7 @@
       "excerpt": "Carbon markets, including India’s own Carbon Credit Trading Scheme (CCTS), are increasingly becoming relevant emission control policy tools for governments to meet their domestic climate goals. The relevance, purpose, and integrity of these markets, however, are limited to the economic principles of incentives that govern a market and the subsequent enforcement mechanisms that are necessary for a carbon market to function as such. These elements must be designed within the structure of the market for it to operate towards its goal. This paper discusses…",
       "url": "https://www.orfonline.org/research/design-without-discipline-the-role-of-incentives-and-enforcement-in-india-s-carbon-market",
       "publishedAt": "2026-07-13T07:00:00.000Z",
-      "image": "https://www.orfonline.org/public/uploads/posts/image/thumbnail/1783911170_img-India",
+      "image": "https://www.orfonline.org/public/uploads/seo/20260713090055.jpg",
       "country": "India",
       "methodology": null,
       "registryId": null,
