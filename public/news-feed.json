@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2026-12-22T23:39:06.616Z",
+  "fetchedAt": "2026-12-23T06:49:24.779Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -47,14 +47,38 @@
     "total": 62,
     "india": 18,
     "world": 44,
-    "withImages": 55,
-    "avgExcerptLength": 427,
+    "withImages": 57,
+    "avgExcerptLength": 442,
     "verra": 10,
     "registry": 0,
     "esg": 52
   },
   "sections": {
     "india": [
+      {
+        "id": "google-india-carbon-markets-article-6-and-india-s-car-2026-12-23",
+        "source": "google-india",
+        "sourceName": "India Climate Policy",
+        "type": "esg",
+        "tag": "INDIA",
+        "accent": "#fbbf24",
+        "title": "Carbon markets: Article 6 and India's Carbon Credit Trading Scheme - Decode Civils",
+        "excerpt": "By CAShorts Desk Published 23 December 2026, 7:00 am IST Sources: PIB; UNFCCC (Paris Agreement); Ministry of Power; Ministry of Environment, Forest and Climate Change; Indian Carbon Market portal; COP30 Presidency Why in news: On 21 December 2026, the Environment Ministry told the Lok Sabha that the Open Coalition on Compliance Carbon Markets is outside the Paris Agreement. A carbon market puts a price on greenhouse gas emissions by letting verified cuts be traded as credits. Article 6 of the Paris Agreement governs such trade between countries; India s…",
+        "url": "https://currentaffairs.decodecivils.com/current-affairs/explainers/carbon-markets-article-6-and-indias-carbon-credit-trading-scheme-TJb2dDn3UI1mP9jwZ4KzC252/",
+        "publishedAt": "2026-12-23T01:30:04.000Z",
+        "image": "https://currentaffairs.decodecivils.com/media/share/crops/TJb2dDn3UI1mP9jwZ4KzC252-carbon-markets-article-6-20261222-a5ca65b1ca-16x9.jpg",
+        "country": "India",
+        "methodology": null,
+        "registryId": null,
+        "status": null,
+        "meta": {
+          "category": null,
+          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaWZMajczSzZiS1RxTUY5VVh2TUxuUEk2a2s2Y1FXWDctODlWRExDdFZRcEJvaVBtYVNSb0d2V0RBWnctc3ZxRVFIWTNnZWpNSThMaE0zQUxUTVp3UFVKcTVwTk9QRF9OOGtJV3pKSkR4cnBQcG9WT09jQ3hlQ1dFb0lEZ1ExdWFpSUU4bXpicFJMTm14Vk1pdkwtUnpqX0wxTHpOb1hodkQ4eUhFVmxMYkZzNE5UdGRQTzg1bjViZGFkOXFMWHhQVWpYbTV2aXhfZ013dmR4SjFpcDhoYXNmT3IyWjA0c2ZJckd0OFpR?oc=5",
+          "imageSource": "publisher"
+        },
+        "region": "india"
+      },
       {
         "id": "esg-today-metafin-raises-16-million-to-help-india--2026-12-22",
         "source": "esg-today",
@@ -298,10 +322,10 @@
         "tag": "GREEN HYDROGEN",
         "accent": "#5eead4",
         "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
-        "excerpt": "India’s green hydrogen push gathers pace BioEnergy Times",
+        "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
         "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
         "publishedAt": "2026-07-29T07:00:00.000Z",
-        "image": null,
+        "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
         "country": "India",
         "methodology": null,
         "registryId": null,
@@ -309,7 +333,8 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5"
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
+          "imageSource": "publisher"
         },
         "region": "india"
       },
@@ -405,29 +430,6 @@
           "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
           "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGYzWjJVeXNkbzdpcE11TFBlUzVyUFN5SnV0eWRQRVdBeWdyY3plXzhtVlo0T0hReW4yTWV0V0N6YTJRMjlTZUVnQ3AtcjZLYzNrWmpsYnJZMlBJZWFCX08tYXVzZG5BRmxXak80YzJ3bFIxS1dmOERnTURUWmdfOHJXVXY2NUFMOWpkQ0l6Q1VrYlljdWtsRm9rZ1ZUYXMwbC16SlpqZVV1bEh4OHZUUUVIek94QVRCd0dFbXJn?oc=5",
           "imageSource": "publisher"
-        },
-        "region": "india"
-      },
-      {
-        "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
-        "source": "google-india",
-        "sourceName": "India Climate Policy",
-        "type": "esg",
-        "tag": "INDIA",
-        "accent": "#fbbf24",
-        "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - Press Information Bureau",
-        "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments Press Information Bureau",
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
-        "publishedAt": "2026-03-21T07:00:00.000Z",
-        "image": null,
-        "country": "India",
-        "methodology": null,
-        "registryId": null,
-        "status": null,
-        "meta": {
-          "category": null,
-          "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
         },
         "region": "india"
       },
@@ -1474,6 +1476,30 @@
     ]
   },
   "articles": [
+    {
+      "id": "google-india-carbon-markets-article-6-and-india-s-car-2026-12-23",
+      "source": "google-india",
+      "sourceName": "India Climate Policy",
+      "type": "esg",
+      "tag": "INDIA",
+      "accent": "#fbbf24",
+      "title": "Carbon markets: Article 6 and India's Carbon Credit Trading Scheme - Decode Civils",
+      "excerpt": "By CAShorts Desk Published 23 December 2026, 7:00 am IST Sources: PIB; UNFCCC (Paris Agreement); Ministry of Power; Ministry of Environment, Forest and Climate Change; Indian Carbon Market portal; COP30 Presidency Why in news: On 21 December 2026, the Environment Ministry told the Lok Sabha that the Open Coalition on Compliance Carbon Markets is outside the Paris Agreement. A carbon market puts a price on greenhouse gas emissions by letting verified cuts be traded as credits. Article 6 of the Paris Agreement governs such trade between countries; India s…",
+      "url": "https://currentaffairs.decodecivils.com/current-affairs/explainers/carbon-markets-article-6-and-indias-carbon-credit-trading-scheme-TJb2dDn3UI1mP9jwZ4KzC252/",
+      "publishedAt": "2026-12-23T01:30:04.000Z",
+      "image": "https://currentaffairs.decodecivils.com/media/share/crops/TJb2dDn3UI1mP9jwZ4KzC252-carbon-markets-article-6-20261222-a5ca65b1ca-16x9.jpg",
+      "country": "India",
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaWZMajczSzZiS1RxTUY5VVh2TUxuUEk2a2s2Y1FXWDctODlWRExDdFZRcEJvaVBtYVNSb0d2V0RBWnctc3ZxRVFIWTNnZWpNSThMaE0zQUxUTVp3UFVKcTVwTk9QRF9OOGtJV3pKSkR4cnBQcG9WT09jQ3hlQ1dFb0lEZ1ExdWFpSUU4bXpicFJMTm14Vk1pdkwtUnpqX0wxTHpOb1hodkQ4eUhFVmxMYkZzNE5UdGRQTzg1bjViZGFkOXFMWHhQVWpYbTV2aXhfZ013dmR4SjFpcDhoYXNmT3IyWjA0c2ZJckd0OFpR?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "india"
+    },
     {
       "id": "esg-dive-amazon-inks-agreements-to-support-new-nu-2026-12-22",
       "source": "esg-dive",
@@ -2542,10 +2568,10 @@
       "tag": "GREEN HYDROGEN",
       "accent": "#5eead4",
       "title": "India’s green hydrogen push gathers pace - BioEnergy Times",
-      "excerpt": "India’s green hydrogen push gathers pace BioEnergy Times",
+      "excerpt": "India s green hydrogen sector is showing signs of gaining momentum, driven by government incentives, competitive project auctions and rising investor interest. However, industry experts believe the country is unlikely to achieve its target of producing 5 million tonnes per annum (MTPA) of green hydrogen by 2030 unless project execution accelerates significantly. India currently has less than 10,000 tonnes per annum of operational green hydrogen capacity, with most projects still at the pilot or demonstration stage. The government launched the National…",
       "url": "https://bioenergytimes.com/indias-green-hydrogen-push-gathers-pace/",
       "publishedAt": "2026-07-29T07:00:00.000Z",
-      "image": null,
+      "image": "https://bioenergytimes.com/wp-content/uploads/2024/03/green-hydrogen-bioenergy.jpg",
       "country": "India",
       "methodology": null,
       "registryId": null,
@@ -2553,7 +2579,8 @@
       "meta": {
         "category": null,
         "feed": "https://news.google.com/rss/search?q=green+hydrogen+carbon+credits+NGHM&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5"
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIUGNpTWttS3dKaU80RFNRNkFGOVVDcFVZeEQxeFVOUFpKVE1sU3paZUVJZ3dmanNHV2pvZnFhSlVwSFRMWXJONm9TX1M5NkNWdzdGNWRFVlZxUlNxUjVtZUhTTUdKM2dwZXpMeS1jcExjLUVZa3c?oc=5",
+        "imageSource": "publisher"
       },
       "region": "india"
     },
@@ -2675,29 +2702,6 @@
         "imageSource": "publisher"
       },
       "region": "world"
-    },
-    {
-      "id": "google-india-union-power-minister-inaugurates-prakrit-2026-03-21",
-      "source": "google-india",
-      "sourceName": "India Climate Policy",
-      "type": "esg",
-      "tag": "INDIA",
-      "accent": "#fbbf24",
-      "title": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments - Press Information Bureau",
-      "excerpt": "Union Power Minister Inaugurates Prakriti 2026 & Launches Indian Carbon Market Portal, Reinforces India’s Climate Commitments Press Information Bureau",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243377",
-      "publishedAt": "2026-03-21T07:00:00.000Z",
-      "image": null,
-      "country": "India",
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=India+carbon+credits+climate+policy&hl=en-IN&gl=IN&ceid=IN:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16WjdjbDM1eTE0djR0ZFlBSUsyN3FaRDRRT1JWY0IwU3JBWWNlTVA0ZmNuV0h1aDZDaGhydklmUlpjR3RXdjZFc015cUNuaDdHNjNOVkMzbXN2VFMwbnFoX2NNTHBteFBR?oc=5"
-      },
-      "region": "india"
     },
     {
       "id": "google-carbon-verra-issues-first-corsia-label-for-4-7--2026-02-03",
