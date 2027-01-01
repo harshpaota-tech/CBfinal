@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "fetchedAt": "2027-01-01T15:40:47.768Z",
+  "fetchedAt": "2027-01-01T20:39:26.698Z",
   "sources": [
     {
       "id": "verra-registry",
@@ -48,7 +48,7 @@
     "india": 19,
     "world": 43,
     "withImages": 57,
-    "avgExcerptLength": 444,
+    "avgExcerptLength": 451,
     "verra": 10,
     "registry": 0,
     "esg": 52
@@ -598,7 +598,7 @@
         "type": "esg",
         "tag": "ESG",
         "accent": "#60a5fa",
-        "title": "CSR teams focused on business integration as budgets stay flat for 2027: ACCP",
+        "title": "CSR teams focused on business integration as budgets stay flat for 2027",
         "excerpt": "As corporate social responsibility programs become more integrated within the overall business, their position in companies has solidified, the Association of Corporate Citizenship Professionals said.",
         "url": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/",
         "publishedAt": "2026-12-23T16:46:00.000Z",
@@ -1331,17 +1331,17 @@
         "region": "world"
       },
       {
-        "id": "google-carbon-ic-vcm-approves-4-more-protocols-for-ccp-2026-08-12",
+        "id": "google-carbon-verra-registers-the-first-food-loss-and--2026-05-27",
         "source": "google-carbon",
         "sourceName": "Carbon Markets",
         "type": "esg",
-        "tag": "CARBON MARKET",
-        "accent": "#a78bfa",
-        "title": "IC-VCM approves 4 more protocols for CCP 'quality' labels - Quantum Commodity Intelligence",
-        "excerpt": "Search and filter all the latest news, prices and analysis for carbon offset markets from Quantum Commodity Intelligence.",
-        "url": "https://www.qcintel.com/carbon/article/ic-vcm-approves-4-more-protocols-for-ccp-quality-labels-70872.html",
-        "publishedAt": "2026-08-12T07:00:00.000Z",
-        "image": "/i/qci_logo_sq_300x300.png",
+        "tag": "VERRA",
+        "accent": "#86efac",
+        "title": "Verra Registers the First Food Loss and Waste Project - ClearBlue Markets",
+        "excerpt": "On May 21, 2026, Verra officially registered the very first project under its pioneering food loss and waste methodology, VM0046 . The landmark initiative, titled \"Brightly – Reducing Food Loss and Waste\" (Verra Project 4711) , represents a significant breakthrough in tackling both climate change and food insecurity. Situated in the United States, which is currently the third-largest generator of food loss and waste in the world, the project directly addresses the staggering reality that food waste is responsible for 8 percent of global greenhouse gas…",
+        "url": "https://www.clearbluemarkets.com/knowledge-base/verra-registers-the-first-food-loss-and-waste-project",
+        "publishedAt": "2026-05-27T07:00:00.000Z",
+        "image": "https://www.clearbluemarkets.com/hubfs/blog.jpg",
         "country": null,
         "methodology": null,
         "registryId": null,
@@ -1349,7 +1349,7 @@
         "meta": {
           "category": null,
           "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmlXZmRsMDJObEFwU1did3JwSHl1SWR1dkZGTjctOUtmTU44S240dS1TbFZSdEZhaGEwLUVXeTByQS1QWVVLSVJ3azA1Ny1JZUNBV1NFcUdJRHl4ZVR4d1hSdDFkcENzZHg5ckw5QVcwWGJsei03Ti03VnAzQU5SbGQyRVkyQmV0UTJBR241ZVZQQ2FMLUpBcUxHbjJ0NElXTDJKOTVGLWY?oc=5",
+          "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTBVMHdOYXVWZ1NncTk0cnlweXlYdVFha2xGcUlxeUkwbkpyb1c3X1JjTE5WNTdvRGl6anZiUEZSNmswM1Q4ZkZiZlhVdF9KSldrR3JFRlNpUXhUZTByOHN5enc3QnFQTHh3aUtMckF2S3BXUnFmMWI3SnlQbG4tQVhpWU9wbDVwMWZIMk5vQ2RJeFhHeEs3Zkc0cTdBM3QtRFdz0gGzAUFVX3lxTE9GSDJ0NG54TlRORDU3aUgydnE4eTM1b1Z3eXFfa3BjQktESzZGNGpRQjJDNWVyc1NQMjdvSERzQXBwempuc295RHNraEFMODMyUE01SC1sblM5MlR4WEJjNHZPX3o3bUVLQ2Juc2FCQVpSR3JEZkJlS3BycXNQSEhpWDU2X3ExU0pQMFhOYW1iMkxVT0FEU2VBSlhYdUxrcjRySTBBQlBzT2RJa0s2eFFqQ0NB?oc=5",
           "imageSource": "publisher"
         },
         "region": "world"
@@ -1594,7 +1594,7 @@
       "type": "esg",
       "tag": "ESG",
       "accent": "#60a5fa",
-      "title": "CSR teams focused on business integration as budgets stay flat for 2027: ACCP",
+      "title": "CSR teams focused on business integration as budgets stay flat for 2027",
       "excerpt": "As corporate social responsibility programs become more integrated within the overall business, their position in companies has solidified, the Association of Corporate Citizenship Professionals said.",
       "url": "https://www.esgdive.com/news/csr-teams-focused-on-business-integration-as-budgets-stay-flat-for-2027-ac/886732/",
       "publishedAt": "2026-12-23T16:46:00.000Z",
@@ -2632,30 +2632,6 @@
       "region": "world"
     },
     {
-      "id": "google-carbon-ic-vcm-approves-4-more-protocols-for-ccp-2026-08-12",
-      "source": "google-carbon",
-      "sourceName": "Carbon Markets",
-      "type": "esg",
-      "tag": "CARBON MARKET",
-      "accent": "#a78bfa",
-      "title": "IC-VCM approves 4 more protocols for CCP 'quality' labels - Quantum Commodity Intelligence",
-      "excerpt": "Search and filter all the latest news, prices and analysis for carbon offset markets from Quantum Commodity Intelligence.",
-      "url": "https://www.qcintel.com/carbon/article/ic-vcm-approves-4-more-protocols-for-ccp-quality-labels-70872.html",
-      "publishedAt": "2026-08-12T07:00:00.000Z",
-      "image": "/i/qci_logo_sq_300x300.png",
-      "country": null,
-      "methodology": null,
-      "registryId": null,
-      "status": null,
-      "meta": {
-        "category": null,
-        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
-        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmlXZmRsMDJObEFwU1did3JwSHl1SWR1dkZGTjctOUtmTU44S240dS1TbFZSdEZhaGEwLUVXeTByQS1QWVVLSVJ3azA1Ny1JZUNBV1NFcUdJRHl4ZVR4d1hSdDFkcENzZHg5ckw5QVcwWGJsei03Ti03VnAzQU5SbGQyRVkyQmV0UTJBR241ZVZQQ2FMLUpBcUxHbjJ0NElXTDJKOTVGLWY?oc=5",
-        "imageSource": "publisher"
-      },
-      "region": "world"
-    },
-    {
       "id": "google-h2-india-s-green-hydrogen-plans-gain-pace-b-2026-07-28",
       "source": "google-h2",
       "sourceName": "Green Hydrogen",
@@ -2701,6 +2677,30 @@
         "imageSource": "publisher"
       },
       "region": "india"
+    },
+    {
+      "id": "google-carbon-verra-registers-the-first-food-loss-and--2026-05-27",
+      "source": "google-carbon",
+      "sourceName": "Carbon Markets",
+      "type": "esg",
+      "tag": "VERRA",
+      "accent": "#86efac",
+      "title": "Verra Registers the First Food Loss and Waste Project - ClearBlue Markets",
+      "excerpt": "On May 21, 2026, Verra officially registered the very first project under its pioneering food loss and waste methodology, VM0046 . The landmark initiative, titled \"Brightly – Reducing Food Loss and Waste\" (Verra Project 4711) , represents a significant breakthrough in tackling both climate change and food insecurity. Situated in the United States, which is currently the third-largest generator of food loss and waste in the world, the project directly addresses the staggering reality that food waste is responsible for 8 percent of global greenhouse gas…",
+      "url": "https://www.clearbluemarkets.com/knowledge-base/verra-registers-the-first-food-loss-and-waste-project",
+      "publishedAt": "2026-05-27T07:00:00.000Z",
+      "image": "https://www.clearbluemarkets.com/hubfs/blog.jpg",
+      "country": null,
+      "methodology": null,
+      "registryId": null,
+      "status": null,
+      "meta": {
+        "category": null,
+        "feed": "https://news.google.com/rss/search?q=voluntary+carbon+credits+Verra+Gold+Standard&hl=en&gl=US&ceid=US:en",
+        "googleNewsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTBVMHdOYXVWZ1NncTk0cnlweXlYdVFha2xGcUlxeUkwbkpyb1c3X1JjTE5WNTdvRGl6anZiUEZSNmswM1Q4ZkZiZlhVdF9KSldrR3JFRlNpUXhUZTByOHN5enc3QnFQTHh3aUtMckF2S3BXUnFmMWI3SnlQbG4tQVhpWU9wbDVwMWZIMk5vQ2RJeFhHeEs3Zkc0cTdBM3QtRFdz0gGzAUFVX3lxTE9GSDJ0NG54TlRORDU3aUgydnE4eTM1b1Z3eXFfa3BjQktESzZGNGpRQjJDNWVyc1NQMjdvSERzQXBwempuc295RHNraEFMODMyUE01SC1sblM5MlR4WEJjNHZPX3o3bUVLQ2Juc2FCQVpSR3JEZkJlS3BycXNQSEhpWDU2X3ExU0pQMFhOYW1iMkxVT0FEU2VBSlhYdUxrcjRySTBBQlBzT2RJa0s2eFFqQ0NB?oc=5",
+        "imageSource": "publisher"
+      },
+      "region": "world"
     },
     {
       "id": "google-carbon-how-to-navigate-all-those-certifications-2026-04-20",
